@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "alpha-transpo"
+version = "0.1.0"
+description = "AlphaGenome-based genome-wide regulatory screen for human retrotransposons"
+requires-python = ">=3.11"
+dependencies = [
+    "alphagenome>=0.9.0",
+    "anndata",
+    "matplotlib",
+    "numpy>=2.0",
+    "pandas<3.0",
+    "polars",
+    "pyarrow",
+    "python-dotenv",
+    "requests",
+    "scipy",
+    "seaborn",
+    "tabulate",
+    "tqdm",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+alpha-transpo = "alpha_transpo.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/alpha_transpo"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

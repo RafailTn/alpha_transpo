@@ -1,0 +1,23 @@
+# Python / uv environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Secrets / credentials
+.env
+.env.*
+
+# Large downloaded references, 4M-row catalog, and API caches (reproducible via CLI)
+data/
+
+# Large binary Parquet tables & full long-format tissue x functionality dumps (>5-80 MB)
+results/**/*.parquet
+results/**/by_tissue_and_functionality.tsv
+
+# OS / editor artifacts
+.DS_Store
+*.swp

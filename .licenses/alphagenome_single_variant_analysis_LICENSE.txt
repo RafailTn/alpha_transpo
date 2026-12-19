@@ -1,0 +1,3 @@
+AlphaGenome Terms of Use Notification
+Date: 2026-12-19
+Notice: User was notified to review the AlphaGenome non-clinical research terms of use at https://deepmind.google.com/science/alphagenome/ prior to API execution.
