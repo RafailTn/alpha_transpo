@@ -1,0 +1,4 @@
+te_id	repName	gene_name	gene_id	best_signed_raw	best_abs_raw	max_empirical_z	top_biosample	top_lineage	n_tissues_hit	evidence	n_lineages_hit	ccre_class	genomic_compartment	nearest_tss_dist	native_te_effect	is_named_gene	is_protein_coding_symbol	in_alphagenome_chip_tf_panel
+chr4:110409693-110411445:-:L1PA2	L1PA2	ZNF969P	ENSG00000251046	-4.118308067321777	4.118308067321777	82.0562712351481	endodermal cell	Pluripotent_Embryonic	109	tail_model_exploratory	10	dELS	intronic	65585	activating	true	false	false
+chr19:44112641-44112840:+:L1MC	L1MC	ZNF225-AS1	ENSG00000186019	-3.513701279958089	3.513701279958089	50.6452813876581	neurosphere	Brain_Neural	21	tail_model_exploratory	9	pELS	exon_overlap	658	activating	true	false	false
+chr16:31439173-31439893:+:L1ME1	L1ME1	ZNF843	ENSG00000176723	0.958132266998291	0.958132266998291	18.9090633392334	mammary microvascular endothelial cell	Cardiovascular_Muscle	1	tail_model_exploratory	1	dELS	intronic	3255	repressive	true	true	true

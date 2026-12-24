@@ -107,13 +107,16 @@ def _plot_te_x_functionality_heatmap(
     df = by_func.copy()
     if "pilot_group" in df.columns:
         df = df[df["pilot_group"] != "negative_control"]
+    df = df[df.testable]
+    if df.empty:
+        return
     df["row_label"] = (
         df["repName"].fillna("")
         + " | "
         + df["chrom"].astype(str)
         + ":"
-        + (df["start"] // 1000).astype(str)
-        + "kb ("
+        + df["start"].astype(str)
+        + " ("
         + df["genomic_compartment"].astype(str).str.slice(0, 10)
         + ")"
     )
@@ -136,11 +139,11 @@ def _plot_te_x_functionality_heatmap(
         annot=True,
         fmt=".1f",
         annot_kws={"size": 7},
-        cbar_kws={"label": "Empirical Z-Score vs. Negative Controls (clipped [-2, 15])"},
+        cbar_kws={"label": "Scaled rank score vs. Negative Controls (clipped [-2, 15])"},
         ax=ax,
     )
     ax.set_title(
-        f"Top {len(piv)} Regulatory Retrotransposon Discoveries: Empirical Z-Score × Functionality",
+        f"Top {len(piv)} Testable copies · Scaled rank score × Functionality",
         fontsize=12,
         fontweight="bold",
     )
@@ -161,7 +164,8 @@ def _plot_te_x_tissue_heatmap(
     top_n_tes: int = 20,
 ) -> None:
     """Heatmap separating perturbation effects across tissues for a specific functionality."""
-    sub = by_tf[by_tf["functionality"] == functionality].copy()
+    sub = by_tf[(by_tf["functionality"] == functionality) &
+                by_tf.pilot_group.ne("negative_control")].copy()
     if sub.empty:
         return
     sub["row_label"] = sub["pilot_label"].fillna(sub["te_id"]) + " (" + sub["repName"].fillna("") + ")"
@@ -202,7 +206,8 @@ def _plot_te_x_tissue_heatmap(
         center=0.0,
         vmin=-vmax,
         vmax=vmax,
-        cbar_kws={"label": f"Signed Δ {functionality} (Shuffled − WT; blue = TE activating)"},
+        cbar_kws={"label": "Unsigned splicing score" if functionality == "splicing"
+                  else f"Signed Δ {functionality} (shuffled − reference)"},
         ax=ax,
     )
     ax.set_title(
@@ -249,10 +254,9 @@ def _plot_atlas_vs_perturb(by_te: pd.DataFrame, out_path: Path) -> None:
             xytext=(4, 3),
             textcoords="offset points",
         )
-    ax.axhline(2.0, color="gray", linestyle="--", linewidth=0.8)
     ax.axvline(15.0, color="gray", linestyle="--", linewidth=0.8)
     ax.set_xlabel("Stage 1: Peak Atlas AVI Phred Score inside TE")
-    ax.set_ylabel("Stage 2: Max Empirical Z-Score (1 Mb Dinucleotide Shuffle)")
+    ax.set_ylabel("Stage 2: Max Scaled rank score (1 Mb Dinucleotide Shuffle)")
     ax.set_title(
         "Stage 1 (Precomputed Atlas AVI) vs. Stage 2 (Causal 1 Mb TE Perturbation)",
         fontsize=11.5,
@@ -471,17 +475,27 @@ def _dissect_top_hit(
             label=f"ISM {label}",
         )
 
-        # Extract mean effect across tracks per variant -> contribution matrix.
-        def _extract_scalar(adata: Any) -> float:
-            vals = np.asarray(adata.X, dtype=np.float64)
-            if ontology_list and hasattr(adata, "var") and "ontology_curie" in adata.var.columns:
-                mask = adata.var["ontology_curie"].astype(str) == ontology_list[0]
-                if mask.any():
-                    vals = vals[:, np.flatnonzero(mask.to_numpy())]
-            return float(np.nanmean(vals)) if vals.size > 0 else 0.0
+        # Build a (variants x tracks) effect matrix and reduce it to ONE track. Averaging over
+        # tracks is avoided because strands / donor-vs-acceptor tracks can have opposite signs
+        # and cancel. Tracks are restricted to the plotted biosample when it has this output;
+        # otherwise all tracks are eligible and the report says so.
+        eff = np.vstack([np.asarray(x[0].X, dtype=np.float64).reshape(1, -1) for x in ism_scores])
+        var_meta = ism_scores[0][0].var
+        col_idx = np.arange(eff.shape[1])
+        ontology_matched = False
+        if ontology_list and "ontology_curie" in var_meta.columns:
+            mask = (var_meta["ontology_curie"].astype(str) == ontology_list[0]).to_numpy()
+            if mask.any():
+                col_idx = np.flatnonzero(mask)
+                ontology_matched = True
+        best_col = int(col_idx[np.argmax(np.nansum(np.abs(eff[:, col_idx]), axis=0))])
+        ism_track = str(var_meta.iloc[best_col].get("name", best_col))
+        info["ism_output"] = ism_output.name
+        info["ism_track"] = ism_track
+        info["ism_ontology_matched"] = ontology_matched
 
         ism_mat = ism.ism_matrix(
-            [_extract_scalar(x[0]) for x in ism_scores],
+            np.nan_to_num(eff[:, best_col]).tolist(),
             variants=[v[0].uns["variant"] for v in ism_scores],
             interval=ism_iv,
             multiply_by_sequence=True,
@@ -548,15 +562,18 @@ def _run_v2_followup(
     if c0 and c0 not in ("N/A", "nan"):
         candidate_conditions.append((c0, b0))
         seen_c.add(c0)
+    # Fallback conditions: other tissues of the SAME functionality only (raw scales are not
+    # comparable across modalities), ordered by replicated effect size.
     sub_o = (
         by_tf[
             (by_tf["te_id"] == te_id)
+            & (by_tf["functionality"] == str(te_row.get("top_functionality", "")))
             & (~by_tf["ontology_curie"].isin(["N/A", "", "nan"]))
         ]
         .sort_values("abs_mean_raw", ascending=False)
         .drop_duplicates("ontology_curie")
     )
-    for _, r_o in sub_o.head(15).iterrows():
+    for _, r_o in sub_o.iterrows():
         cur = str(r_o["ontology_curie"])
         if cur not in seen_c:
             candidate_conditions.append((cur, str(r_o["biosample_name"])))
@@ -648,6 +665,7 @@ def _run_v2_followup(
             target = str(best["transcription_factor"])
         if not target and "histone_mark" in best and pd.notna(best["histone_mark"]):
             target = str(best["histone_mark"])
+        q_val = pd.to_numeric(best.get("quantile_score", np.nan), errors="coerce")
         rows.append(
             {
                 "te_id": te_id,
@@ -655,10 +673,11 @@ def _run_v2_followup(
                 "repName": str(te_row.get("repName", "")),
                 "condition_curie": condition_curie,
                 "biosample_name": biosample_name,
+                "condition_is_top_v1_tissue": bool(condition_curie == c0),
                 "v2_output_type": ot,
                 "v2_functionality": map_output_type_to_functionality(ot),
                 "v2_best_raw_score": float(best["raw_score"]),
-                "v2_best_quantile": float(best.get("quantile_score", 0.0) or 0.0),
+                "v2_best_quantile": float(q_val) if pd.notna(q_val) else float("nan"),
                 "v2_top_target": target,
                 "v2_n_features_scored": int(len(tdf)),
             }
@@ -700,7 +719,7 @@ def run_dissection_and_report(
     _plot_te_x_functionality_heatmap(by_func, te_func_fig)
 
     atlas_cmp_fig = fig_dir / "stage1_atlas_vs_stage2_perturb.png"
-    _plot_atlas_vs_perturb(by_te, atlas_cmp_fig)
+    _plot_atlas_vs_perturb(by_te[by_te.testable], atlas_cmp_fig)
 
     # Separate TE x Tissue heatmaps for key functionalities.
     tissue_figs: dict[str, Path] = {}
@@ -710,12 +729,16 @@ def run_dissection_and_report(
         if p.exists():
             tissue_figs[func] = p
 
+    # Follow up supported discoveries only. Fill unused slots with labelled examples.
+    non_neg = by_te[by_te.testable]
+    if "pilot_group" in non_neg:
+        non_neg = non_neg[non_neg.pilot_group.ne("negative_control")]
     # 2. Deep dissection + AlphaGenome v2 follow-up (METHYLATION + SC_ATAC + SC_GENE_EXPRESSION) on top hits
-    dna_model = create_dna_client()
-    v2_model = create_v2_dna_client()
-    gtf = load_alphagenome_gtf()
-    gtf_tx = gene_annotation.filter_protein_coding(gtf)
-    gtf_tx = gene_annotation.filter_to_mane_select_transcript(gtf_tx)
+    if top_n_dissect and not non_neg.empty:
+        dna_model = create_dna_client()
+        gtf = load_alphagenome_gtf()
+        gtf_tx = gene_annotation.filter_protein_coding(gtf)
+        gtf_tx = gene_annotation.filter_to_mane_select_transcript(gtf_tx)
 
     probe_file = CACHE_DIR / "api_probe.json"
     max_mnv = 1500
@@ -724,12 +747,16 @@ def run_dissection_and_report(
         if probed > 0:
             max_mnv = min(max_mnv, probed)
 
-    # Pick top hits covering distinct top functionalities first, then fill up to top_n_dissect / top_n_v2.
-    non_neg = by_te[by_te.get("pilot_group", "") != "negative_control"] if "pilot_group" in by_te.columns else by_te
+    is_hit_by_idx = (non_neg["n_empirical_hit_functionalities"] > 0).to_dict()
+    is_cand_by_idx = (non_neg["n_tail_model_hit_functionalities"] > 0).to_dict()
     n_need = max(top_n_dissect, top_n_v2)
     picked_indices: list[int] = []
     seen_funcs: set[str] = set()
-    for idx, r in non_neg.iterrows():
+    _called = non_neg[
+        (non_neg["n_empirical_hit_functionalities"] > 0)
+        | (non_neg["n_tail_model_hit_functionalities"] > 0)
+    ]
+    for idx, r in _called.iterrows():
         if len(picked_indices) >= top_n_dissect:
             break
         f = str(r["top_functionality"])
@@ -769,7 +796,17 @@ def run_dissection_and_report(
                 logger.warning("v2 worker error: %s", exc)
 
     v2_df = pd.DataFrame(v2_followup_rows)
+    if v2_indices:
+        requested = by_te.loc[v2_indices, ["te_id", "pilot_label", "top_functionality"]].copy()
+        requested["returned"] = requested.te_id.isin(v2_df.get("te_id", []))
+        requested["evidence"] = [
+            "empirical_screen" if is_hit_by_idx[i] else
+            "tail_model_exploratory" if is_cand_by_idx[i] else "illustrative"
+            for i in v2_indices
+        ]
+        requested.to_csv(out_dir / "stage3_coverage.tsv", sep="\t", index=False)
     if not v2_df.empty:
+        v2_df = v2_df.merge(requested[["te_id", "evidence"]], on="te_id", validate="m:1")
         v2_df.to_parquet(out_dir / "stage3_v2_followup.parquet", index=False)
         v2_df.to_csv(out_dir / "stage3_v2_followup.tsv", sep="\t", index=False)
 
@@ -777,14 +814,19 @@ def run_dissection_and_report(
     s1_path = out_dir / "stage1_atlas_summary.parquet"
     s1_median_s = 0.0
     if s1_path.exists():
-        s1_df = pd.read_parquet(s1_path)
-        s1_median_s = float(s1_df["elapsed_s"].median())
+        s1_df = pd.read_parquet(s1_path, columns=["te_id", "elapsed_s"])
+        s1_df = s1_df[s1_df["te_id"].isin(set(by_te["te_id"].astype(str)))]
+        s1_median_s = float(s1_df["elapsed_s"].median()) if not s1_df.empty else 0.0
 
-    s2_cache = sorted(s2_cache_dir.glob("*.parquet"))
-    s2_times = []
-    for p in s2_cache[:500]:
+    # Median API latency of ONE shuffle seed, over the copies analysed in this run.
+    k_seeds = int(by_te["n_seeds_run"].max()) if "n_seeds_run" in by_te.columns else 0
+    s2_times: list[float] = []
+    for tid in by_te["te_id"].astype(str):
+        p = s2_cache_dir / f"{tid.replace(':', '_').replace('/', '_')}.parquet"
+        if not p.exists():
+            continue
         tdf = pd.read_parquet(p, columns=["rep_idx", "api_elapsed_s"]).drop_duplicates("rep_idx")
-        s2_times.append(float(tdf["api_elapsed_s"].sum()))
+        s2_times.extend(tdf["api_elapsed_s"].astype(float).tolist())
     s2_median_s = float(np.median(s2_times)) if s2_times else 0.0
 
     cat_summary_path = CACHE_DIR.parent / "catalog" / "catalog_summary.json"
@@ -792,10 +834,48 @@ def run_dissection_and_report(
         json.loads(cat_summary_path.read_text()) if cat_summary_path.exists() else {}
     )
 
+    is_ctrl_te = (
+        by_te["pilot_group"].eq("negative_control")
+        if "pilot_group" in by_te.columns
+        else pd.Series(False, index=by_te.index)
+    )
+    n_ctrl = int(is_ctrl_te.sum())
+    n_disc = int(len(by_te) - n_ctrl)
+    n_disc_hit = int((by_te.loc[~is_ctrl_te, "n_empirical_hit_functionalities"] > 0).sum())
+    n_ctrl_hit = int((by_te.loc[is_ctrl_te, "n_empirical_hit_functionalities"] > 0).sum())
+    n_disc_cand = int((by_te.loc[~is_ctrl_te, "n_tail_model_hit_functionalities"] > 0).sum())
+    n_ctrl_cand = int((by_te.loc[is_ctrl_te, "n_tail_model_hit_functionalities"] > 0).sum())
+    n_ctrl_testable = int(by_te.loc[is_ctrl_te, "testable"].sum())
+    _disc_bf = by_func[~by_func["is_null_control"] & by_func["testable"]]
+    n_family = int(len(_disc_bf))
+    n_exceed = int(_disc_bf["exceeds_all_controls"].sum())
+    alpha = float(by_func.fdr_alpha.iloc[0])
+    groups = pd.read_csv(out_dir / "group_level_tests.tsv", sep="\t")
+    group_md = groups.to_markdown(index=False) if len(groups) else "_No subset has 10 testable discoveries._"
+    control = by_func[by_func.is_null_control & by_func.testable]
+    ctrl_rate = (f"{control.tail_model_hit.mean():.3%}" if len(control) and
+                 by_func.tail_model_p_cutoff.iloc[0] > 0 else "unavailable because there is no cutoff")
+    recovery = out_dir / "pending_recovery.tsv"
+    coverage = ""
+    if recovery.exists():
+        pending = pd.read_csv(recovery, sep="\t")
+        coverage = (f"- **Coverage notes** — Missing Atlas records: {pending.missing_stage1.sum()}. "
+                    f"Excluded controls with unavailable or unverifiable "
+                    f"Stage 2 results: {pending.excluded_stage2.sum()}. See `pending_recovery.tsv`. Short copies use their entire sequence.")
+    diagnostic = pd.read_csv(out_dir / "atlas_sensitivity.tsv", sep="\t")
+    matched = diagnostic[diagnostic.is_null_control.eq(False) & diagnostic.n_avi_matched.ge(80)]
+    support = (f"{len(matched)} of {len(diagnostic[diagnostic.is_null_control.eq(False)])} non-cCRE "
+               "discoveries with Atlas data have at least 80 comparable controls on other chromosomes.")
+    n_disc_testable = (
+        int(by_te.loc[~is_ctrl_te, "testable"].sum()) if "testable" in by_te.columns else n_disc
+    )
+    report_title = report_name.rsplit(".", 1)[0].replace("_", " ").title()
+    report_title = report_title.replace("Sva ", "SVA ").replace("Line1 ", "LINE-1 ")
+
     # 4. Write report
     report_path = out_dir / report_name
     lines: list[str] = [
-        "# AlphaGenome Human Retrotransposon Regulatory Screen — Pilot Report",
+        f"# AlphaGenome Human Retrotransposon Regulatory Screen — {report_title}",
         "",
         "> **Research Use Only**: Generated with AlphaGenome (non-clinical research tool; terms at https://deepmind.google.com/science/alphagenome/). All findings reflect predicted molecular/regulatory effects.",
         "",
@@ -810,7 +890,7 @@ def run_dissection_and_report(
             f"- **ENCODE cCRE-overlapping copies**: `{cat_summary.get('ccre_overlapping_copies', 0):,}`"
         )
         lines.append(
-            f"- **Low-mappability young copies flagged (`milliDiv < 50`)**: `{cat_summary.get('low_mappability_risk_count', 0):,}`"
+            f"- **Young copies flagged for short-read mappability risk (divergence/subfamily proxy, not a mappability track)**: `{cat_summary.get('low_mappability_risk_count', 0):,}`"
         )
         lines.append(
             f"- **By TE class**: `{cat_summary.get('by_repClass', {})}`"
@@ -822,68 +902,110 @@ def run_dissection_and_report(
 
     lines.extend(
         [
-            "## 2. Pilot Cohort & Calibration Across All 8 Functionalities",
+            "## 2. Cohort & Calibration Across All 8 Functionalities",
             "",
-            f"- **Pilot copies scored**: `{len(by_te)}`",
-            f"- **Stage 1 (Atlas AVI) median latency per copy**: `{s1_median_s:.2f} s`",
-            f"- **Stage 2 (1 Mb K=3 dinucleotide shuffle, all 12 scorers × all biosamples) median latency per copy**: `{s2_median_s:.2f} s`",
+            f"- **Copies analysed**: `{len(by_te)}` (`{n_disc}` discovery, `{n_ctrl}` matched negative controls), all with exactly `K={k_seeds}` shuffle seeds",
+            f"- **Reference coverage** — {n_disc_testable} / {n_disc} discoveries and {n_ctrl_testable} / {n_ctrl} controls. The BH family contains {n_family} copy × functionality comparisons.",
+            coverage,
+            *([f"- **Empirical screen at q ≤ {alpha:g}** — {n_disc_hit} discovery copies. The empirical floor in a stratum with n controls is 1/(n+1).",
+            f"- **Exploratory tail screen at q ≤ {alpha:g}** — Copies flagged: {n_disc_cand}. Tests flagged: {int(_disc_bf.tail_model_hit.sum())}. {n_exceed} tests strictly exceed every matched control.",
+            f"- **Leave-one-out diagnostic** — {n_ctrl_hit} empirical and {n_ctrl_cand} tail-screen control copies. Tail call rate per test is {ctrl_rate}. This cannot estimate the false discovery fraction among selected copies."] if n_family else
+              ["**Untestable.** No reference stratum meets the support and length requirements. Only descriptive effects are available."]),
             "",
-            "### Top Ranked Retrotransposon Candidates (Overall)",
+            "**Interpretation.** These are model screens. Discovery selection can use the same model and cCRE enrichment. The controls lack cCRE overlap. Neither BH column establishes discovery FDR for selected loci, and the results do not estimate genome-wide prevalence. Unsupported copies have no empirical comparison.",
             "",
-            "| Rank | Label | Group | TE Subfamily | Class | Compartment | Top Functionality | Top Signed Δ | Emp Z | Top Tissue | Top Target / Gene | Stage 1 AVI Phred | Atlas Link |",
-            "|---:|---|---|---|---|---|---|---:|---:|---|---|---:|---|",
+            "### Methods",
+            "",
+            "Each statistic is the largest eligible absolute mean over tracks. A retained track must replicate with consistent sign. Missing seed rows count as zero. Promoter, accessibility, TF and histone effects require a negative shuffled-minus-reference score. Splicing, 3D and polyadenylation use unsigned magnitudes.",
+            "",
+            "Reference strata use repeat family, catalog compartment and perturbed length. At least 80 controls and a median length ratio within a factor of 1.25 are required. The magnitude filter assigns p = 1 before BH while the raw empirical ranks remain available. Exploratory extrapolation uses a pooled-shape Pareto tail beyond the largest control where supported, bounded below by 1/(20n).",
+            "",
+            "Tissue counts use sign-consistent retained scores, including top-25 rows below the storage threshold. The run-wide biosample panel is a descriptive denominator. A missing cached score cannot establish absence of activity.",
+            "",
+            "### Selection sensitivity",
+            "",
+            support,
+            "The separate `atlas_sensitivity.tsv` compares non-cCRE copies within family and compartment, length within a factor of 1.25 and maximum AVI within two Phred units. It excludes the focal chromosome. This diagnostic cannot reproduce selection on individual functionality maxima.",
+            "",
+            "### Group contrasts",
+            "",
+            "Two-sided stratified rank comparisons describe selection-associated shifts. The win probability counts ties as half. The chromosome range omits each chromosome in turn and is a sensitivity diagnostic. Strict maximum expectations use within-stratum label permutations with ties.",
+            "",
+            group_md,
+            "",
+            "### Ranked testable copies",
+            "",
+            "| Rank | Label | Group | TE Subfamily | Class | Compartment | Top Functionality | Top Signed Δ | Rank score | Empirical q | Tail-model q (exploratory) | Top Tissue | Top Target / Gene | Stage 1 AVI Phred | Atlas Link |",
+            "|---:|---|---|---|---|---|---|---:|---:|---:|---:|---|---|---:|---|",
         ]
     )
 
-    for rank, (_, r) in enumerate(by_te.head(20).iterrows(), start=1):
-        url = str(r.get("atlas_hotspot_url") or r.get("atlas_locus_url") or "")
+    if not n_disc_testable:
+        lines = lines[:-3] + ["No testable discovery copies to rank."]
+    for rank, (_, r) in enumerate(by_te[~is_ctrl_te & by_te.testable].head(20).iterrows(), start=1):
+        url = next((str(r.get(k)) for k in ("atlas_hotspot_url", "atlas_locus_url") if pd.notna(r.get(k)) and r.get(k)), "")
         link_md = f"[Atlas]({url})" if url else "—"
         avi_val = r.get("max_avi_phred", np.nan)
         avi_str = f"{avi_val:.1f}" if pd.notna(avi_val) else "—"
         lines.append(
             f"| {rank} | `{r.get('pilot_label', r['te_id'])}` | {r.get('pilot_group', '')} | "
             f"`{r['repName']}` | {r['repClass']} | {r['genomic_compartment']} | "
-            f"`{r['top_functionality']}` | `{r['top_signed_raw']:+.3f}` | `{r['max_empirical_z']:.2f}` | "
+            f"`{r['top_functionality']}` | `{r['top_signed_raw']:+.3f}` | `{r['top_empirical_z']:.2f}` | `{r.get('min_fdr_q', float('nan')):.3g}` | `{r.get('min_tail_model_fdr_q', float('nan')):.3g}` | "
             f"{r['top_biosample']} | `{r['top_target_feature']}` | {avi_str} | {link_md} |"
         )
 
     lines.extend(
         [
             "",
-            "### Functionality Breakdown (Positive vs. Negative vs. Discovery vs. Young Low-Mappability)",
+            "### Functionality Breakdown by Cohort Group (`negative_control` rows: controls called when tested against the other controls; `tau` is descriptive only)",
             "",
             func_sum.to_markdown(index=False) if not func_sum.empty else "_No summary rows._",
             "",
-            "### Top Active Tissue × Functionality Combinations",
+            "### Tissue × Functionality Combinations Among Called Copies (empirical and tail screens)",
             "",
             tissue_sum.head(25).to_markdown(index=False)
             if not tissue_sum.empty
             else "_No active tissue rows._",
             "",
-            "### Retrotransposon Subfamily Enrichment (Fisher's Exact + BH FDR)",
+            "### Retrotransposon Subfamily Enrichment (exact test stratified by cCRE class x null stratum, BH FDR over all tested subfamilies)",
             "",
             subfam_df.head(25).to_markdown(index=False)
             if not subfam_df.empty
-            else "_Not enough copies per subfamily in this cohort for enrichment._",
+            else "_No eligible subfamily tests._",
             "",
             "## 3. Visualizations",
             "",
             f"- Calibration across functionalities: `{cal_fig.name}`",
-            f"- TE × Functionality heatmap: `{te_func_fig.name}`",
-            f"- Stage 1 Atlas AVI vs. Stage 2 Perturbation: `{atlas_cmp_fig.name}`",
+            *[f"- `{fig.name}`" for fig in (te_func_fig, atlas_cmp_fig) if fig.exists()],
         ]
     )
     for f_name, f_path in tissue_figs.items():
         lines.append(f"- TE × Tissue heatmap (`{f_name}`): `{f_path.name}`")
 
-    lines.extend(["", "## 4. Deep Mechanistic Dissections (Top Hits)", ""])
-    for d in dissections:
+    if dissections:
+        lines.extend(["", "## 4. Deep Mechanistic Dissections (Top-Ranked Copies; Called Copies First)", ""])
+    elif not top_n_v2:
+        lines.extend(["", "This offline rerun covers Stage 1 and Stage 2 statistics. No fresh Stage 3 follow-up was performed.", ""])
+    for d, d_idx in zip(dissections, dissect_indices):
         lines.append(
             f"### `{d['pilot_label']}` (`{d['te_id']}`)"
+        )
+        d_row = by_te.loc[d_idx]
+        lines.append(
+            f"- **Evidence**: {'empirical screen match (' + str(d_row['empirical_hit_functionalities']) + ')' if is_hit_by_idx.get(d_idx, False) else ('exploratory tail-model candidate (' + str(d_row['tail_model_hit_functionalities']) + ')' if is_cand_by_idx.get(d_idx, False) else 'NOT called - shown for illustration only')} | empirical q = `{d_row.get('min_fdr_q', float('nan')):.3g}` | tail-model q = `{d_row.get('min_tail_model_fdr_q', float('nan')):.3g}`"
         )
         lines.append(
             f"- **Top functionality**: `{d['top_functionality']}` | **Plotted biosample**: `{d['biosample_plotted']}` (`{d['ontology_plotted']}`)"
         )
+        if d.get("ism_track"):
+            scope = (
+                "plotted biosample"
+                if d.get("ism_ontology_matched")
+                else "plotted biosample has no track for this output; strongest track across all biosamples used"
+            )
+            lines.append(
+                f"- **ISM readout**: `{d.get('ism_output')}` track `{d['ism_track']}` ({scope})"
+            )
         if d.get("ism_peak_seq"):
             lines.append(
                 f"- **ISM peak 15-bp sequence** (centered at 1-based `{d.get('ism_peak_pos_1based')}`): `{d['ism_peak_seq']}`"
@@ -897,18 +1019,25 @@ def run_dissection_and_report(
     if not v2_df.empty:
         lines.extend(
             [
-                f"## 4b. AlphaGenome v2 Hybrid Follow-Up (Top {len(v2_indices)} Hits — CpG Methylation, Single-Cell ATAC & Single-Cell RNA)",
+                "## 4b. AlphaGenome v2 follow-up",
                 "",
-                "Each top `v1`-discovered hit was re-evaluated on **AlphaGenome v2** conditioned on its top discovered tissue (`condition_curie`), adding per-CpG `METHYLATION`, `SC_ATAC`, and `SC_GENE_EXPRESSION` alongside `v2` bulk validation (full table in `stage3_v2_followup.tsv`):",
+                f"Returned scores for {int(requested.returned.sum())} of {len(requested)} selected copies. "
+                "See `stage3_coverage.tsv` for evidence labels and missing results. "
+                "The single-seed follow-up uses the leading v1 tissue where supported or a fallback "
+                "from the same functionality. Feature counts vary by output, and there are no v2 controls. "
+                "These maxima are exploratory. Full results are in `stage3_v2_followup.tsv`.",
                 "",
                 v2_df[
                     [
                         "pilot_label",
                         "repName",
+                        "evidence",
                         "biosample_name",
                         "condition_curie",
+                        "condition_is_top_v1_tissue",
                         "v2_output_type",
                         "v2_best_raw_score",
+                        "v2_n_features_scored",
                         "v2_top_target",
                     ]
                 ].head(80).to_markdown(index=False),
@@ -921,7 +1050,9 @@ def run_dissection_and_report(
         [
             "## 5. Genome-Wide Scale-Up Projections",
             "",
-            "| Genome-Wide Tier | Approx. Copies | Stage 1 (Atlas AVI) Est. Wall Time (4 workers) | Stage 2 (1 Mb K=3) Est. Wall Time (if run on top 10%) |",
+            "Linear extrapolation from this run's median API latencies, assuming 4 concurrent requests and ignoring client-side overhead and throttling (measured wall time was about 2-3x higher).",
+            "",
+            f"| Genome-Wide Tier | Approx. Copies | Stage 1 (Atlas AVI) Est. Wall Time | Stage 2 (K={k_seeds}) Est. Wall Time (if run on top 10%) |",
             "|---|---:|---:|---:|",
         ]
     )
@@ -930,8 +1061,8 @@ def run_dissection_and_report(
         ("High-Priority cCRE + Exonized TE Screen", 25_000),
         ("Broad cCRE-Overlapping Genome-Wide Pool", 100_000),
     ):
-        s1_hrs = (n_copies * max(s1_median_s, 1.5)) / (4.0 * 3600.0)
-        s2_hrs = (0.10 * n_copies * max(s2_median_s, 5.0)) / (2.0 * 3600.0)
+        s1_hrs = (n_copies * s1_median_s) / (4.0 * 3600.0)
+        s2_hrs = (0.10 * n_copies * s2_median_s * max(k_seeds, 1)) / (4.0 * 3600.0)
         lines.append(
             f"| {tier_name} | {n_copies:,} | ~{s1_hrs:.1f} h | ~{s2_hrs:.1f} h |"
         )

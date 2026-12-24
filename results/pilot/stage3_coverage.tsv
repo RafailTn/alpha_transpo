@@ -1,0 +1,7 @@
+te_id	pilot_label	top_functionality	returned	evidence
+chr1:159077079-159077518:-:MER41E	pos_MER41_AIM2	tss_promoter	True	tail_model_exploratory
+chr7:35676384-35677409:-:L1MC5a	disc_LINE_ccre_01	tf_binding	True	illustrative
+chr22:36258502-36259070:-:MER41G	pos_MER41_APOL1	tss_promoter	True	illustrative
+chr6:106550984-106551672:-:L1PA16	disc_LINE_ccre_02	splicing	True	illustrative
+chr2:99470361-99470953:+:LTR10C	pos_LTR10_dELS_enhancer	splicing	True	illustrative
+chr19:4924826-4925126:-:AluSz	disc_SINE_ccre_02	tss_promoter	True	illustrative

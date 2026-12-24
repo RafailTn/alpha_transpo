@@ -1,0 +1,15 @@
+{
+  "cohort": "data/tier1_nonltr/tier1_nonltr_cohort.parquet",
+  "chunks_done": 1011,
+  "chunks_total": 1011,
+  "copies_done": 2021509,
+  "copies_total": 2021509,
+  "percent_complete": 100.0,
+  "newly_scored_this_session": 2021509,
+  "errors_this_session": 621,
+  "current_milestone": "M4_tier1_non_cCRE",
+  "sustained_copies_per_s": 9.44,
+  "elapsed_hours": 59.463,
+  "eta_hours_remaining": 0.0,
+  "updated_at": "2026-12-22 12:25:06"
+}

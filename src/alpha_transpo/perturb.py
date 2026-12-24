@@ -189,77 +189,109 @@ def choose_perturbation_window(
     return int(p_start), int(p_end)
 
 
+CACHE_SCHEMA_VERSION = 2
+
+_CACHE_STR_COLS: tuple[str, ...] = (
+    "functionality",
+    "output_type_str",
+    "variant_scorer",
+    "biosample_name",
+    "biosample_type",
+    "ontology_curie",
+    "gene_name",
+    "gene_id",
+    "gene_type",
+    "histone_mark",
+    "transcription_factor",
+    "track_name",
+    "track_strand",
+    "junction",
+)
+
+
+def functionality_for_scorer(variant_scorer: str, output_type: str) -> str:
+    """Map a scored row to one of the 8 functionalities.
+
+    The scorer identity takes precedence over ``output_type``: ``PolyadenylationScorer``
+    reports ``output_type == RNA_SEQ`` and would otherwise be pooled with the
+    ``GeneMaskLFCScorer`` gene-expression scores, which are on a different scale.
+    """
+    if "polyadenylation" in str(variant_scorer).lower():
+        return "polyadenylation"
+    return map_output_type_to_functionality(output_type)
+
+
 def _compact_tidy_scores(
     tidy_df: pd.DataFrame,
     *,
     min_abs_raw: float = 0.05,
     keep_top_per_scorer: int = 25,
 ) -> pd.DataFrame:
-    """Keep all meaningful tissue x gene x modality rows plus top rows per scorer."""
+    """Keep all rows above the storage floor plus the top rows per scorer.
+
+    Rows below the floor are dropped only to bound storage; downstream aggregation treats a
+    missing (TE, track) row as an effect of ~0 (|raw| < floor), never as "not measured".
+    Every column needed to identify a track uniquely (scorer, track name, strand, junction)
+    is kept so that distinct tracks are never merged during aggregation.
+    """
     if tidy_df is None or tidy_df.empty:
         return pd.DataFrame()
 
     df = tidy_df.copy()
     if "gene_name" not in df.columns:
         df["gene_name"] = df["gene_symbol"] if "gene_symbol" in df.columns else ""
-    if "gene_id" not in df.columns:
-        df["gene_id"] = ""
-    if "biosample_name" not in df.columns:
-        df["biosample_name"] = "Consensus"
-    if "biosample_type" not in df.columns:
-        df["biosample_type"] = ""
-    if "ontology_curie" not in df.columns:
-        df["ontology_curie"] = "N/A"
-    if "histone_mark" not in df.columns:
-        df["histone_mark"] = ""
-    if "transcription_factor" not in df.columns:
-        df["transcription_factor"] = ""
     if "track_name" not in df.columns:
         df["track_name"] = df["name"] if "name" in df.columns else ""
+    defaults = {
+        "gene_id": "",
+        "gene_type": "",
+        "biosample_name": "",
+        "biosample_type": "",
+        "ontology_curie": "",
+        "histone_mark": "",
+        "transcription_factor": "",
+        "track_strand": "",
+        "variant_scorer": "",
+    }
+    for col, default in defaults.items():
+        if col not in df.columns:
+            df[col] = default
 
+    if "junction_Start" in df.columns and "junction_End" in df.columns:
+        has_j = df["junction_Start"].notna() & df["junction_End"].notna()
+        junction = pd.Series("", index=df.index, dtype=object)
+        junction[has_j] = (
+            df.loc[has_j, "junction_Start"].astype("int64").astype(str)
+            + "-"
+            + df.loc[has_j, "junction_End"].astype("int64").astype(str)
+        )
+        df["junction"] = junction
+    else:
+        df["junction"] = ""
+
+    df["variant_scorer"] = df["variant_scorer"].astype(str)
     df["output_type_str"] = (
         df["output_type"].astype(str).str.replace("OutputType.", "", regex=False)
     )
-    df["functionality"] = df["output_type_str"].map(map_output_type_to_functionality)
-    df["raw_score"] = pd.to_numeric(df["raw_score"], errors="coerce").fillna(0.0)
-    df["quantile_score"] = pd.to_numeric(df["quantile_score"], errors="coerce").fillna(0.0)
+    df["functionality"] = [
+        functionality_for_scorer(vs, ot)
+        for vs, ot in zip(df["variant_scorer"], df["output_type_str"])
+    ]
+    df["raw_score"] = pd.to_numeric(df["raw_score"], errors="coerce")
+    df = df[df["raw_score"].notna()].copy()
+    df["quantile_score"] = pd.to_numeric(df["quantile_score"], errors="coerce")
     df["abs_raw"] = df["raw_score"].abs()
 
-    # Use a tighter noise floor for CONTACT_MAPS (smaller raw scale) and min_abs_raw for others.
+    # Use a tighter storage floor for CONTACT_MAPS (smaller raw scale) and min_abs_raw for others.
     floor = np.where(df["functionality"] == "chromatin_3d", 0.015, min_abs_raw)
-    df["_rank_in_type"] = df.groupby("output_type_str")["abs_raw"].rank(
+    df["_rank_in_scorer"] = df.groupby("variant_scorer")["abs_raw"].rank(
         ascending=False, method="first"
     )
-    keep_mask = (df["abs_raw"] >= floor) | (df["_rank_in_type"] <= keep_top_per_scorer)
+    keep_mask = (df["abs_raw"] >= floor) | (df["_rank_in_scorer"] <= keep_top_per_scorer)
     out = df.loc[keep_mask].copy()
 
-    keep_cols = [
-        "functionality",
-        "output_type_str",
-        "biosample_name",
-        "biosample_type",
-        "ontology_curie",
-        "gene_name",
-        "gene_id",
-        "histone_mark",
-        "transcription_factor",
-        "track_name",
-        "raw_score",
-        "quantile_score",
-    ]
-    out = out[keep_cols]
-    for c in (
-        "functionality",
-        "output_type_str",
-        "biosample_name",
-        "biosample_type",
-        "ontology_curie",
-        "gene_name",
-        "gene_id",
-        "histone_mark",
-        "transcription_factor",
-        "track_name",
-    ):
+    out = out[[*_CACHE_STR_COLS, "raw_score", "quantile_score"]]
+    for c in _CACHE_STR_COLS:
         out[c] = out[c].fillna("").astype(str)
     return out
 
@@ -332,6 +364,7 @@ def perturb_single_te(
         compact["perturbed_start0"] = int(p_start)
         compact["perturbed_end0"] = int(p_end)
         compact["perturbed_len"] = int(p_end - p_start)
+        compact["storage_floor"] = min_abs_raw
         compact["api_elapsed_s"] = round(elapsed, 2)
         seed_frames.append(compact)
 
@@ -340,26 +373,50 @@ def perturb_single_te(
     return pd.concat(seed_frames, ignore_index=True)
 
 
+def _compatible_cache(df: pd.DataFrame, tid: str, span: tuple[int, int], floor: float) -> bool:
+    required = {"te_id", "variant_scorer", "perturbed_start0", "perturbed_end0",
+                "perturbed_len", "rep_idx", "seed"}
+    if df.empty or not required.issubset(df) or df[list(required)].isna().any().any():
+        return False
+    if not (df.te_id.eq(tid).all() and df.variant_scorer.ne("").all()
+            and df.perturbed_start0.eq(span[0]).all() and df.perturbed_end0.eq(span[1]).all()
+            and df.perturbed_len.eq(span[1] - span[0]).all()):
+        return False
+    if "storage_floor" in df:
+        if not df.storage_floor.eq(floor).all():
+            return False
+    elif floor != 0.05:
+        return False
+    return all(int(seed) == deterministic_seed_for_te(tid, int(rep))
+               for rep, seed in df[["rep_idx", "seed"]].drop_duplicates().itertuples(index=False))
+
+
 def run_stage2_perturbations(
     cohort_path: Path,
     *,
     stage1_summary_path: Path | None = None,
     cache_dir: Path | None = None,
     n_seeds: int = 3,
+    seed_indices: Sequence[int] | None = None,
     workers: int = 4,
     max_window_bp: int = 1500,
     min_abs_raw: float = 0.05,
     force: bool = False,
 ) -> Path:
-    """Run Stage 2 perturbations in parallel with per-TE checkpointing (supports upgrading K=1 -> K=3)."""
+    """Run Stage 2 perturbations in parallel with per-TE checkpointing.
+
+    ``seed_indices`` selects explicit replicate indices (default ``range(n_seeds)``).
+    """
     ensure_dirs()
     c_dir = cache_dir or (CACHE_DIR / "stage2_perturb")
     c_dir.mkdir(parents=True, exist_ok=True)
 
     cohort_df = pl.read_parquet(cohort_path)
     hotspot_map: dict[str, int] = {}
-    if stage1_summary_path and stage1_summary_path.exists():
-        s1 = pl.read_parquet(stage1_summary_path)
+    if stage1_summary_path:
+        s1 = pl.read_parquet(stage1_summary_path, columns=["te_id", "hotspot_pos_1based"])
+        if s1["te_id"].n_unique() != len(s1):
+            raise ValueError("Stage 1 has duplicate IDs")
         for r in s1.iter_rows(named=True):
             if r.get("hotspot_pos_1based"):
                 hotspot_map[str(r["te_id"])] = int(r["hotspot_pos_1based"])
@@ -371,9 +428,13 @@ def run_stage2_perturbations(
         if probed_max > 0 and max_window_bp > probed_max:
             max_window_bp = probed_max
 
+    if stage1_summary_path:
+        for tid, start, end in cohort_df.select("te_id", "start", "end").iter_rows():
+            if end - start > max_window_bp and not start < hotspot_map.get(tid, 0) <= end:
+                raise ValueError(f"{tid}: missing or invalid Stage 1 hotspot for long copy")
     scorers = get_differential_scorers()
     rows = cohort_df.to_dicts()
-    target_reps = set(range(n_seeds))
+    target_reps = set(seed_indices) if seed_indices is not None else set(range(n_seeds))
 
     def _process_one(row: dict[str, Any]) -> bool:
         te_id = str(row["te_id"])
@@ -382,6 +443,12 @@ def run_stage2_perturbations(
         done_reps: set[int] = set()
         if cache_file.exists() and not force:
             existing_df = pd.read_parquet(cache_file)
+            span = choose_perturbation_window(int(row["start"]), int(row["end"]),
+                max_window_bp=max_window_bp, hotspot_pos_1based=hotspot_map.get(te_id))
+            if not _compatible_cache(existing_df, te_id, span, min_abs_raw):
+                existing_df = pd.DataFrame()
+            elif "storage_floor" not in existing_df:
+                existing_df["storage_floor"] = 0.05
             if not existing_df.empty and "rep_idx" in existing_df.columns:
                 done_reps = set(int(x) for x in existing_df["rep_idx"].unique())
         missing_reps = sorted(target_reps - done_reps)
@@ -403,8 +470,10 @@ def run_stage2_perturbations(
             if not existing_df.empty
             else new_df
         )
-        if not combined.empty:
-            combined.to_parquet(cache_file, index=False)
+        if not combined.empty and target_reps.issubset(set(combined.rep_idx)):
+            tmp = cache_file.with_suffix(".parquet.tmp")
+            combined.to_parquet(tmp, index=False)
+            tmp.replace(cache_file)
             return True
         return False
 
@@ -431,6 +500,8 @@ def run_stage2_perturbations(
                 except Exception as exc:
                     logger.error("Stage 2 failed for %s: %s", futures[fut], exc)
 
+    if completed != len(rows):
+        raise RuntimeError(f"Only {completed}/{len(rows)} Stage 2 caches completed. Resume before aggregation.")
     logger.info("Stage 2 complete: %d/%d TE copies cached in %s.", completed, len(rows), c_dir)
     return c_dir
 
@@ -446,8 +517,16 @@ def run_two_pass_stage2(
     confirm_top_n: int = 400,
 ) -> tuple[Path, Path]:
     """Two-pass Stage 2:
-    Pass 2a: Fast K=1 triage across all Stage 2 candidates.
-    Pass 2b: Full K=3 replicate confirmation on top triage hits + all negative controls.
+    Pass 2a: Fast K=1 triage (seed 0) across all Stage 2 candidates.
+    Pass 2b: K=3 confirmation on top triage hits + all negative controls using FRESH seeds
+             1-3. Seed 0 is used only for selection and must be excluded from the confirmation
+             statistic (``aggregate --skip-triage-seed``); otherwise selected copies carry a
+             winner's-curse bias that the unselected controls do not.
+    CAVEAT: this path is for cheap triage of very large candidate sets, not for inference.
+    Confirmed copies were selected on a seed-0 score at the same locus, which fresh seeds do not
+    undo (the locus, not the seed, drives most of the score), whereas controls are unselected;
+    and BH over the confirmed copies ignores the triage step. FDR is therefore NOT controlled
+    for results from this path. For calibrated results run ``perturb --seeds 3`` on every copy.
     """
     # Pass 2a: K=1 across full Stage 2 candidate set
     logger.info("=== Stage 2 Pass 2a: Fast K=1 triage across %s ===", cohort_path)
@@ -468,7 +547,8 @@ def run_two_pass_stage2(
         p = cache_dir / f"{_safe_cache_name(te_id)}.parquet"
         if not p.exists():
             continue
-        df_p = pd.read_parquet(p, columns=["functionality", "raw_score"])
+        df_p = pd.read_parquet(p, columns=["functionality", "raw_score", "rep_idx"])
+        df_p = df_p[df_p.rep_idx == 0]
         if df_p.empty:
             continue
         # Score activating strength (raw_score < 0 -> WT > Shuffled) and bidirectional gene/splicing/3D strength.
@@ -523,7 +603,7 @@ def run_two_pass_stage2(
         confirm_cohort_path,
         stage1_summary_path=stage1_summary_path,
         cache_dir=cache_dir,
-        n_seeds=3,
+        seed_indices=(1, 2, 3),
         workers=workers,
         max_window_bp=max_window_bp,
     )

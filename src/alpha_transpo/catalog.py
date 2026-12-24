@@ -34,7 +34,20 @@ YOUNG_TE_PREFIXES = (
     "L1PA3",
     "SVA_",
     "LTR5_Hs",
-    "HERVK",
+    "HERVK-int",
+)
+ALWAYS_YOUNG_SUBFAMILIES = ("SVA_E", "SVA_F", "L1HS")
+
+# Priority used when a copy overlaps cCREs of more than one class.
+CCRE_CLASS_PRIORITY = (
+    "PLS",
+    "pELS",
+    "dELS",
+    "CA-H3K4me3",
+    "CA-CTCF",
+    "CA-TF",
+    "TF",
+    "CA",
 )
 
 
@@ -162,8 +175,13 @@ def _flag_low_mappability(rep_names: pl.Series, milli_div: pl.Series) -> pl.Seri
     expr = pl.lit(False)
     for pref in YOUNG_TE_PREFIXES:
         expr = expr | pl.col("repName").str.starts_with(pref)
+    # milliDiv under-estimates the youth of SVA_E/F (VNTR inflates divergence) and L1HS, so
+    # the youngest human-specific subfamilies are flagged regardless of divergence.
     tmp = pl.DataFrame({"repName": rep_names, "milliDiv": milli_div}).select(
-        (expr & (pl.col("milliDiv") < 50)).alias("flag")
+        (
+            (expr & (pl.col("milliDiv") < 50))
+            | pl.col("repName").is_in(list(ALWAYS_YOUNG_SUBFAMILIES))
+        ).alias("flag")
     )
     return tmp["flag"]
 
@@ -252,11 +270,32 @@ def build_hg38_catalog(
         & (gtf_df["gene_type"] == "protein_coding")
         & (gtf_df["Chromosome"].isin(CANONICAL_CHROMS))
     ].copy()
-    # GTF coordinates are 1-based inclusive -> convert to 0-based half-open for interval math.
-    pc_genes["start0"] = pc_genes["Start"].astype(np.int64) - 1
+    # AlphaGenome's GTF feather is already 0-based half-open (e.g. TP53 Start=7661778 vs
+    # GENCODE 1-based 7661779), so Start/End are used as-is for interval math.
+    pc_genes["start0"] = pc_genes["Start"].astype(np.int64)
     pc_genes["end0"] = pc_genes["End"].astype(np.int64)
-    pc_genes["tss0"] = np.where(
+    # TSS = 5' end of the Ensembl-canonical (MANE Select where defined) transcript. The gene
+    # record's own 5' extremity is the most distal TSS of ANY transcript (incl. read-through
+    # isoforms) and can sit >50 kb from the principal promoter.
+    canon = gtf_df[
+        (gtf_df["Feature"] == "transcript")
+        & gtf_df["tag"].astype(str).str.contains("Ensembl_canonical", regex=False)
+    ]
+    canon_tss = pd.Series(
+        np.where(
+            canon["Strand"] == "+",
+            canon["Start"].astype(np.int64),
+            canon["End"].astype(np.int64) - 1,
+        ),
+        index=canon["gene_id"].astype(str).to_numpy(),
+    )
+    canon_tss = canon_tss[~canon_tss.index.duplicated()]
+    gene_extremity_tss = np.where(
         pc_genes["Strand"] == "+", pc_genes["start0"], pc_genes["end0"] - 1
+    )
+    mapped_tss = pc_genes["gene_id"].astype(str).map(canon_tss)
+    pc_genes["tss0"] = np.where(mapped_tss.notna(), mapped_tss, gene_extremity_tss).astype(
+        np.int64
     )
 
     exons_df = gtf_df[
@@ -338,14 +377,14 @@ def build_hg38_catalog(
         # Exon, UTR, gene-body, and TSS-promoter overlaps.
         ex_chr = exons_df[exons_df["Chromosome"] == chrom]
         ex_s, ex_e = _merge_intervals(
-            ex_chr["Start"].to_numpy(dtype=np.int64) - 1,
+            ex_chr["Start"].to_numpy(dtype=np.int64),
             ex_chr["End"].to_numpy(dtype=np.int64),
         )
         in_exon = _overlaps_merged(q_starts, q_ends, ex_s, ex_e)
 
         utr_chr = utr_df[utr_df["Chromosome"] == chrom]
         utr_s, utr_e = _merge_intervals(
-            utr_chr["Start"].to_numpy(dtype=np.int64) - 1,
+            utr_chr["Start"].to_numpy(dtype=np.int64),
             utr_chr["End"].to_numpy(dtype=np.int64),
         )
         in_utr = _overlaps_merged(q_starts, q_ends, utr_s, utr_e)
@@ -354,7 +393,7 @@ def build_hg38_catalog(
         tx_chr = transcripts_df[transcripts_df["Chromosome"] == chrom]
         tx_tss = np.where(
             tx_chr["Strand"].to_numpy() == "+",
-            tx_chr["Start"].to_numpy(dtype=np.int64) - 1,
+            tx_chr["Start"].to_numpy(dtype=np.int64),
             tx_chr["End"].to_numpy(dtype=np.int64) - 1,
         )
         prom_s, prom_e = _merge_intervals(
@@ -380,7 +419,19 @@ def build_hg38_catalog(
         # ENCODE cCRE class overlap.
         if chrom in ccre_by_chrom:
             cs, ce, clab = ccre_by_chrom[chrom]
-            ccre_class = _annotate_point_intervals(q_starts, q_ends, cs, ce, clab)
+            # A copy can overlap several cCREs of different classes: assign the class by an
+            # explicit priority (promoter > enhancers > other), not by genomic position.
+            ccre_class = np.full(len(q_starts), "none", dtype=object)
+            present = set(np.unique(clab).tolist())
+            ordered = [c for c in CCRE_CLASS_PRIORITY if c in present] + sorted(
+                present - set(CCRE_CLASS_PRIORITY)
+            )
+            for cls in reversed(ordered):
+                m_cls = clab == cls
+                hit_cls = _annotate_point_intervals(
+                    q_starts, q_ends, cs[m_cls], ce[m_cls], clab[m_cls]
+                )
+                ccre_class = np.where(hit_cls != "none", hit_cls, ccre_class)
         else:
             ccre_class = np.full(len(q_starts), "none", dtype=object)
 

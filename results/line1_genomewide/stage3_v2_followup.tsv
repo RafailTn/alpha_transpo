@@ -1,0 +1,378 @@
+te_id	pilot_label	repName	condition_curie	biosample_name	condition_is_top_v1_tissue	v2_output_type	v2_functionality	v2_best_raw_score	v2_best_quantile	v2_top_target	v2_n_features_scored	evidence
+chr3:111484706-111484837:+:L1M7	M3_tier2_other_cCRE_prom_207060	L1M7	EFO:0002106	A673	True	METHYLATION	dna_methylation	1.0154293775558472		CpG:111484681	12	tail_model_exploratory
+chr3:111484706-111484837:+:L1M7	M3_tier2_other_cCRE_prom_207060	L1M7	EFO:0002106	A673	True	SC_ATAC	sc_chromatin_accessibility	-2.2219533920288086			5	tail_model_exploratory
+chr3:111484706-111484837:+:L1M7	M3_tier2_other_cCRE_prom_207060	L1M7	EFO:0002106	A673	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.5466063022613525		ENSG00000239311	105	tail_model_exploratory
+chr3:111484706-111484837:+:L1M7	M3_tier2_other_cCRE_prom_207060	L1M7	EFO:0002106	A673	True	RNA_SEQ	gene_expression	-0.16285228729248047		CD96	75	tail_model_exploratory
+chr3:111484706-111484837:+:L1M7	M3_tier2_other_cCRE_prom_207060	L1M7	EFO:0002106	A673	True	CAGE	tss_promoter	-0.1776103526353836			4	tail_model_exploratory
+chr3:111484706-111484837:+:L1M7	M3_tier2_other_cCRE_prom_207060	L1M7	EFO:0002106	A673	True	ATAC	chromatin_accessibility	-2.427643299102783			2	tail_model_exploratory
+chr3:111484706-111484837:+:L1M7	M3_tier2_other_cCRE_prom_207060	L1M7	EFO:0002106	A673	True	DNASE	chromatin_accessibility	-3.5291333198547363			2	tail_model_exploratory
+chr3:111484706-111484837:+:L1M7	M3_tier2_other_cCRE_prom_207060	L1M7	EFO:0002106	A673	True	CHIP_TF	tf_binding	-2.8962483406066895		POLR2G	911	tail_model_exploratory
+chr3:111484706-111484837:+:L1M7	M3_tier2_other_cCRE_prom_207060	L1M7	EFO:0002106	A673	True	CHIP_HISTONE	histone_marks	-3.2130470275878906		H3K27ac	43	tail_model_exploratory
+chr3:111484706-111484837:+:L1M7	M3_tier2_other_cCRE_prom_207060	L1M7	EFO:0002106	A673	True	SPLICE_SITES	splicing	0.004787085112184286		CD96	2	tail_model_exploratory
+chr4:74682582-74683833:-:L1MA2	M3_tier2_other_cCRE_prom_43925	L1MA2	EFO:0002150	Caki2	True	METHYLATION	dna_methylation	-0.4264538288116455		CpG:74682341	8	tail_model_exploratory
+chr4:74682582-74683833:-:L1MA2	M3_tier2_other_cCRE_prom_43925	L1MA2	EFO:0002150	Caki2	True	SC_ATAC	sc_chromatin_accessibility	-4.451643466949463			5	tail_model_exploratory
+chr4:74682582-74683833:-:L1MA2	M3_tier2_other_cCRE_prom_43925	L1MA2	EFO:0002150	Caki2	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.2925351858139038		BTC	112	tail_model_exploratory
+chr4:74682582-74683833:-:L1MA2	M3_tier2_other_cCRE_prom_43925	L1MA2	EFO:0002150	Caki2	True	RNA_SEQ	gene_expression	-0.37013566493988037		BTC	80	tail_model_exploratory
+chr4:74682582-74683833:-:L1MA2	M3_tier2_other_cCRE_prom_43925	L1MA2	EFO:0002150	Caki2	True	CAGE	tss_promoter	-0.37193557620048523			4	tail_model_exploratory
+chr4:74682582-74683833:-:L1MA2	M3_tier2_other_cCRE_prom_43925	L1MA2	EFO:0002150	Caki2	True	ATAC	chromatin_accessibility	-3.278108596801758			2	tail_model_exploratory
+chr4:74682582-74683833:-:L1MA2	M3_tier2_other_cCRE_prom_43925	L1MA2	EFO:0002150	Caki2	True	DNASE	chromatin_accessibility	-5.195987701416016			2	tail_model_exploratory
+chr4:74682582-74683833:-:L1MA2	M3_tier2_other_cCRE_prom_43925	L1MA2	EFO:0002150	Caki2	True	CHIP_TF	tf_binding	-3.0086259841918945		ZNF687	911	tail_model_exploratory
+chr4:74682582-74683833:-:L1MA2	M3_tier2_other_cCRE_prom_43925	L1MA2	EFO:0002150	Caki2	True	CHIP_HISTONE	histone_marks	-3.780038833618164		H3K27ac	43	tail_model_exploratory
+chr13:52569964-52570306:-:L1PA16	M2_tier3_CTCF_exon_UTR_37095	L1PA16	EFO:0003042	H1-hESC	True	METHYLATION	dna_methylation	1.1329572200775146		CpG:52570434	16	tail_model_exploratory
+chr13:52569964-52570306:-:L1PA16	M2_tier3_CTCF_exon_UTR_37095	L1PA16	EFO:0003042	H1-hESC	True	SC_ATAC	sc_chromatin_accessibility	-1.671112060546875			5	tail_model_exploratory
+chr13:52569964-52570306:-:L1PA16	M2_tier3_CTCF_exon_UTR_37095	L1PA16	EFO:0003042	H1-hESC	True	SC_GENE_EXPRESSION	sc_gene_expression	-2.255711317062378		ENSG00000291255	217	tail_model_exploratory
+chr13:52569964-52570306:-:L1PA16	M2_tier3_CTCF_exon_UTR_37095	L1PA16	EFO:0003042	H1-hESC	True	RNA_SEQ	gene_expression	-1.4484095573425293		ENSG00000291255	160	tail_model_exploratory
+chr13:52569964-52570306:-:L1PA16	M2_tier3_CTCF_exon_UTR_37095	L1PA16	EFO:0003042	H1-hESC	True	CAGE	tss_promoter	-0.081954225897789			4	tail_model_exploratory
+chr13:52569964-52570306:-:L1PA16	M2_tier3_CTCF_exon_UTR_37095	L1PA16	EFO:0003042	H1-hESC	True	ATAC	chromatin_accessibility	-1.3483572006225586			2	tail_model_exploratory
+chr13:52569964-52570306:-:L1PA16	M2_tier3_CTCF_exon_UTR_37095	L1PA16	EFO:0003042	H1-hESC	True	DNASE	chromatin_accessibility	-1.374753475189209			2	tail_model_exploratory
+chr13:52569964-52570306:-:L1PA16	M2_tier3_CTCF_exon_UTR_37095	L1PA16	EFO:0003042	H1-hESC	True	CHIP_TF	tf_binding	-2.251462936401367		RAD21	911	tail_model_exploratory
+chr13:52569964-52570306:-:L1PA16	M2_tier3_CTCF_exon_UTR_37095	L1PA16	EFO:0003042	H1-hESC	True	CHIP_HISTONE	histone_marks	-2.3856897354125977		H3K4me2	43	tail_model_exploratory
+chr11:65306109-65306284:+:L1ME4b	M3_tier2_other_cCRE_prom_552342	L1ME4b	EFO:0001187	HepG2	True	METHYLATION	dna_methylation	2.852950096130371		CpG:65306060	50	tail_model_exploratory
+chr11:65306109-65306284:+:L1ME4b	M3_tier2_other_cCRE_prom_552342	L1ME4b	EFO:0001187	HepG2	True	SC_ATAC	sc_chromatin_accessibility	-3.8260202407836914			5	tail_model_exploratory
+chr11:65306109-65306284:+:L1ME4b	M3_tier2_other_cCRE_prom_552342	L1ME4b	EFO:0001187	HepG2	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.8505192995071411		ENSG00000287917	714	tail_model_exploratory
+chr11:65306109-65306284:+:L1ME4b	M3_tier2_other_cCRE_prom_552342	L1ME4b	EFO:0001187	HepG2	True	RNA_SEQ	gene_expression	-1.227400302886963		ENSG00000287917	515	tail_model_exploratory
+chr11:65306109-65306284:+:L1ME4b	M3_tier2_other_cCRE_prom_552342	L1ME4b	EFO:0001187	HepG2	True	CAGE	tss_promoter	-1.6127889156341553			4	tail_model_exploratory
+chr11:65306109-65306284:+:L1ME4b	M3_tier2_other_cCRE_prom_552342	L1ME4b	EFO:0001187	HepG2	True	ATAC	chromatin_accessibility	-4.029266834259033			2	tail_model_exploratory
+chr11:65306109-65306284:+:L1ME4b	M3_tier2_other_cCRE_prom_552342	L1ME4b	EFO:0001187	HepG2	True	DNASE	chromatin_accessibility	-5.118434429168701			2	tail_model_exploratory
+chr11:65306109-65306284:+:L1ME4b	M3_tier2_other_cCRE_prom_552342	L1ME4b	EFO:0001187	HepG2	True	CHIP_TF	tf_binding	-5.952536582946777		FOXA1	911	tail_model_exploratory
+chr11:65306109-65306284:+:L1ME4b	M3_tier2_other_cCRE_prom_552342	L1ME4b	EFO:0001187	HepG2	True	CHIP_HISTONE	histone_marks	-5.171818733215332		H3K4me2	43	tail_model_exploratory
+chr11:65306109-65306284:+:L1ME4b	M3_tier2_other_cCRE_prom_552342	L1ME4b	EFO:0001187	HepG2	True	SPLICE_SITES	splicing	0.0709676742553711		ENSG00000285816	2	tail_model_exploratory
+chr11:27219703-27225730:+:L1PA2	M1_tier4_PLS_pELS_16847	L1PA2	EFO:0002067	K562	True	METHYLATION	dna_methylation	-1.6519594192504883		CpG:27219085	14	tail_model_exploratory
+chr11:27219703-27225730:+:L1PA2	M1_tier4_PLS_pELS_16847	L1PA2	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-2.649921417236328			5	tail_model_exploratory
+chr11:27219703-27225730:+:L1PA2	M1_tier4_PLS_pELS_16847	L1PA2	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-3.9934022426605225		BBOX1-AS1	98	tail_model_exploratory
+chr11:27219703-27225730:+:L1PA2	M1_tier4_PLS_pELS_16847	L1PA2	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-4.291604042053223		BBOX1-AS1	75	tail_model_exploratory
+chr11:27219703-27225730:+:L1PA2	M1_tier4_PLS_pELS_16847	L1PA2	EFO:0002067	K562	True	CAGE	tss_promoter	-0.9867207407951355			4	tail_model_exploratory
+chr11:27219703-27225730:+:L1PA2	M1_tier4_PLS_pELS_16847	L1PA2	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-1.7745018005371094			2	tail_model_exploratory
+chr11:27219703-27225730:+:L1PA2	M1_tier4_PLS_pELS_16847	L1PA2	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-0.5822701454162598			2	tail_model_exploratory
+chr11:27219703-27225730:+:L1PA2	M1_tier4_PLS_pELS_16847	L1PA2	EFO:0002067	K562	True	CHIP_TF	tf_binding	-5.25344705581665		POLR2G	911	tail_model_exploratory
+chr11:27219703-27225730:+:L1PA2	M1_tier4_PLS_pELS_16847	L1PA2	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-3.620573043823242		H3K4me3	43	tail_model_exploratory
+chr1:75375826-75377085:+:L1PA2	M3_tier2_other_cCRE_prom_503211	L1PA2	EFO:0002067	K562	True	METHYLATION	dna_methylation	-2.169956684112549		CpG:75375447	20	tail_model_exploratory
+chr1:75375826-75377085:+:L1PA2	M3_tier2_other_cCRE_prom_503211	L1PA2	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-3.670933723449707			5	tail_model_exploratory
+chr1:75375826-75377085:+:L1PA2	M3_tier2_other_cCRE_prom_503211	L1PA2	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-2.248729705810547		SLC44A5	133	tail_model_exploratory
+chr1:75375826-75377085:+:L1PA2	M3_tier2_other_cCRE_prom_503211	L1PA2	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-3.0934643745422363		SLC44A5	95	tail_model_exploratory
+chr1:75375826-75377085:+:L1PA2	M3_tier2_other_cCRE_prom_503211	L1PA2	EFO:0002067	K562	True	CAGE	tss_promoter	-1.1028521060943604			4	tail_model_exploratory
+chr1:75375826-75377085:+:L1PA2	M3_tier2_other_cCRE_prom_503211	L1PA2	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-2.6883983612060547			2	tail_model_exploratory
+chr1:75375826-75377085:+:L1PA2	M3_tier2_other_cCRE_prom_503211	L1PA2	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-2.626877546310425			2	tail_model_exploratory
+chr1:75375826-75377085:+:L1PA2	M3_tier2_other_cCRE_prom_503211	L1PA2	EFO:0002067	K562	True	CHIP_TF	tf_binding	-4.614628791809082		RBFOX2	911	tail_model_exploratory
+chr1:75375826-75377085:+:L1PA2	M3_tier2_other_cCRE_prom_503211	L1PA2	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-3.982919692993164		H3K4me3	43	tail_model_exploratory
+chr1:75375826-75377085:+:L1PA2	M3_tier2_other_cCRE_prom_503211	L1PA2	EFO:0002067	K562	True	SPLICE_SITES	splicing	0.8652876615524292		SLC44A5	2	tail_model_exploratory
+chr5:116307940-116309002:-:L1ME2	M3_tier2_other_cCRE_prom_532127	L1ME2	EFO:0002824	HCT116	True	METHYLATION	dna_methylation	0.05035901069641113		CpG:116307622	8	tail_model_exploratory
+chr5:116307940-116309002:-:L1ME2	M3_tier2_other_cCRE_prom_532127	L1ME2	EFO:0002824	HCT116	True	SC_ATAC	sc_chromatin_accessibility	-0.01952219009399414			5	tail_model_exploratory
+chr5:116307940-116309002:-:L1ME2	M3_tier2_other_cCRE_prom_532127	L1ME2	EFO:0002824	HCT116	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.10138440132141113		ENSG00000250015	147	tail_model_exploratory
+chr5:116307940-116309002:-:L1ME2	M3_tier2_other_cCRE_prom_532127	L1ME2	EFO:0002824	HCT116	True	RNA_SEQ	gene_expression	-0.4810178279876709		ENSG00000250015	105	tail_model_exploratory
+chr5:116307940-116309002:-:L1ME2	M3_tier2_other_cCRE_prom_532127	L1ME2	EFO:0002824	HCT116	True	CAGE	tss_promoter	-0.049122780561447144			4	tail_model_exploratory
+chr5:116307940-116309002:-:L1ME2	M3_tier2_other_cCRE_prom_532127	L1ME2	EFO:0002824	HCT116	True	ATAC	chromatin_accessibility	-0.09897685050964355			2	tail_model_exploratory
+chr5:116307940-116309002:-:L1ME2	M3_tier2_other_cCRE_prom_532127	L1ME2	EFO:0002824	HCT116	True	DNASE	chromatin_accessibility	-0.18858003616333008			2	tail_model_exploratory
+chr5:116307940-116309002:-:L1ME2	M3_tier2_other_cCRE_prom_532127	L1ME2	EFO:0002824	HCT116	True	CHIP_TF	tf_binding	-0.8864154815673828		SETDB1	911	tail_model_exploratory
+chr5:116307940-116309002:-:L1ME2	M3_tier2_other_cCRE_prom_532127	L1ME2	EFO:0002824	HCT116	True	CHIP_HISTONE	histone_marks	-1.383164405822754		H3K9me3	43	tail_model_exploratory
+chr5:116307940-116309002:-:L1ME2	M3_tier2_other_cCRE_prom_532127	L1ME2	EFO:0002824	HCT116	True	SPLICE_SITES	splicing	0.056063950061798096		COMMD10	2	tail_model_exploratory
+chr3:160536841-160537006:-:L1ME4a	M4_tier1_non_cCRE_281750	L1ME4a	UBERON:0010414	omental fat pad	True	METHYLATION	dna_methylation	0.1799182891845703		CpG:160536823	10	tail_model_exploratory
+chr3:160536841-160537006:-:L1ME4a	M4_tier1_non_cCRE_281750	L1ME4a	UBERON:0010414	omental fat pad	True	SC_ATAC	sc_chromatin_accessibility	-0.02203369140625			5	tail_model_exploratory
+chr3:160536841-160537006:-:L1ME4a	M4_tier1_non_cCRE_281750	L1ME4a	UBERON:0010414	omental fat pad	True	SC_GENE_EXPRESSION	sc_gene_expression	0.0291900634765625		KPNA4	140	tail_model_exploratory
+chr3:160536841-160537006:-:L1ME4a	M4_tier1_non_cCRE_281750	L1ME4a	UBERON:0010414	omental fat pad	True	RNA_SEQ	gene_expression	-0.02048778533935547		KPNA4	110	tail_model_exploratory
+chr3:160536841-160537006:-:L1ME4a	M4_tier1_non_cCRE_281750	L1ME4a	UBERON:0010414	omental fat pad	True	CAGE	tss_promoter	0.27775174379348755			4	tail_model_exploratory
+chr3:160536841-160537006:-:L1ME4a	M4_tier1_non_cCRE_281750	L1ME4a	UBERON:0010414	omental fat pad	True	ATAC	chromatin_accessibility	-0.07974410057067871			2	tail_model_exploratory
+chr3:160536841-160537006:-:L1ME4a	M4_tier1_non_cCRE_281750	L1ME4a	UBERON:0010414	omental fat pad	True	DNASE	chromatin_accessibility	0.05805778503417969			2	tail_model_exploratory
+chr3:160536841-160537006:-:L1ME4a	M4_tier1_non_cCRE_281750	L1ME4a	UBERON:0010414	omental fat pad	True	CHIP_TF	tf_binding	0.1695389747619629		POLR2AphosphoS5	911	tail_model_exploratory
+chr3:160536841-160537006:-:L1ME4a	M4_tier1_non_cCRE_281750	L1ME4a	UBERON:0010414	omental fat pad	True	CHIP_HISTONE	histone_marks	-0.2086477279663086		H3K36me3	43	tail_model_exploratory
+chr3:160536841-160537006:-:L1ME4a	M4_tier1_non_cCRE_281750	L1ME4a	UBERON:0010414	omental fat pad	True	SPLICE_SITES	splicing	0.9792778491973877		KPNA4	2	tail_model_exploratory
+chr5:132782425-132782601:-:HAL1b	M3_tier2_other_cCRE_prom_423384	HAL1b	EFO:0002106	A673	False	METHYLATION	dna_methylation	0.4776127338409424		CpG:132782373	22	tail_model_exploratory
+chr5:132782425-132782601:-:HAL1b	M3_tier2_other_cCRE_prom_423384	HAL1b	EFO:0002106	A673	False	SC_ATAC	sc_chromatin_accessibility	-0.41759157180786133			5	tail_model_exploratory
+chr5:132782425-132782601:-:HAL1b	M3_tier2_other_cCRE_prom_423384	HAL1b	EFO:0002106	A673	False	SC_GENE_EXPRESSION	sc_gene_expression	-0.012320756912231445		SEPTIN8	322	tail_model_exploratory
+chr5:132782425-132782601:-:HAL1b	M3_tier2_other_cCRE_prom_423384	HAL1b	EFO:0002106	A673	False	RNA_SEQ	gene_expression	-0.015690088272094727		SEPTIN8	235	tail_model_exploratory
+chr5:132782425-132782601:-:HAL1b	M3_tier2_other_cCRE_prom_423384	HAL1b	EFO:0002106	A673	False	CAGE	tss_promoter	-0.009438931941986084			4	tail_model_exploratory
+chr5:132782425-132782601:-:HAL1b	M3_tier2_other_cCRE_prom_423384	HAL1b	EFO:0002106	A673	False	ATAC	chromatin_accessibility	-0.5586521625518799			2	tail_model_exploratory
+chr5:132782425-132782601:-:HAL1b	M3_tier2_other_cCRE_prom_423384	HAL1b	EFO:0002106	A673	False	DNASE	chromatin_accessibility	-0.797644853591919			2	tail_model_exploratory
+chr5:132782425-132782601:-:HAL1b	M3_tier2_other_cCRE_prom_423384	HAL1b	EFO:0002106	A673	False	CHIP_TF	tf_binding	-0.6664924621582031		FOSL2	911	tail_model_exploratory
+chr5:132782425-132782601:-:HAL1b	M3_tier2_other_cCRE_prom_423384	HAL1b	EFO:0002106	A673	False	CHIP_HISTONE	histone_marks	-0.8283205032348633		H3K4me1	43	tail_model_exploratory
+chr5:132782425-132782601:-:HAL1b	M3_tier2_other_cCRE_prom_423384	HAL1b	EFO:0002106	A673	False	SPLICE_SITES	splicing	0.006089940667152405		SEPTIN8	2	tail_model_exploratory
+chr7:87039756-87045768:+:L1PA2	M3_tier2_other_cCRE_prom_100979	L1PA2	EFO:0001099	Caco-2	True	METHYLATION	dna_methylation	-1.1173856258392334		CpG:87038489	18	tail_model_exploratory
+chr7:87039756-87045768:+:L1PA2	M3_tier2_other_cCRE_prom_100979	L1PA2	EFO:0001099	Caco-2	True	SC_ATAC	sc_chromatin_accessibility	-3.428799629211426			5	tail_model_exploratory
+chr7:87039756-87045768:+:L1PA2	M3_tier2_other_cCRE_prom_100979	L1PA2	EFO:0001099	Caco-2	True	SC_GENE_EXPRESSION	sc_gene_expression	-2.1731841564178467		GRM3-AS1	119	tail_model_exploratory
+chr7:87039756-87045768:+:L1PA2	M3_tier2_other_cCRE_prom_100979	L1PA2	EFO:0001099	Caco-2	True	RNA_SEQ	gene_expression	-1.9469475746154785		ELAPOR2	85	tail_model_exploratory
+chr7:87039756-87045768:+:L1PA2	M3_tier2_other_cCRE_prom_100979	L1PA2	EFO:0001099	Caco-2	True	CAGE	tss_promoter	-1.8797149658203125			4	tail_model_exploratory
+chr7:87039756-87045768:+:L1PA2	M3_tier2_other_cCRE_prom_100979	L1PA2	EFO:0001099	Caco-2	True	ATAC	chromatin_accessibility	-3.156532049179077			2	tail_model_exploratory
+chr7:87039756-87045768:+:L1PA2	M3_tier2_other_cCRE_prom_100979	L1PA2	EFO:0001099	Caco-2	True	DNASE	chromatin_accessibility	-5.201301097869873			2	tail_model_exploratory
+chr7:87039756-87045768:+:L1PA2	M3_tier2_other_cCRE_prom_100979	L1PA2	EFO:0001099	Caco-2	True	CHIP_TF	tf_binding	-4.7263569831848145		RBFOX2	911	tail_model_exploratory
+chr7:87039756-87045768:+:L1PA2	M3_tier2_other_cCRE_prom_100979	L1PA2	EFO:0001099	Caco-2	True	CHIP_HISTONE	histone_marks	-6.526239395141602		H3K4me3	43	tail_model_exploratory
+chr7:87039756-87045768:+:L1PA2	M3_tier2_other_cCRE_prom_100979	L1PA2	EFO:0001099	Caco-2	True	SPLICE_SITES	splicing	0.5521971583366394		ELAPOR2	2	tail_model_exploratory
+chr2:10745640-10746047:-:L1MB3	M1_tier4_PLS_pELS_42053	L1MB3	EFO:0002784	GM12878	True	METHYLATION	dna_methylation	2.748781442642212		CpG:10745635	24	tail_model_exploratory
+chr2:10745640-10746047:-:L1MB3	M1_tier4_PLS_pELS_42053	L1MB3	EFO:0002784	GM12878	True	SC_ATAC	sc_chromatin_accessibility	-6.120308876037598			5	tail_model_exploratory
+chr2:10745640-10746047:-:L1MB3	M1_tier4_PLS_pELS_42053	L1MB3	EFO:0002784	GM12878	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.9350557327270508		ATP6V1C2	189	tail_model_exploratory
+chr2:10745640-10746047:-:L1MB3	M1_tier4_PLS_pELS_42053	L1MB3	EFO:0002784	GM12878	True	RNA_SEQ	gene_expression	-0.4539222717285156		ATP6V1C2	135	tail_model_exploratory
+chr2:10745640-10746047:-:L1MB3	M1_tier4_PLS_pELS_42053	L1MB3	EFO:0002784	GM12878	True	CAGE	tss_promoter	-1.458025574684143			4	tail_model_exploratory
+chr2:10745640-10746047:-:L1MB3	M1_tier4_PLS_pELS_42053	L1MB3	EFO:0002784	GM12878	True	ATAC	chromatin_accessibility	-6.432798862457275			2	tail_model_exploratory
+chr2:10745640-10746047:-:L1MB3	M1_tier4_PLS_pELS_42053	L1MB3	EFO:0002784	GM12878	True	DNASE	chromatin_accessibility	-5.677731513977051			2	tail_model_exploratory
+chr2:10745640-10746047:-:L1MB3	M1_tier4_PLS_pELS_42053	L1MB3	EFO:0002784	GM12878	True	CHIP_TF	tf_binding	-5.2135443687438965		POLR2G	911	tail_model_exploratory
+chr2:10745640-10746047:-:L1MB3	M1_tier4_PLS_pELS_42053	L1MB3	EFO:0002784	GM12878	True	CHIP_HISTONE	histone_marks	-5.919917106628418		H3K27ac	43	tail_model_exploratory
+chr2:10745640-10746047:-:L1MB3	M1_tier4_PLS_pELS_42053	L1MB3	EFO:0002784	GM12878	True	SPLICE_SITES	splicing	0.08952656388282776		ATP6V1C2	2	tail_model_exploratory
+chr13:24968363-24969692:+:L1PA15-16	M2_tier3_CTCF_exon_UTR_36485	L1PA15-16	EFO:0002234	MG63	False	METHYLATION	dna_methylation	1.6549818515777588		CpG:24968223	28	tail_model_exploratory
+chr13:24968363-24969692:+:L1PA15-16	M2_tier3_CTCF_exon_UTR_36485	L1PA15-16	EFO:0002234	MG63	False	SC_ATAC	sc_chromatin_accessibility	-2.9994754791259766			5	tail_model_exploratory
+chr13:24968363-24969692:+:L1PA15-16	M2_tier3_CTCF_exon_UTR_36485	L1PA15-16	EFO:0002234	MG63	False	SC_GENE_EXPRESSION	sc_gene_expression	-2.100472927093506		TPTE2P1	245	tail_model_exploratory
+chr13:24968363-24969692:+:L1PA15-16	M2_tier3_CTCF_exon_UTR_36485	L1PA15-16	EFO:0002234	MG63	False	RNA_SEQ	gene_expression	-0.9751420021057129		TPTE2P1	180	tail_model_exploratory
+chr13:24968363-24969692:+:L1PA15-16	M2_tier3_CTCF_exon_UTR_36485	L1PA15-16	EFO:0002234	MG63	False	CAGE	tss_promoter	-0.30506911873817444			4	tail_model_exploratory
+chr13:24968363-24969692:+:L1PA15-16	M2_tier3_CTCF_exon_UTR_36485	L1PA15-16	EFO:0002234	MG63	False	ATAC	chromatin_accessibility	-2.8543365001678467			2	tail_model_exploratory
+chr13:24968363-24969692:+:L1PA15-16	M2_tier3_CTCF_exon_UTR_36485	L1PA15-16	EFO:0002234	MG63	False	DNASE	chromatin_accessibility	-4.165301322937012			2	tail_model_exploratory
+chr13:24968363-24969692:+:L1PA15-16	M2_tier3_CTCF_exon_UTR_36485	L1PA15-16	EFO:0002234	MG63	False	CHIP_TF	tf_binding	-3.6097536087036133		POLR2G	911	tail_model_exploratory
+chr13:24968363-24969692:+:L1PA15-16	M2_tier3_CTCF_exon_UTR_36485	L1PA15-16	EFO:0002234	MG63	False	CHIP_HISTONE	histone_marks	-2.8903427124023438		H3K4me3	43	tail_model_exploratory
+chr22:39832674-39833895:+:L1MEh	M3_tier2_other_cCRE_prom_182854	L1MEh	EFO:0002067	K562	True	METHYLATION	dna_methylation	1.4084703922271729		CpG:39832632	36	tail_model_exploratory
+chr22:39832674-39833895:+:L1MEh	M3_tier2_other_cCRE_prom_182854	L1MEh	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-4.910501480102539			5	tail_model_exploratory
+chr22:39832674-39833895:+:L1MEh	M3_tier2_other_cCRE_prom_182854	L1MEh	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.6982061862945557		CACNA1I	168	tail_model_exploratory
+chr22:39832674-39833895:+:L1MEh	M3_tier2_other_cCRE_prom_182854	L1MEh	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-0.6681032180786133		CACNA1I	130	tail_model_exploratory
+chr22:39832674-39833895:+:L1MEh	M3_tier2_other_cCRE_prom_182854	L1MEh	EFO:0002067	K562	True	CAGE	tss_promoter	-1.5986019372940063			4	tail_model_exploratory
+chr22:39832674-39833895:+:L1MEh	M3_tier2_other_cCRE_prom_182854	L1MEh	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-5.053353309631348			2	tail_model_exploratory
+chr22:39832674-39833895:+:L1MEh	M3_tier2_other_cCRE_prom_182854	L1MEh	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-5.639653205871582			2	tail_model_exploratory
+chr22:39832674-39833895:+:L1MEh	M3_tier2_other_cCRE_prom_182854	L1MEh	EFO:0002067	K562	True	CHIP_TF	tf_binding	-4.668896675109863		TAL1	911	tail_model_exploratory
+chr22:39832674-39833895:+:L1MEh	M3_tier2_other_cCRE_prom_182854	L1MEh	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-4.247314453125		H3K4me2	43	tail_model_exploratory
+chr22:39832674-39833895:+:L1MEh	M3_tier2_other_cCRE_prom_182854	L1MEh	EFO:0002067	K562	True	SPLICE_SITES	splicing	0.2311159372329712		ENTHD1	2	tail_model_exploratory
+chr7:158977135-158977349:+:L1MC1	M3_tier2_other_cCRE_prom_108331	L1MC1	EFO:0002106	A673	True	METHYLATION	dna_methylation	2.5008561611175537		CpG:158977359	58	tail_model_exploratory
+chr7:158977135-158977349:+:L1MC1	M3_tier2_other_cCRE_prom_108331	L1MC1	EFO:0002106	A673	True	SC_ATAC	sc_chromatin_accessibility	-2.8556909561157227			5	tail_model_exploratory
+chr7:158977135-158977349:+:L1MC1	M3_tier2_other_cCRE_prom_108331	L1MC1	EFO:0002106	A673	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.4467625617980957		ENSG00000286407	98	tail_model_exploratory
+chr7:158977135-158977349:+:L1MC1	M3_tier2_other_cCRE_prom_108331	L1MC1	EFO:0002106	A673	True	RNA_SEQ	gene_expression	-0.08509111404418945		LINC00689	75	tail_model_exploratory
+chr7:158977135-158977349:+:L1MC1	M3_tier2_other_cCRE_prom_108331	L1MC1	EFO:0002106	A673	True	CAGE	tss_promoter	-0.46879053115844727			4	tail_model_exploratory
+chr7:158977135-158977349:+:L1MC1	M3_tier2_other_cCRE_prom_108331	L1MC1	EFO:0002106	A673	True	ATAC	chromatin_accessibility	-3.433216094970703			2	tail_model_exploratory
+chr7:158977135-158977349:+:L1MC1	M3_tier2_other_cCRE_prom_108331	L1MC1	EFO:0002106	A673	True	DNASE	chromatin_accessibility	-4.316891193389893			2	tail_model_exploratory
+chr7:158977135-158977349:+:L1MC1	M3_tier2_other_cCRE_prom_108331	L1MC1	EFO:0002106	A673	True	CHIP_TF	tf_binding	-5.486839294433594		CTCF	911	tail_model_exploratory
+chr7:158977135-158977349:+:L1MC1	M3_tier2_other_cCRE_prom_108331	L1MC1	EFO:0002106	A673	True	CHIP_HISTONE	histone_marks	-2.876706123352051		H3K4me3	43	tail_model_exploratory
+chr7:44378867-44379035:+:L1M5	M3_tier2_other_cCRE_prom_94088	L1M5	EFO:0001200	MCF 10A	False	METHYLATION	dna_methylation	1.6885813474655151		CpG:44378848	14	tail_model_exploratory
+chr7:44378867-44379035:+:L1M5	M3_tier2_other_cCRE_prom_94088	L1M5	EFO:0001200	MCF 10A	False	SC_ATAC	sc_chromatin_accessibility	-1.5001745223999023			5	tail_model_exploratory
+chr7:44378867-44379035:+:L1M5	M3_tier2_other_cCRE_prom_94088	L1M5	EFO:0001200	MCF 10A	False	SC_GENE_EXPRESSION	sc_gene_expression	-0.2389240264892578		ENSG00000279853	322	tail_model_exploratory
+chr7:44378867-44379035:+:L1M5	M3_tier2_other_cCRE_prom_94088	L1M5	EFO:0001200	MCF 10A	False	RNA_SEQ	gene_expression	-0.28508472442626953		ENSG00000279853	230	tail_model_exploratory
+chr7:44378867-44379035:+:L1M5	M3_tier2_other_cCRE_prom_94088	L1M5	EFO:0001200	MCF 10A	False	CAGE	tss_promoter	-0.4026694595813751			4	tail_model_exploratory
+chr7:44378867-44379035:+:L1M5	M3_tier2_other_cCRE_prom_94088	L1M5	EFO:0001200	MCF 10A	False	ATAC	chromatin_accessibility	-2.094048500061035			2	tail_model_exploratory
+chr7:44378867-44379035:+:L1M5	M3_tier2_other_cCRE_prom_94088	L1M5	EFO:0001200	MCF 10A	False	DNASE	chromatin_accessibility	-3.1373820304870605			2	tail_model_exploratory
+chr7:44378867-44379035:+:L1M5	M3_tier2_other_cCRE_prom_94088	L1M5	EFO:0001200	MCF 10A	False	CHIP_TF	tf_binding	-1.7926530838012695		SAP130	911	tail_model_exploratory
+chr7:44378867-44379035:+:L1M5	M3_tier2_other_cCRE_prom_94088	L1M5	EFO:0001200	MCF 10A	False	CHIP_HISTONE	histone_marks	-2.501734733581543		H3K27ac	43	tail_model_exploratory
+chr14:57112210-57118214:+:L1PA2	M1_tier4_PLS_pELS_34179	L1PA2	EFO:0001099	Caco-2	True	METHYLATION	dna_methylation	-0.5184252262115479		CpG:57111085	16	tail_model_exploratory
+chr14:57112210-57118214:+:L1PA2	M1_tier4_PLS_pELS_34179	L1PA2	EFO:0001099	Caco-2	True	SC_ATAC	sc_chromatin_accessibility	-2.4721665382385254			5	tail_model_exploratory
+chr14:57112210-57118214:+:L1PA2	M1_tier4_PLS_pELS_34179	L1PA2	EFO:0001099	Caco-2	True	SC_GENE_EXPRESSION	sc_gene_expression	-5.409855842590332		LINC03059	175	tail_model_exploratory
+chr14:57112210-57118214:+:L1PA2	M1_tier4_PLS_pELS_34179	L1PA2	EFO:0001099	Caco-2	True	RNA_SEQ	gene_expression	-3.1397125720977783		LINC03059	125	tail_model_exploratory
+chr14:57112210-57118214:+:L1PA2	M1_tier4_PLS_pELS_34179	L1PA2	EFO:0001099	Caco-2	True	CAGE	tss_promoter	-1.0297002792358398			4	tail_model_exploratory
+chr14:57112210-57118214:+:L1PA2	M1_tier4_PLS_pELS_34179	L1PA2	EFO:0001099	Caco-2	True	ATAC	chromatin_accessibility	-2.1181867122650146			2	tail_model_exploratory
+chr14:57112210-57118214:+:L1PA2	M1_tier4_PLS_pELS_34179	L1PA2	EFO:0001099	Caco-2	True	DNASE	chromatin_accessibility	-3.7772014141082764			2	tail_model_exploratory
+chr14:57112210-57118214:+:L1PA2	M1_tier4_PLS_pELS_34179	L1PA2	EFO:0001099	Caco-2	True	CHIP_TF	tf_binding	-5.252925872802734		POLR2G	911	tail_model_exploratory
+chr14:57112210-57118214:+:L1PA2	M1_tier4_PLS_pELS_34179	L1PA2	EFO:0001099	Caco-2	True	CHIP_HISTONE	histone_marks	-4.2327470779418945		H3K4me3	43	tail_model_exploratory
+chr7:143633462-143633571:-:L1MC5a	M4_tier1_non_cCRE_660552	L1MC5a	EFO:0007610	RWPE2	True	METHYLATION	dna_methylation	1.0348803997039795		CpG:143633277	6	tail_model_exploratory
+chr7:143633462-143633571:-:L1MC5a	M4_tier1_non_cCRE_660552	L1MC5a	EFO:0007610	RWPE2	True	SC_ATAC	sc_chromatin_accessibility	-4.390468597412109			5	tail_model_exploratory
+chr7:143633462-143633571:-:L1MC5a	M4_tier1_non_cCRE_660552	L1MC5a	EFO:0007610	RWPE2	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.43989312648773193		ENSG00000290786	413	tail_model_exploratory
+chr7:143633462-143633571:-:L1MC5a	M4_tier1_non_cCRE_660552	L1MC5a	EFO:0007610	RWPE2	True	RNA_SEQ	gene_expression	-0.36501407623291016		ENSG00000283537	300	tail_model_exploratory
+chr7:143633462-143633571:-:L1MC5a	M4_tier1_non_cCRE_660552	L1MC5a	EFO:0007610	RWPE2	True	CAGE	tss_promoter	-0.19457381963729858			4	tail_model_exploratory
+chr7:143633462-143633571:-:L1MC5a	M4_tier1_non_cCRE_660552	L1MC5a	EFO:0007610	RWPE2	True	ATAC	chromatin_accessibility	-5.194262981414795			2	tail_model_exploratory
+chr7:143633462-143633571:-:L1MC5a	M4_tier1_non_cCRE_660552	L1MC5a	EFO:0007610	RWPE2	True	DNASE	chromatin_accessibility	-0.4703066051006317			2	tail_model_exploratory
+chr7:143633462-143633571:-:L1MC5a	M4_tier1_non_cCRE_660552	L1MC5a	EFO:0007610	RWPE2	True	CHIP_TF	tf_binding	-2.3055171966552734		POLR2AphosphoS5	911	tail_model_exploratory
+chr7:143633462-143633571:-:L1MC5a	M4_tier1_non_cCRE_660552	L1MC5a	EFO:0007610	RWPE2	True	CHIP_HISTONE	histone_marks	-5.5223164558410645		H3K27ac	43	tail_model_exploratory
+chr7:143633462-143633571:-:L1MC5a	M4_tier1_non_cCRE_660552	L1MC5a	EFO:0007610	RWPE2	True	SPLICE_SITES	splicing	0.022685423493385315		TCAF2	2	tail_model_exploratory
+chr12:121277169-121277309:+:L1MC5a	M3_tier2_other_cCRE_prom_428538	L1MC5a	EFO:0001200	MCF 10A	True	METHYLATION	dna_methylation	3.0643153190612793		CpG:121277131	34	tail_model_exploratory
+chr12:121277169-121277309:+:L1MC5a	M3_tier2_other_cCRE_prom_428538	L1MC5a	EFO:0001200	MCF 10A	True	SC_ATAC	sc_chromatin_accessibility	-4.2469401359558105			5	tail_model_exploratory
+chr12:121277169-121277309:+:L1MC5a	M3_tier2_other_cCRE_prom_428538	L1MC5a	EFO:0001200	MCF 10A	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.2689177989959717		CAMKK2	231	tail_model_exploratory
+chr12:121277169-121277309:+:L1MC5a	M3_tier2_other_cCRE_prom_428538	L1MC5a	EFO:0001200	MCF 10A	True	RNA_SEQ	gene_expression	-0.3590536117553711		CAMKK2	175	tail_model_exploratory
+chr12:121277169-121277309:+:L1MC5a	M3_tier2_other_cCRE_prom_428538	L1MC5a	EFO:0001200	MCF 10A	True	CAGE	tss_promoter	-1.4955732822418213			4	tail_model_exploratory
+chr12:121277169-121277309:+:L1MC5a	M3_tier2_other_cCRE_prom_428538	L1MC5a	EFO:0001200	MCF 10A	True	ATAC	chromatin_accessibility	-4.877628326416016			2	tail_model_exploratory
+chr12:121277169-121277309:+:L1MC5a	M3_tier2_other_cCRE_prom_428538	L1MC5a	EFO:0001200	MCF 10A	True	DNASE	chromatin_accessibility	-6.825005054473877			2	tail_model_exploratory
+chr12:121277169-121277309:+:L1MC5a	M3_tier2_other_cCRE_prom_428538	L1MC5a	EFO:0001200	MCF 10A	True	CHIP_TF	tf_binding	-3.8687925338745117		SAP130	911	tail_model_exploratory
+chr12:121277169-121277309:+:L1MC5a	M3_tier2_other_cCRE_prom_428538	L1MC5a	EFO:0001200	MCF 10A	True	CHIP_HISTONE	histone_marks	-3.7829227447509766		H3K27ac	43	tail_model_exploratory
+chr12:121277169-121277309:+:L1MC5a	M3_tier2_other_cCRE_prom_428538	L1MC5a	EFO:0001200	MCF 10A	True	SPLICE_SITES	splicing	0.04054690897464752		CAMKK2	2	tail_model_exploratory
+chr8:76308116-76314119:+:L1PA2	M1_tier4_PLS_pELS_22191	L1PA2	EFO:0001099	Caco-2	True	METHYLATION	dna_methylation	-1.2277264595031738		CpG:76306822	8	tail_model_exploratory
+chr8:76308116-76314119:+:L1PA2	M1_tier4_PLS_pELS_22191	L1PA2	EFO:0001099	Caco-2	True	SC_ATAC	sc_chromatin_accessibility	-2.7872354984283447			5	tail_model_exploratory
+chr8:76308116-76314119:+:L1PA2	M1_tier4_PLS_pELS_22191	L1PA2	EFO:0001099	Caco-2	True	SC_GENE_EXPRESSION	sc_gene_expression	-5.864745140075684		ENSG00000287352	63	tail_model_exploratory
+chr8:76308116-76314119:+:L1PA2	M1_tier4_PLS_pELS_22191	L1PA2	EFO:0001099	Caco-2	True	RNA_SEQ	gene_expression	-3.236809730529785		ENSG00000287352	50	tail_model_exploratory
+chr8:76308116-76314119:+:L1PA2	M1_tier4_PLS_pELS_22191	L1PA2	EFO:0001099	Caco-2	True	CAGE	tss_promoter	-0.7847083806991577			4	tail_model_exploratory
+chr8:76308116-76314119:+:L1PA2	M1_tier4_PLS_pELS_22191	L1PA2	EFO:0001099	Caco-2	True	ATAC	chromatin_accessibility	-2.336916923522949			2	tail_model_exploratory
+chr8:76308116-76314119:+:L1PA2	M1_tier4_PLS_pELS_22191	L1PA2	EFO:0001099	Caco-2	True	DNASE	chromatin_accessibility	-3.489330530166626			2	tail_model_exploratory
+chr8:76308116-76314119:+:L1PA2	M1_tier4_PLS_pELS_22191	L1PA2	EFO:0001099	Caco-2	True	CHIP_TF	tf_binding	-5.349701404571533		POLR2G	911	tail_model_exploratory
+chr8:76308116-76314119:+:L1PA2	M1_tier4_PLS_pELS_22191	L1PA2	EFO:0001099	Caco-2	True	CHIP_HISTONE	histone_marks	-6.068041801452637		H3K4me3	43	tail_model_exploratory
+chr11:3336470-3336622:-:L1ME3	M3_tier2_other_cCRE_prom_394225	L1ME3	EFO:0002067	K562	True	METHYLATION	dna_methylation	-1.1490333080291748		CpG:3336133	40	tail_model_exploratory
+chr11:3336470-3336622:-:L1ME3	M3_tier2_other_cCRE_prom_394225	L1ME3	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-2.0917229652404785			5	tail_model_exploratory
+chr11:3336470-3336622:-:L1ME3	M3_tier2_other_cCRE_prom_394225	L1ME3	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-1.9705817699432373		ENSG00000254592	420	tail_model_exploratory
+chr11:3336470-3336622:-:L1ME3	M3_tier2_other_cCRE_prom_394225	L1ME3	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-1.7691168785095215		ENSG00000254592	305	tail_model_exploratory
+chr11:3336470-3336622:-:L1ME3	M3_tier2_other_cCRE_prom_394225	L1ME3	EFO:0002067	K562	True	CAGE	tss_promoter	-0.23573489487171173			4	tail_model_exploratory
+chr11:3336470-3336622:-:L1ME3	M3_tier2_other_cCRE_prom_394225	L1ME3	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-2.189268112182617			2	tail_model_exploratory
+chr11:3336470-3336622:-:L1ME3	M3_tier2_other_cCRE_prom_394225	L1ME3	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-2.304854154586792			2	tail_model_exploratory
+chr11:3336470-3336622:-:L1ME3	M3_tier2_other_cCRE_prom_394225	L1ME3	EFO:0002067	K562	True	CHIP_TF	tf_binding	-2.4547393321990967		POLR2AphosphoS5	911	tail_model_exploratory
+chr11:3336470-3336622:-:L1ME3	M3_tier2_other_cCRE_prom_394225	L1ME3	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-2.041440010070801		H3K4me2	43	tail_model_exploratory
+chr1:201578362-201578852:-:L1MD1	M3_tier2_other_cCRE_prom_305200	L1MD1	EFO:0002067	K562	True	METHYLATION	dna_methylation	-0.5144515037536621		CpG:201578929	12	tail_model_exploratory
+chr1:201578362-201578852:-:L1MD1	M3_tier2_other_cCRE_prom_305200	L1MD1	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-5.631049156188965			5	tail_model_exploratory
+chr1:201578362-201578852:-:L1MD1	M3_tier2_other_cCRE_prom_305200	L1MD1	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-1.2006208896636963		NAV1	294	tail_model_exploratory
+chr1:201578362-201578852:-:L1MD1	M3_tier2_other_cCRE_prom_305200	L1MD1	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-1.1157896518707275		MIR5191	210	tail_model_exploratory
+chr1:201578362-201578852:-:L1MD1	M3_tier2_other_cCRE_prom_305200	L1MD1	EFO:0002067	K562	True	CAGE	tss_promoter	-1.9071340560913086			4	tail_model_exploratory
+chr1:201578362-201578852:-:L1MD1	M3_tier2_other_cCRE_prom_305200	L1MD1	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-5.9787421226501465			2	tail_model_exploratory
+chr1:201578362-201578852:-:L1MD1	M3_tier2_other_cCRE_prom_305200	L1MD1	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-7.304397106170654			2	tail_model_exploratory
+chr1:201578362-201578852:-:L1MD1	M3_tier2_other_cCRE_prom_305200	L1MD1	EFO:0002067	K562	True	CHIP_TF	tf_binding	-5.668400764465332		TAL1	911	tail_model_exploratory
+chr1:201578362-201578852:-:L1MD1	M3_tier2_other_cCRE_prom_305200	L1MD1	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-4.006224632263184		H3K27ac	43	tail_model_exploratory
+chr1:201578362-201578852:-:L1MD1	M3_tier2_other_cCRE_prom_305200	L1MD1	EFO:0002067	K562	True	SPLICE_SITES	splicing	0.21731221675872803		NAV1	2	tail_model_exploratory
+chr3:13452837-13453103:+:L1ME2	M3_tier2_other_cCRE_prom_148230	L1ME2	EFO:0002106	A673	True	METHYLATION	dna_methylation	2.44244122505188		CpG:13452771	42	tail_model_exploratory
+chr3:13452837-13453103:+:L1ME2	M3_tier2_other_cCRE_prom_148230	L1ME2	EFO:0002106	A673	True	SC_ATAC	sc_chromatin_accessibility	-1.8109827041625977			5	tail_model_exploratory
+chr3:13452837-13453103:+:L1ME2	M3_tier2_other_cCRE_prom_148230	L1ME2	EFO:0002106	A673	True	SC_GENE_EXPRESSION	sc_gene_expression	0.10900497436523438		ENSG00000238138	84	tail_model_exploratory
+chr3:13452837-13453103:+:L1ME2	M3_tier2_other_cCRE_prom_148230	L1ME2	EFO:0002106	A673	True	RNA_SEQ	gene_expression	0.08123493194580078		ENSG00000238138	70	tail_model_exploratory
+chr3:13452837-13453103:+:L1ME2	M3_tier2_other_cCRE_prom_148230	L1ME2	EFO:0002106	A673	True	CAGE	tss_promoter	-0.18934494256973267			4	tail_model_exploratory
+chr3:13452837-13453103:+:L1ME2	M3_tier2_other_cCRE_prom_148230	L1ME2	EFO:0002106	A673	True	ATAC	chromatin_accessibility	-2.6191844940185547			2	tail_model_exploratory
+chr3:13452837-13453103:+:L1ME2	M3_tier2_other_cCRE_prom_148230	L1ME2	EFO:0002106	A673	True	DNASE	chromatin_accessibility	-3.5671191215515137			2	tail_model_exploratory
+chr3:13452837-13453103:+:L1ME2	M3_tier2_other_cCRE_prom_148230	L1ME2	EFO:0002106	A673	True	CHIP_TF	tf_binding	-4.154050827026367		CTCF	911	tail_model_exploratory
+chr3:13452837-13453103:+:L1ME2	M3_tier2_other_cCRE_prom_148230	L1ME2	EFO:0002106	A673	True	CHIP_HISTONE	histone_marks	-0.7358255386352539		H3K4me2	43	tail_model_exploratory
+chr2:139411367-139411671:-:L1ME2	M3_tier2_other_cCRE_prom_36064	L1ME2	EFO:0002067	K562	True	METHYLATION	dna_methylation	1.4306774139404297		CpG:139411276	54	tail_model_exploratory
+chr2:139411367-139411671:-:L1ME2	M3_tier2_other_cCRE_prom_36064	L1ME2	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-3.563030242919922			5	tail_model_exploratory
+chr2:139411367-139411671:-:L1ME2	M3_tier2_other_cCRE_prom_36064	L1ME2	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-5.37521505355835		ENSG00000229131	70	tail_model_exploratory
+chr2:139411367-139411671:-:L1ME2	M3_tier2_other_cCRE_prom_36064	L1ME2	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-5.297557353973389		ENSG00000229131	50	tail_model_exploratory
+chr2:139411367-139411671:-:L1ME2	M3_tier2_other_cCRE_prom_36064	L1ME2	EFO:0002067	K562	True	CAGE	tss_promoter	-3.3372206687927246			4	tail_model_exploratory
+chr2:139411367-139411671:-:L1ME2	M3_tier2_other_cCRE_prom_36064	L1ME2	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-3.603545665740967			2	tail_model_exploratory
+chr2:139411367-139411671:-:L1ME2	M3_tier2_other_cCRE_prom_36064	L1ME2	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-3.7780921459198			2	tail_model_exploratory
+chr2:139411367-139411671:-:L1ME2	M3_tier2_other_cCRE_prom_36064	L1ME2	EFO:0002067	K562	True	CHIP_TF	tf_binding	-4.279711723327637		RBFOX2	911	tail_model_exploratory
+chr2:139411367-139411671:-:L1ME2	M3_tier2_other_cCRE_prom_36064	L1ME2	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-4.616983413696289		H3K79me2	43	tail_model_exploratory
+chr6:31072811-31073063:+:L1ME4a	M3_tier2_other_cCRE_prom_343872	L1ME4a	EFO:0002106	A673	False	METHYLATION	dna_methylation	1.3140580654144287		CpG:31072772	26	tail_model_exploratory
+chr6:31072811-31073063:+:L1ME4a	M3_tier2_other_cCRE_prom_343872	L1ME4a	EFO:0002106	A673	False	SC_ATAC	sc_chromatin_accessibility	-1.418454647064209			5	tail_model_exploratory
+chr6:31072811-31073063:+:L1ME4a	M3_tier2_other_cCRE_prom_343872	L1ME4a	EFO:0002106	A673	False	SC_GENE_EXPRESSION	sc_gene_expression	0.02497386932373047		C6orf15	693	tail_model_exploratory
+chr6:31072811-31073063:+:L1ME4a	M3_tier2_other_cCRE_prom_343872	L1ME4a	EFO:0002106	A673	False	RNA_SEQ	gene_expression	0.020094871520996094		HCG22	500	tail_model_exploratory
+chr6:31072811-31073063:+:L1ME4a	M3_tier2_other_cCRE_prom_343872	L1ME4a	EFO:0002106	A673	False	CAGE	tss_promoter	-0.10795760899782181			4	tail_model_exploratory
+chr6:31072811-31073063:+:L1ME4a	M3_tier2_other_cCRE_prom_343872	L1ME4a	EFO:0002106	A673	False	ATAC	chromatin_accessibility	-1.736771583557129			2	tail_model_exploratory
+chr6:31072811-31073063:+:L1ME4a	M3_tier2_other_cCRE_prom_343872	L1ME4a	EFO:0002106	A673	False	DNASE	chromatin_accessibility	-2.70776104927063			2	tail_model_exploratory
+chr6:31072811-31073063:+:L1ME4a	M3_tier2_other_cCRE_prom_343872	L1ME4a	EFO:0002106	A673	False	CHIP_TF	tf_binding	-1.757063865661621		POLR2AphosphoS5	911	tail_model_exploratory
+chr6:31072811-31073063:+:L1ME4a	M3_tier2_other_cCRE_prom_343872	L1ME4a	EFO:0002106	A673	False	CHIP_HISTONE	histone_marks	-2.4461669921875		H3K4me1	43	tail_model_exploratory
+chr2:157515143-157521173:+:L1PA2	M3_tier2_other_cCRE_prom_267038	L1PA2	EFO:0001099	Caco-2	True	METHYLATION	dna_methylation	-0.6103568077087402		CpG:157514025	6	tail_model_exploratory
+chr2:157515143-157521173:+:L1PA2	M3_tier2_other_cCRE_prom_267038	L1PA2	EFO:0001099	Caco-2	True	SC_ATAC	sc_chromatin_accessibility	-0.9794669151306152			5	tail_model_exploratory
+chr2:157515143-157521173:+:L1PA2	M3_tier2_other_cCRE_prom_267038	L1PA2	EFO:0001099	Caco-2	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.27599114179611206		CYTIP	105	tail_model_exploratory
+chr2:157515143-157521173:+:L1PA2	M3_tier2_other_cCRE_prom_267038	L1PA2	EFO:0001099	Caco-2	True	RNA_SEQ	gene_expression	-0.3476228713989258		CYTIP	80	tail_model_exploratory
+chr2:157515143-157521173:+:L1PA2	M3_tier2_other_cCRE_prom_267038	L1PA2	EFO:0001099	Caco-2	True	CAGE	tss_promoter	-0.18579527735710144			4	tail_model_exploratory
+chr2:157515143-157521173:+:L1PA2	M3_tier2_other_cCRE_prom_267038	L1PA2	EFO:0001099	Caco-2	True	ATAC	chromatin_accessibility	-0.9706916809082031			2	tail_model_exploratory
+chr2:157515143-157521173:+:L1PA2	M3_tier2_other_cCRE_prom_267038	L1PA2	EFO:0001099	Caco-2	True	DNASE	chromatin_accessibility	-1.1083920001983643			2	tail_model_exploratory
+chr2:157515143-157521173:+:L1PA2	M3_tier2_other_cCRE_prom_267038	L1PA2	EFO:0001099	Caco-2	True	CHIP_TF	tf_binding	-2.747678756713867		RBFOX2	911	tail_model_exploratory
+chr2:157515143-157521173:+:L1PA2	M3_tier2_other_cCRE_prom_267038	L1PA2	EFO:0001099	Caco-2	True	CHIP_HISTONE	histone_marks	-4.121387481689453		H3K4me3	43	tail_model_exploratory
+chrX:88612880-88614543:+:L1MA4	M3_tier2_other_cCRE_prom_490758	L1MA4	EFO:0003042	H1-hESC	True	METHYLATION	dna_methylation	-0.21496522426605225		CpG:88612747	10	tail_model_exploratory
+chrX:88612880-88614543:+:L1MA4	M3_tier2_other_cCRE_prom_490758	L1MA4	EFO:0003042	H1-hESC	True	SC_ATAC	sc_chromatin_accessibility	-2.313737154006958			5	tail_model_exploratory
+chrX:88612880-88614543:+:L1MA4	M3_tier2_other_cCRE_prom_490758	L1MA4	EFO:0003042	H1-hESC	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.06578969955444336		CPXCR1	49	tail_model_exploratory
+chrX:88612880-88614543:+:L1MA4	M3_tier2_other_cCRE_prom_490758	L1MA4	EFO:0003042	H1-hESC	True	RNA_SEQ	gene_expression	-0.041504859924316406		CPXCR1	35	tail_model_exploratory
+chrX:88612880-88614543:+:L1MA4	M3_tier2_other_cCRE_prom_490758	L1MA4	EFO:0003042	H1-hESC	True	CAGE	tss_promoter	-0.030622238293290138			4	tail_model_exploratory
+chrX:88612880-88614543:+:L1MA4	M3_tier2_other_cCRE_prom_490758	L1MA4	EFO:0003042	H1-hESC	True	ATAC	chromatin_accessibility	-1.473872423171997			2	tail_model_exploratory
+chrX:88612880-88614543:+:L1MA4	M3_tier2_other_cCRE_prom_490758	L1MA4	EFO:0003042	H1-hESC	True	DNASE	chromatin_accessibility	-2.562066078186035			2	tail_model_exploratory
+chrX:88612880-88614543:+:L1MA4	M3_tier2_other_cCRE_prom_490758	L1MA4	EFO:0003042	H1-hESC	True	CHIP_TF	tf_binding	-3.026411533355713		MYC	911	tail_model_exploratory
+chrX:88612880-88614543:+:L1MA4	M3_tier2_other_cCRE_prom_490758	L1MA4	EFO:0003042	H1-hESC	True	CHIP_HISTONE	histone_marks	-2.7521286010742188		H4K8ac	43	tail_model_exploratory
+chr2:78541256-78543178:+:L1PBa1	M3_tier2_other_cCRE_prom_562807	L1PBa1	EFO:0001187	HepG2	True	METHYLATION	dna_methylation	-1.7058308124542236		CpG:78539937	10	tail_model_exploratory
+chr2:78541256-78543178:+:L1PBa1	M3_tier2_other_cCRE_prom_562807	L1PBa1	EFO:0001187	HepG2	True	SC_ATAC	sc_chromatin_accessibility	-5.150527000427246			5	tail_model_exploratory
+chr2:78541256-78543178:+:L1PBa1	M3_tier2_other_cCRE_prom_562807	L1PBa1	EFO:0001187	HepG2	True	SC_GENE_EXPRESSION	sc_gene_expression	-5.922584533691406		CYCSP6	56	tail_model_exploratory
+chr2:78541256-78543178:+:L1PBa1	M3_tier2_other_cCRE_prom_562807	L1PBa1	EFO:0001187	HepG2	True	RNA_SEQ	gene_expression	-5.25114107131958		CYCSP6	45	tail_model_exploratory
+chr2:78541256-78543178:+:L1PBa1	M3_tier2_other_cCRE_prom_562807	L1PBa1	EFO:0001187	HepG2	True	CAGE	tss_promoter	-1.5771524906158447			4	tail_model_exploratory
+chr2:78541256-78543178:+:L1PBa1	M3_tier2_other_cCRE_prom_562807	L1PBa1	EFO:0001187	HepG2	True	ATAC	chromatin_accessibility	-4.573479652404785			2	tail_model_exploratory
+chr2:78541256-78543178:+:L1PBa1	M3_tier2_other_cCRE_prom_562807	L1PBa1	EFO:0001187	HepG2	True	DNASE	chromatin_accessibility	-3.1213207244873047			2	tail_model_exploratory
+chr2:78541256-78543178:+:L1PBa1	M3_tier2_other_cCRE_prom_562807	L1PBa1	EFO:0001187	HepG2	True	CHIP_TF	tf_binding	-6.904682159423828		POLR2G	911	tail_model_exploratory
+chr2:78541256-78543178:+:L1PBa1	M3_tier2_other_cCRE_prom_562807	L1PBa1	EFO:0001187	HepG2	True	CHIP_HISTONE	histone_marks	-6.181604385375977		H3K9ac	43	tail_model_exploratory
+chr15:94287813-94289743:+:L1MEf	M3_tier2_other_cCRE_prom_128974	L1MEf	EFO:0007074	DND-41	False	METHYLATION	dna_methylation	1.4374918937683105		CpG:94287687	30	tail_model_exploratory
+chr15:94287813-94289743:+:L1MEf	M3_tier2_other_cCRE_prom_128974	L1MEf	EFO:0007074	DND-41	False	SC_ATAC	sc_chromatin_accessibility	-5.151768207550049			5	tail_model_exploratory
+chr15:94287813-94289743:+:L1MEf	M3_tier2_other_cCRE_prom_128974	L1MEf	EFO:0007074	DND-41	False	SC_GENE_EXPRESSION	sc_gene_expression	-0.10901188850402832		MCTP2	105	tail_model_exploratory
+chr15:94287813-94289743:+:L1MEf	M3_tier2_other_cCRE_prom_128974	L1MEf	EFO:0007074	DND-41	False	RNA_SEQ	gene_expression	-0.11352658271789551		MCTP2	75	tail_model_exploratory
+chr15:94287813-94289743:+:L1MEf	M3_tier2_other_cCRE_prom_128974	L1MEf	EFO:0007074	DND-41	False	CAGE	tss_promoter	-0.7944969534873962			4	tail_model_exploratory
+chr15:94287813-94289743:+:L1MEf	M3_tier2_other_cCRE_prom_128974	L1MEf	EFO:0007074	DND-41	False	ATAC	chromatin_accessibility	-5.7457780838012695			2	tail_model_exploratory
+chr15:94287813-94289743:+:L1MEf	M3_tier2_other_cCRE_prom_128974	L1MEf	EFO:0007074	DND-41	False	DNASE	chromatin_accessibility	-5.497990131378174			2	tail_model_exploratory
+chr15:94287813-94289743:+:L1MEf	M3_tier2_other_cCRE_prom_128974	L1MEf	EFO:0007074	DND-41	False	CHIP_TF	tf_binding	-3.2622175216674805		ZNF687	911	tail_model_exploratory
+chr15:94287813-94289743:+:L1MEf	M3_tier2_other_cCRE_prom_128974	L1MEf	EFO:0007074	DND-41	False	CHIP_HISTONE	histone_marks	-2.47708797454834		H3K4me2	43	tail_model_exploratory
+chr15:94287813-94289743:+:L1MEf	M3_tier2_other_cCRE_prom_128974	L1MEf	EFO:0007074	DND-41	False	SPLICE_SITES	splicing	0.05907785892486572		MCTP2	2	tail_model_exploratory
+chr4:15893830-15894314:-:L1ME3A	M3_tier2_other_cCRE_prom_521525	L1ME3A	EFO:0001200	MCF 10A	True	METHYLATION	dna_methylation	0.7927409410476685		CpG:15893576	14	tail_model_exploratory
+chr4:15893830-15894314:-:L1ME3A	M3_tier2_other_cCRE_prom_521525	L1ME3A	EFO:0001200	MCF 10A	True	SC_ATAC	sc_chromatin_accessibility	-4.423552989959717			5	tail_model_exploratory
+chr4:15893830-15894314:-:L1ME3A	M3_tier2_other_cCRE_prom_521525	L1ME3A	EFO:0001200	MCF 10A	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.5264298915863037		FGFBP1	168	tail_model_exploratory
+chr4:15893830-15894314:-:L1ME3A	M3_tier2_other_cCRE_prom_521525	L1ME3A	EFO:0001200	MCF 10A	True	RNA_SEQ	gene_expression	-0.6730937957763672		FGFBP1	135	tail_model_exploratory
+chr4:15893830-15894314:-:L1ME3A	M3_tier2_other_cCRE_prom_521525	L1ME3A	EFO:0001200	MCF 10A	True	CAGE	tss_promoter	-0.20026755332946777			4	tail_model_exploratory
+chr4:15893830-15894314:-:L1ME3A	M3_tier2_other_cCRE_prom_521525	L1ME3A	EFO:0001200	MCF 10A	True	ATAC	chromatin_accessibility	-3.5673635005950928			2	tail_model_exploratory
+chr4:15893830-15894314:-:L1ME3A	M3_tier2_other_cCRE_prom_521525	L1ME3A	EFO:0001200	MCF 10A	True	DNASE	chromatin_accessibility	-4.584681034088135			2	tail_model_exploratory
+chr4:15893830-15894314:-:L1ME3A	M3_tier2_other_cCRE_prom_521525	L1ME3A	EFO:0001200	MCF 10A	True	CHIP_TF	tf_binding	-2.8743467330932617		POLR2G	911	tail_model_exploratory
+chr4:15893830-15894314:-:L1ME3A	M3_tier2_other_cCRE_prom_521525	L1ME3A	EFO:0001200	MCF 10A	True	CHIP_HISTONE	histone_marks	-3.99176025390625		H3K27ac	43	tail_model_exploratory
+chr6:149926342-149926453:-:L1M4	M3_tier2_other_cCRE_prom_111780	L1M4	EFO:0001099	Caco-2	True	METHYLATION	dna_methylation	2.0871832370758057		CpG:149926532	92	tail_model_exploratory
+chr6:149926342-149926453:-:L1M4	M3_tier2_other_cCRE_prom_111780	L1M4	EFO:0001099	Caco-2	True	SC_ATAC	sc_chromatin_accessibility	-2.879880428314209			5	tail_model_exploratory
+chr6:149926342-149926453:-:L1M4	M3_tier2_other_cCRE_prom_111780	L1M4	EFO:0001099	Caco-2	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.4127163887023926		RAET1G	343	tail_model_exploratory
+chr6:149926342-149926453:-:L1M4	M3_tier2_other_cCRE_prom_111780	L1M4	EFO:0001099	Caco-2	True	RNA_SEQ	gene_expression	-0.34403181076049805		RAET1G	245	tail_model_exploratory
+chr6:149926342-149926453:-:L1M4	M3_tier2_other_cCRE_prom_111780	L1M4	EFO:0001099	Caco-2	True	CAGE	tss_promoter	-0.585666298866272			4	tail_model_exploratory
+chr6:149926342-149926453:-:L1M4	M3_tier2_other_cCRE_prom_111780	L1M4	EFO:0001099	Caco-2	True	ATAC	chromatin_accessibility	-3.5261518955230713			2	tail_model_exploratory
+chr6:149926342-149926453:-:L1M4	M3_tier2_other_cCRE_prom_111780	L1M4	EFO:0001099	Caco-2	True	DNASE	chromatin_accessibility	-4.165950775146484			2	tail_model_exploratory
+chr6:149926342-149926453:-:L1M4	M3_tier2_other_cCRE_prom_111780	L1M4	EFO:0001099	Caco-2	True	CHIP_TF	tf_binding	-4.603015899658203		CTCF	911	tail_model_exploratory
+chr6:149926342-149926453:-:L1M4	M3_tier2_other_cCRE_prom_111780	L1M4	EFO:0001099	Caco-2	True	CHIP_HISTONE	histone_marks	-3.8293943405151367		H3K4me3	43	tail_model_exploratory
+chr16:85847690-85848368:+:L1ME2z	M2_tier3_CTCF_exon_UTR_42125	L1ME2z	UBERON:0002107	liver	True	METHYLATION	dna_methylation	-0.29145658016204834		CpG:85847012	40	tail_model_exploratory
+chr16:85847690-85848368:+:L1ME2z	M2_tier3_CTCF_exon_UTR_42125	L1ME2z	UBERON:0002107	liver	True	SC_ATAC	sc_chromatin_accessibility	-2.598388671875			5	tail_model_exploratory
+chr16:85847690-85848368:+:L1ME2z	M2_tier3_CTCF_exon_UTR_42125	L1ME2z	UBERON:0002107	liver	True	SC_GENE_EXPRESSION	sc_gene_expression	-4.1289825439453125		ENSG00000286510	273	tail_model_exploratory
+chr16:85847690-85848368:+:L1ME2z	M2_tier3_CTCF_exon_UTR_42125	L1ME2z	UBERON:0002107	liver	True	RNA_SEQ	gene_expression	-3.2241287231445312		ENSG00000286510	195	tail_model_exploratory
+chr16:85847690-85848368:+:L1ME2z	M2_tier3_CTCF_exon_UTR_42125	L1ME2z	UBERON:0002107	liver	True	CAGE	tss_promoter	-1.317867398262024			4	tail_model_exploratory
+chr16:85847690-85848368:+:L1ME2z	M2_tier3_CTCF_exon_UTR_42125	L1ME2z	UBERON:0002107	liver	True	ATAC	chromatin_accessibility	-1.3969669342041016			2	tail_model_exploratory
+chr16:85847690-85848368:+:L1ME2z	M2_tier3_CTCF_exon_UTR_42125	L1ME2z	UBERON:0002107	liver	True	DNASE	chromatin_accessibility	-1.6154379844665527			2	tail_model_exploratory
+chr16:85847690-85848368:+:L1ME2z	M2_tier3_CTCF_exon_UTR_42125	L1ME2z	UBERON:0002107	liver	True	CHIP_TF	tf_binding	-3.1181159019470215		POLR2G	911	tail_model_exploratory
+chr16:85847690-85848368:+:L1ME2z	M2_tier3_CTCF_exon_UTR_42125	L1ME2z	UBERON:0002107	liver	True	CHIP_HISTONE	histone_marks	-4.148021697998047		H3K27ac	43	tail_model_exploratory
+chrX:131578680-131584735:+:L1PA2	M1_tier4_PLS_pELS_15758	L1PA2	EFO:0001099	Caco-2	True	METHYLATION	dna_methylation	-0.7891411781311035		CpG:131577314	20	tail_model_exploratory
+chrX:131578680-131584735:+:L1PA2	M1_tier4_PLS_pELS_15758	L1PA2	EFO:0001099	Caco-2	True	SC_ATAC	sc_chromatin_accessibility	-3.3010668754577637			5	tail_model_exploratory
+chrX:131578680-131584735:+:L1PA2	M1_tier4_PLS_pELS_15758	L1PA2	EFO:0001099	Caco-2	True	SC_GENE_EXPRESSION	sc_gene_expression	-5.309123516082764		ENSG00000286060	175	tail_model_exploratory
+chrX:131578680-131584735:+:L1PA2	M1_tier4_PLS_pELS_15758	L1PA2	EFO:0001099	Caco-2	True	RNA_SEQ	gene_expression	-3.17008113861084		NLRP7P1	130	tail_model_exploratory
+chrX:131578680-131584735:+:L1PA2	M1_tier4_PLS_pELS_15758	L1PA2	EFO:0001099	Caco-2	True	CAGE	tss_promoter	-1.6613372564315796			4	tail_model_exploratory
+chrX:131578680-131584735:+:L1PA2	M1_tier4_PLS_pELS_15758	L1PA2	EFO:0001099	Caco-2	True	ATAC	chromatin_accessibility	-2.9070098400115967			2	tail_model_exploratory
+chrX:131578680-131584735:+:L1PA2	M1_tier4_PLS_pELS_15758	L1PA2	EFO:0001099	Caco-2	True	DNASE	chromatin_accessibility	-3.923572301864624			2	tail_model_exploratory
+chrX:131578680-131584735:+:L1PA2	M1_tier4_PLS_pELS_15758	L1PA2	EFO:0001099	Caco-2	True	CHIP_TF	tf_binding	-5.638005256652832		POLR2G	911	tail_model_exploratory
+chrX:131578680-131584735:+:L1PA2	M1_tier4_PLS_pELS_15758	L1PA2	EFO:0001099	Caco-2	True	CHIP_HISTONE	histone_marks	-7.41012716293335		H3K4me3	43	tail_model_exploratory
+chrX:131578680-131584735:+:L1PA2	M1_tier4_PLS_pELS_15758	L1PA2	EFO:0001099	Caco-2	True	SPLICE_SITES	splicing	0.2867220938205719		IGSF1	2	tail_model_exploratory
+chr12:21395009-21401039:+:L1PA2	M1_tier4_PLS_pELS_15649	L1PA2	EFO:0005904	H7	True	METHYLATION	dna_methylation	1.7276453971862793		CpG:21394957	18	tail_model_exploratory
+chr12:21395009-21401039:+:L1PA2	M1_tier4_PLS_pELS_15649	L1PA2	EFO:0005904	H7	True	SC_ATAC	sc_chromatin_accessibility	-2.458827018737793			5	tail_model_exploratory
+chr12:21395009-21401039:+:L1PA2	M1_tier4_PLS_pELS_15649	L1PA2	EFO:0005904	H7	True	SC_GENE_EXPRESSION	sc_gene_expression	-1.3915761709213257		SLCO1A2	140	tail_model_exploratory
+chr12:21395009-21401039:+:L1PA2	M1_tier4_PLS_pELS_15649	L1PA2	EFO:0005904	H7	True	RNA_SEQ	gene_expression	-2.0100247859954834		SLCO1A2	100	tail_model_exploratory
+chr12:21395009-21401039:+:L1PA2	M1_tier4_PLS_pELS_15649	L1PA2	EFO:0005904	H7	True	CAGE	tss_promoter	-0.8295711278915405			4	tail_model_exploratory
+chr12:21395009-21401039:+:L1PA2	M1_tier4_PLS_pELS_15649	L1PA2	EFO:0005904	H7	True	ATAC	chromatin_accessibility	-2.0885491371154785			2	tail_model_exploratory
+chr12:21395009-21401039:+:L1PA2	M1_tier4_PLS_pELS_15649	L1PA2	EFO:0005904	H7	True	DNASE	chromatin_accessibility	-2.151761293411255			2	tail_model_exploratory
+chr12:21395009-21401039:+:L1PA2	M1_tier4_PLS_pELS_15649	L1PA2	EFO:0005904	H7	True	CHIP_TF	tf_binding	-4.247584342956543		RBFOX2	911	tail_model_exploratory
+chr12:21395009-21401039:+:L1PA2	M1_tier4_PLS_pELS_15649	L1PA2	EFO:0005904	H7	True	CHIP_HISTONE	histone_marks	-5.481564521789551		H3K4me3	43	tail_model_exploratory
+chr12:21395009-21401039:+:L1PA2	M1_tier4_PLS_pELS_15649	L1PA2	EFO:0005904	H7	True	SPLICE_SITES	splicing	0.7670719027519226		SLCO1A2	2	tail_model_exploratory
+chr17:73340178-73340518:-:L1MB5	M3_tier2_other_cCRE_prom_372651	L1MB5	EFO:0007070	ACC112	False	METHYLATION	dna_methylation	2.46077299118042		CpG:73340159	16	tail_model_exploratory
+chr17:73340178-73340518:-:L1MB5	M3_tier2_other_cCRE_prom_372651	L1MB5	EFO:0007070	ACC112	False	SC_ATAC	sc_chromatin_accessibility	-3.5867695808410645			5	tail_model_exploratory
+chr17:73340178-73340518:-:L1MB5	M3_tier2_other_cCRE_prom_372651	L1MB5	EFO:0007070	ACC112	False	SC_GENE_EXPRESSION	sc_gene_expression	-0.14573097229003906		CDC42EP4	154	tail_model_exploratory
+chr17:73340178-73340518:-:L1MB5	M3_tier2_other_cCRE_prom_372651	L1MB5	EFO:0007070	ACC112	False	RNA_SEQ	gene_expression	-0.1797962188720703		SDK2	110	tail_model_exploratory
+chr17:73340178-73340518:-:L1MB5	M3_tier2_other_cCRE_prom_372651	L1MB5	EFO:0007070	ACC112	False	CAGE	tss_promoter	-0.5633179545402527			4	tail_model_exploratory
+chr17:73340178-73340518:-:L1MB5	M3_tier2_other_cCRE_prom_372651	L1MB5	EFO:0007070	ACC112	False	ATAC	chromatin_accessibility	-4.132157325744629			2	tail_model_exploratory
+chr17:73340178-73340518:-:L1MB5	M3_tier2_other_cCRE_prom_372651	L1MB5	EFO:0007070	ACC112	False	DNASE	chromatin_accessibility	-5.810733795166016			2	tail_model_exploratory
+chr17:73340178-73340518:-:L1MB5	M3_tier2_other_cCRE_prom_372651	L1MB5	EFO:0007070	ACC112	False	CHIP_TF	tf_binding	-3.4518446922302246		POLR2G	911	tail_model_exploratory
+chr17:73340178-73340518:-:L1MB5	M3_tier2_other_cCRE_prom_372651	L1MB5	EFO:0007070	ACC112	False	CHIP_HISTONE	histone_marks	-5.254115104675293		H3K27ac	43	tail_model_exploratory
+chr17:73340178-73340518:-:L1MB5	M3_tier2_other_cCRE_prom_372651	L1MB5	EFO:0007070	ACC112	False	SPLICE_SITES	splicing	0.015646107494831085		SDK2	2	tail_model_exploratory
+chr22:19887032-19887204:-:L1M5	M1_tier4_PLS_pELS_35905	L1M5	CL:0000837	hematopoietic multipotent progenitor cell	False	METHYLATION	dna_methylation	3.131990671157837		CpG:19887232	44	tail_model_exploratory
+chr22:19887032-19887204:-:L1M5	M1_tier4_PLS_pELS_35905	L1M5	CL:0000837	hematopoietic multipotent progenitor cell	False	SC_ATAC	sc_chromatin_accessibility	-2.710142135620117			5	tail_model_exploratory
+chr22:19887032-19887204:-:L1M5	M1_tier4_PLS_pELS_35905	L1M5	CL:0000837	hematopoietic multipotent progenitor cell	False	SC_GENE_EXPRESSION	sc_gene_expression	-3.0398671627044678		ENSG00000232926	399	tail_model_exploratory
+chr22:19887032-19887204:-:L1M5	M1_tier4_PLS_pELS_35905	L1M5	CL:0000837	hematopoietic multipotent progenitor cell	False	RNA_SEQ	gene_expression	-3.7174532413482666		ENSG00000232926	285	tail_model_exploratory
+chr22:19887032-19887204:-:L1M5	M1_tier4_PLS_pELS_35905	L1M5	CL:0000837	hematopoietic multipotent progenitor cell	False	CAGE	tss_promoter	-1.0338256359100342			4	tail_model_exploratory
+chr22:19887032-19887204:-:L1M5	M1_tier4_PLS_pELS_35905	L1M5	CL:0000837	hematopoietic multipotent progenitor cell	False	ATAC	chromatin_accessibility	-3.276871919631958			2	tail_model_exploratory
+chr22:19887032-19887204:-:L1M5	M1_tier4_PLS_pELS_35905	L1M5	CL:0000837	hematopoietic multipotent progenitor cell	False	DNASE	chromatin_accessibility	-4.963164329528809			2	tail_model_exploratory
+chr22:19887032-19887204:-:L1M5	M1_tier4_PLS_pELS_35905	L1M5	CL:0000837	hematopoietic multipotent progenitor cell	False	CHIP_TF	tf_binding	-2.4981765747070312		SAP130	911	tail_model_exploratory
+chr22:19887032-19887204:-:L1M5	M1_tier4_PLS_pELS_35905	L1M5	CL:0000837	hematopoietic multipotent progenitor cell	False	CHIP_HISTONE	histone_marks	-2.489058494567871		H3K27ac	43	tail_model_exploratory
+chr22:19887032-19887204:-:L1M5	M1_tier4_PLS_pELS_35905	L1M5	CL:0000837	hematopoietic multipotent progenitor cell	False	SPLICE_SITES	splicing	0.049936115741729736		TXNRD2	2	tail_model_exploratory
+chr3:146327087-146327450:-:L1M4	M2_tier3_CTCF_exon_UTR_19672	L1M4	EFO:0009318	HFFc6	True	METHYLATION	dna_methylation	-0.4128415584564209		CpG:146326632	6	tail_model_exploratory
+chr3:146327087-146327450:-:L1M4	M2_tier3_CTCF_exon_UTR_19672	L1M4	EFO:0009318	HFFc6	True	SC_ATAC	sc_chromatin_accessibility	-2.127687931060791			5	tail_model_exploratory
+chr3:146327087-146327450:-:L1M4	M2_tier3_CTCF_exon_UTR_19672	L1M4	EFO:0009318	HFFc6	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.24134206771850586		PLSCR4	119	tail_model_exploratory
+chr3:146327087-146327450:-:L1M4	M2_tier3_CTCF_exon_UTR_19672	L1M4	EFO:0009318	HFFc6	True	RNA_SEQ	gene_expression	-0.3427743911743164		PLSCR4	85	tail_model_exploratory
+chr3:146327087-146327450:-:L1M4	M2_tier3_CTCF_exon_UTR_19672	L1M4	EFO:0009318	HFFc6	True	CAGE	tss_promoter	-0.047929052263498306			4	tail_model_exploratory
+chr3:146327087-146327450:-:L1M4	M2_tier3_CTCF_exon_UTR_19672	L1M4	EFO:0009318	HFFc6	True	ATAC	chromatin_accessibility	-2.3974859714508057			2	tail_model_exploratory
+chr3:146327087-146327450:-:L1M4	M2_tier3_CTCF_exon_UTR_19672	L1M4	EFO:0009318	HFFc6	True	DNASE	chromatin_accessibility	-2.782406806945801			2	tail_model_exploratory
+chr3:146327087-146327450:-:L1M4	M2_tier3_CTCF_exon_UTR_19672	L1M4	EFO:0009318	HFFc6	True	CHIP_TF	tf_binding	-2.953805923461914		RAD21	911	tail_model_exploratory
+chr3:146327087-146327450:-:L1M4	M2_tier3_CTCF_exon_UTR_19672	L1M4	EFO:0009318	HFFc6	True	CHIP_HISTONE	histone_marks	-1.1646032333374023		H3K4me2	43	tail_model_exploratory
+chr12:85949436-85949952:-:L1MCc	M3_tier2_other_cCRE_prom_55738	L1MCc	EFO:0005904	H7	True	METHYLATION	dna_methylation	2.1089859008789062		CpG:85949379	12	tail_model_exploratory
+chr12:85949436-85949952:-:L1MCc	M3_tier2_other_cCRE_prom_55738	L1MCc	EFO:0005904	H7	True	SC_ATAC	sc_chromatin_accessibility	-3.611835241317749			5	tail_model_exploratory
+chr12:85949436-85949952:-:L1MCc	M3_tier2_other_cCRE_prom_55738	L1MCc	EFO:0005904	H7	True	SC_GENE_EXPRESSION	sc_gene_expression	-1.3351390361785889		ENSG00000258178	49	tail_model_exploratory
+chr12:85949436-85949952:-:L1MCc	M3_tier2_other_cCRE_prom_55738	L1MCc	EFO:0005904	H7	True	RNA_SEQ	gene_expression	-0.5870983600616455		NTS	35	tail_model_exploratory
+chr12:85949436-85949952:-:L1MCc	M3_tier2_other_cCRE_prom_55738	L1MCc	EFO:0005904	H7	True	CAGE	tss_promoter	-0.6309978365898132			4	tail_model_exploratory
+chr12:85949436-85949952:-:L1MCc	M3_tier2_other_cCRE_prom_55738	L1MCc	EFO:0005904	H7	True	ATAC	chromatin_accessibility	-4.24000358581543			2	tail_model_exploratory
+chr12:85949436-85949952:-:L1MCc	M3_tier2_other_cCRE_prom_55738	L1MCc	EFO:0005904	H7	True	DNASE	chromatin_accessibility	-7.08869743347168			2	tail_model_exploratory
+chr12:85949436-85949952:-:L1MCc	M3_tier2_other_cCRE_prom_55738	L1MCc	EFO:0005904	H7	True	CHIP_TF	tf_binding	-4.1635003089904785		POLR2G	911	tail_model_exploratory
+chr12:85949436-85949952:-:L1MCc	M3_tier2_other_cCRE_prom_55738	L1MCc	EFO:0005904	H7	True	CHIP_HISTONE	histone_marks	-4.381078720092773		H3K27ac	43	tail_model_exploratory
+chr4:146059790-146060391:+:L1M6B	M3_tier2_other_cCRE_prom_550534	L1M6B	EFO:0005719	Karpas-422	False	METHYLATION	dna_methylation	0.42983031272888184		CpG:146059298	6	tail_model_exploratory
+chr4:146059790-146060391:+:L1M6B	M3_tier2_other_cCRE_prom_550534	L1M6B	EFO:0005719	Karpas-422	False	SC_ATAC	sc_chromatin_accessibility	-2.4876656532287598			5	tail_model_exploratory
+chr4:146059790-146060391:+:L1M6B	M3_tier2_other_cCRE_prom_550534	L1M6B	EFO:0005719	Karpas-422	False	SC_GENE_EXPRESSION	sc_gene_expression	-3.2239904403686523		ENSG00000260303	133	tail_model_exploratory
+chr4:146059790-146060391:+:L1M6B	M3_tier2_other_cCRE_prom_550534	L1M6B	EFO:0005719	Karpas-422	False	RNA_SEQ	gene_expression	-2.891439914703369		ENSG00000260303	95	tail_model_exploratory
+chr4:146059790-146060391:+:L1M6B	M3_tier2_other_cCRE_prom_550534	L1M6B	EFO:0005719	Karpas-422	False	CAGE	tss_promoter	-0.8945367336273193			4	tail_model_exploratory
+chr4:146059790-146060391:+:L1M6B	M3_tier2_other_cCRE_prom_550534	L1M6B	EFO:0005719	Karpas-422	False	ATAC	chromatin_accessibility	-2.0658721923828125			2	tail_model_exploratory
+chr4:146059790-146060391:+:L1M6B	M3_tier2_other_cCRE_prom_550534	L1M6B	EFO:0005719	Karpas-422	False	DNASE	chromatin_accessibility	-2.586775302886963			2	tail_model_exploratory
+chr4:146059790-146060391:+:L1M6B	M3_tier2_other_cCRE_prom_550534	L1M6B	EFO:0005719	Karpas-422	False	CHIP_TF	tf_binding	-2.892406463623047		POLR2G	911	tail_model_exploratory
+chr4:146059790-146060391:+:L1M6B	M3_tier2_other_cCRE_prom_550534	L1M6B	EFO:0005719	Karpas-422	False	CHIP_HISTONE	histone_marks	-3.9238719940185547		H3K27ac	43	tail_model_exploratory
+chr2:171598876-171599153:-:L1MC5	M3_tier2_other_cCRE_prom_388814	L1MC5	EFO:0002234	MG63	True	METHYLATION	dna_methylation	1.2231659889221191		CpG:171598851	14	tail_model_exploratory
+chr2:171598876-171599153:-:L1MC5	M3_tier2_other_cCRE_prom_388814	L1MC5	EFO:0002234	MG63	True	SC_ATAC	sc_chromatin_accessibility	-3.1759350299835205			5	tail_model_exploratory
+chr2:171598876-171599153:-:L1MC5	M3_tier2_other_cCRE_prom_388814	L1MC5	EFO:0002234	MG63	True	SC_GENE_EXPRESSION	sc_gene_expression	0.06729698181152344		RPL21P38	112	tail_model_exploratory
+chr2:171598876-171599153:-:L1MC5	M3_tier2_other_cCRE_prom_388814	L1MC5	EFO:0002234	MG63	True	RNA_SEQ	gene_expression	-0.025252342224121094		RPL21P38	90	tail_model_exploratory
+chr2:171598876-171599153:-:L1MC5	M3_tier2_other_cCRE_prom_388814	L1MC5	EFO:0002234	MG63	True	CAGE	tss_promoter	-0.0427963025867939			4	tail_model_exploratory
+chr2:171598876-171599153:-:L1MC5	M3_tier2_other_cCRE_prom_388814	L1MC5	EFO:0002234	MG63	True	ATAC	chromatin_accessibility	-3.618283271789551			2	tail_model_exploratory
+chr2:171598876-171599153:-:L1MC5	M3_tier2_other_cCRE_prom_388814	L1MC5	EFO:0002234	MG63	True	DNASE	chromatin_accessibility	-6.193495750427246			2	tail_model_exploratory
+chr2:171598876-171599153:-:L1MC5	M3_tier2_other_cCRE_prom_388814	L1MC5	EFO:0002234	MG63	True	CHIP_TF	tf_binding	-4.246874809265137		CTCF	911	tail_model_exploratory
+chr2:171598876-171599153:-:L1MC5	M3_tier2_other_cCRE_prom_388814	L1MC5	EFO:0002234	MG63	True	CHIP_HISTONE	histone_marks	-1.0460033416748047		H3K4me2	43	tail_model_exploratory
+chr18:41631742-41637769:+:L1PA2	M1_tier4_PLS_pELS_22068	L1PA2	EFO:0001099	Caco-2	True	METHYLATION	dna_methylation	-1.0807774066925049		CpG:41631184	28	tail_model_exploratory
+chr18:41631742-41637769:+:L1PA2	M1_tier4_PLS_pELS_22068	L1PA2	EFO:0001099	Caco-2	True	SC_ATAC	sc_chromatin_accessibility	-1.7632265090942383			5	tail_model_exploratory
+chr18:41631742-41637769:+:L1PA2	M1_tier4_PLS_pELS_22068	L1PA2	EFO:0001099	Caco-2	True	SC_GENE_EXPRESSION	sc_gene_expression	-5.391839027404785		KC6	56	tail_model_exploratory
+chr18:41631742-41637769:+:L1PA2	M1_tier4_PLS_pELS_22068	L1PA2	EFO:0001099	Caco-2	True	RNA_SEQ	gene_expression	-2.2464842796325684		KC6	40	tail_model_exploratory
+chr18:41631742-41637769:+:L1PA2	M1_tier4_PLS_pELS_22068	L1PA2	EFO:0001099	Caco-2	True	CAGE	tss_promoter	-0.29328295588493347			4	tail_model_exploratory
+chr18:41631742-41637769:+:L1PA2	M1_tier4_PLS_pELS_22068	L1PA2	EFO:0001099	Caco-2	True	ATAC	chromatin_accessibility	-1.4417729377746582			2	tail_model_exploratory
+chr18:41631742-41637769:+:L1PA2	M1_tier4_PLS_pELS_22068	L1PA2	EFO:0001099	Caco-2	True	DNASE	chromatin_accessibility	-2.282728910446167			2	tail_model_exploratory
+chr18:41631742-41637769:+:L1PA2	M1_tier4_PLS_pELS_22068	L1PA2	EFO:0001099	Caco-2	True	CHIP_TF	tf_binding	-3.953127861022949		POLR2G	911	tail_model_exploratory
+chr18:41631742-41637769:+:L1PA2	M1_tier4_PLS_pELS_22068	L1PA2	EFO:0001099	Caco-2	True	CHIP_HISTONE	histone_marks	-5.393692970275879		H3K4me3	43	tail_model_exploratory

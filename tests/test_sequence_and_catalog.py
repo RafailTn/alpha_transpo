@@ -97,3 +97,20 @@ def test_atlas_urls_and_phred():
     var_url = build_atlas_variant_url("chr1:100:A>G")
     assert "m=variant" in var_url
     assert "avi" in var_url
+
+
+def test_dinuc_shuffle_terminal_base_without_outgoing_edge():
+    seq = "AAGAAGAGGAAGGAGAAC"  # 'C' occurs only as the last base
+    shuf = dinuc_shuffle(seq, seed=3)
+    assert len(shuf) == len(seq) and shuf[0] == "A" and shuf[-1] == "C"
+    assert _dinuc_counts(shuf) == _dinuc_counts(seq)
+
+
+def test_dinuc_shuffle_is_uniform_over_small_space():
+    # All dinucleotide-preserving rearrangements of a short sequence should be sampled
+    # with roughly equal frequency (Altschul-Erickson correctness check).
+    seq = "ACGACTAGCA"
+    counts = Counter(dinuc_shuffle(seq, seed=s, max_attempts=1) for s in range(6000))
+    assert all(_dinuc_counts(k) == _dinuc_counts(seq) for k in counts)
+    freqs = [v / 6000 for v in counts.values()]
+    assert max(freqs) / min(freqs) < 1.5

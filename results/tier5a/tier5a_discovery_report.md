@@ -1,4 +1,4 @@
-# AlphaGenome Human Retrotransposon Regulatory Screen — Pilot Report
+# AlphaGenome Human Retrotransposon Regulatory Screen — Tier5A Discovery Report
 
 > **Research Use Only**: Generated with AlphaGenome (non-clinical research tool; terms at https://deepmind.google.com/science/alphagenome/). All findings reflect predicted molecular/regulatory effects.
 
@@ -6,322 +6,363 @@
 
 - **Total canonical hg38 retrotransposon copies**: `4,021,033`
 - **ENCODE cCRE-overlapping copies**: `1,269,530`
-- **Low-mappability young copies flagged (`milliDiv < 50`)**: `43,168`
-- **By TE class**: `{'LINE': 1516226, 'SINE': 1779233, 'LTR': 720177, 'Retroposon': 5397}`
-- **By genomic compartment**: `{'promoter_2kb': 433100, 'intergenic_distal_500kb': 987438, 'intergenic_proximal_50kb': 663387, 'exon_overlap': 98980, 'intronic': 1443303, 'utr_overlap': 45478, 'gene_desert': 349347}`
+- **Young copies flagged for short-read mappability risk (divergence/subfamily proxy, not a mappability track)**: `44,520`
+- **By TE class**: `{'LINE': 1516226, 'SINE': 1779233, 'Retroposon': 5397, 'LTR': 720177}`
+- **By genomic compartment**: `{'intergenic_distal_500kb': 1006369, 'promoter_2kb': 433644, 'gene_desert': 350763, 'intergenic_proximal_50kb': 643103, 'exon_overlap': 98374, 'intronic': 1443348, 'utr_overlap': 45432}`
 
-## 2. Pilot Cohort & Calibration Across All 8 Functionalities
+## 2. Cohort & Calibration Across All 8 Functionalities
 
-- **Pilot copies scored**: `478`
-- **Stage 1 (Atlas AVI) median latency per copy**: `2.09 s`
-- **Stage 2 (1 Mb K=3 dinucleotide shuffle, all 12 scorers × all biosamples) median latency per copy**: `2.13 s`
+- **Copies analysed**: `2217` (`410` discovery, `1807` matched negative controls), all with exactly `K=3` shuffle seeds
+- **Reference coverage** — 77 / 410 discoveries and 537 / 1807 controls. The BH family contains 616 copy × functionality comparisons.
 
-### Top Ranked Retrotransposon Candidates (Overall)
+- **Empirical screen at q ≤ 0.05** — 0 discovery copies. The empirical floor in a stratum with n controls is 1/(n+1).
+- **Exploratory tail screen at q ≤ 0.05** — Copies flagged: 23. Tests flagged: 50. 89 tests strictly exceed every matched control.
+- **Leave-one-out diagnostic** — 0 empirical and 6 tail-screen control copies. Tail call rate per test is 0.163%. This cannot estimate the false discovery fraction among selected copies.
 
-| Rank | Label | Group | TE Subfamily | Class | Compartment | Top Functionality | Top Signed Δ | Emp Z | Top Tissue | Top Target / Gene | Stage 1 AVI Phred | Atlas Link |
-|---:|---|---|---|---|---|---|---:|---:|---|---|---:|---|
-| 1 | `ccre_PLS_promoter_153` | discovery_ccre_promoter | `LTR2` | LTR | exon_overlap | `gene_expression` | `-7.583` | `151.15` | K562 | `ENSG00000287719` | 25.0 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr18:8913784:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562) |
-| 2 | `ccre_PLS_promoter_77` | discovery_ccre_promoter | `LTR66` | LTR | exon_overlap | `gene_expression` | `-7.229` | `144.06` | kidney | `ENSG00000287627` | 25.4 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr1:226542637:A%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:kidney) |
-| 3 | `ccre_PLS_promoter_242` | discovery_ccre_promoter | `LTR35` | LTR | exon_overlap | `gene_expression` | `-6.501` | `129.50` | placenta | `LCMT1-AS2` | 25.8 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr16:25149093:C%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:cortex%20of%20kidney) |
-| 4 | `ccre_PLS_promoter_2` | discovery_ccre_promoter | `MER61A` | LTR | exon_overlap | `gene_expression` | `-6.173` | `122.94` | H4 | `ENSG00000289575` | 26.5 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chrX:87728687:A%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:H4) |
-| 5 | `ccre_PLS_promoter_323` | discovery_ccre_promoter | `LTR42` | LTR | utr_overlap | `gene_expression` | `+6.023` | `119.95` | Purkinje cell | `LTB4R2` | 24.0 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr14:24309107:T%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:Purkinje%20cell) |
-| 6 | `gencode_utr_overlap_790` | discovery_utr_polyA | `LTR5A` | LTR | utr_overlap | `gene_expression` | `+5.658` | `112.66` | Purkinje cell | `CCDC127` | 22.5 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr5:197198:C%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
-| 7 | `gencode_utr_overlap_953` | discovery_utr_polyA | `L1MA1` | LINE | utr_overlap | `gene_expression` | `+5.459` | `108.66` | Purkinje cell | `POLR1G` | 23.3 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr19:45410719:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
-| 8 | `ccre_PLS_promoter_16` | discovery_ccre_promoter | `LTR1A2` | LTR | exon_overlap | `gene_expression` | `-5.230` | `104.08` | placenta | `LINC03020` | 25.9 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr8:70471025:T%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:placenta) |
-| 9 | `ccre_PLS_promoter_232` | discovery_ccre_promoter | `LTR66` | LTR | exon_overlap | `gene_expression` | `-5.199` | `103.47` | colonic mucosa | `ENSG00000259342` | 29.5 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr15:45441978:T%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:CD14-positive%20monocyte) |
-| 10 | `ccre_PLS_promoter_158` | discovery_ccre_promoter | `L2a` | LINE | exon_overlap | `gene_expression` | `-4.504` | `89.57` | heart | `ENSG00000286071` | 24.6 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr1:231847857:T%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:left%20ventricle%20myocardium%20inferior) |
-| 11 | `ccre_PLS_promoter_52` | discovery_ccre_promoter | `LTR16E1` | LTR | exon_overlap | `gene_expression` | `-4.457` | `88.63` | IgD-negative memory B cell | `LINC01754` | 23.7 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr20:47412068:A%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:IgD-negative%20memory%20B%20cell) |
-| 12 | `ccre_PLS_promoter_67` | discovery_ccre_promoter | `MLT1K` | LTR | exon_overlap | `gene_expression` | `-4.350` | `86.49` | K562 | `LINC01234` | 24.8 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr12:113773612:T%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:K562) |
-| 13 | `ccre_PLS_promoter_301` | discovery_ccre_promoter | `L2b` | LINE | utr_overlap | `gene_expression` | `-4.217` | `83.82` | CD14-positive monocyte | `SPATC1` | 24.8 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr8:144012148:G%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:CD14-positive%20monocyte) |
-| 14 | `ccre_PLS_promoter_11` | discovery_ccre_promoter | `L2c` | LINE | exon_overlap | `gene_expression` | `-4.182` | `83.13` | IgD-negative memory B cell | `ENSG00000228427` | 32.5 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chrX:71198264:T%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:IgD-negative%20memory%20B%20cell) |
-| 15 | `ccre_PLS_promoter_248` | discovery_ccre_promoter | `MIRb` | SINE | exon_overlap | `gene_expression` | `-4.142` | `82.33` | heart | `ENSG00000288951` | 24.0 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr4:13840929:T%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:Right%20ventricle%20myocardium%20superior) |
-| 16 | `ccre_PLS_promoter_238` | discovery_ccre_promoter | `L1PBa` | LINE | exon_overlap | `gene_expression` | `-3.984` | `79.17` | PC-9 | `ENSG00000286133` | 24.2 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr4:157823801:C%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:PC-9) |
-| 17 | `gencode_exon_overlap_631` | discovery_splicing_exon | `L1MB3` | LINE | exon_overlap | `gene_expression` | `-3.345` | `66.40` | kidney | `ENSG00000272293` | 16.8 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr8:450742:T%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
-| 18 | `ccre_PLS_promoter_229` | discovery_ccre_promoter | `HERVH-int` | LTR | exon_overlap | `gene_expression` | `-3.342` | `66.33` | mesendoderm | `ENSG00000234273` | 18.4 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr7:109597039:A%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:HUES64) |
-| 19 | `ccre_PLS_promoter_50` | discovery_ccre_promoter | `MIRc` | SINE | exon_overlap | `gene_expression` | `-3.284` | `65.16` | H7 | `LINC01162` | 25.6 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr7:20835507:A%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:H7) |
-| 20 | `ccre_PLS_promoter_395` | discovery_ccre_promoter | `HERVH-int` | LTR | exon_overlap | `gene_expression` | `-3.162` | `62.73` | HCT116 | `ENSG00000250920` | 22.5 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr4:103558894:C%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF&f=BIOSAMPLE_NAME:HCT116) |
+**Interpretation.** These are model screens. Discovery selection can use the same model and cCRE enrichment. The controls lack cCRE overlap. Neither BH column establishes discovery FDR for selected loci, and the results do not estimate genome-wide prevalence. Unsupported copies have no empirical comparison.
 
-### Functionality Breakdown (Positive vs. Negative vs. Discovery vs. Young Low-Mappability)
+### Methods
 
-| functionality           | pilot_group              |   n_tes |   n_passes_mag |   n_empirical_hits |   median_abs_raw |   max_abs_raw |   median_tau |   null_mean |   null_sd |
-|:------------------------|:-------------------------|--------:|---------------:|-------------------:|-----------------:|--------------:|-------------:|------------:|----------:|
-| chromatin_3d            | discovery_ccre_enhancer  |     109 |             17 |                 16 |       0.00914939 |     0.391365  |      0.3958  |   0.0067294 |  0.01     |
-| chromatin_3d            | discovery_ccre_insulator |      41 |              9 |                  8 |       0.011481   |     0.30216   |      0.426   |   0.0067294 |  0.01     |
-| chromatin_3d            | discovery_ccre_promoter  |      93 |             15 |                 14 |       0.0101682  |     0.290211  |      0.4176  |   0.0067294 |  0.01     |
-| chromatin_3d            | discovery_novel_non_ccre |      38 |              1 |                  1 |       0.0058531  |     0.0387738 |      0.3901  |   0.0067294 |  0.01     |
-| chromatin_3d            | discovery_splicing_exon  |      42 |              1 |                  1 |       0.00647714 |     0.0563407 |      0.3546  |   0.0067294 |  0.01     |
-| chromatin_3d            | discovery_utr_polyA      |      59 |              1 |                  1 |       0.00618184 |     0.0330558 |      0.3605  |   0.0067294 |  0.01     |
-| chromatin_3d            | negative_control         |      68 |              1 |                  0 |       0.00604915 |     0.0258144 |      0.36675 |   0.0067294 |  0.01     |
-| chromatin_3d            | young_mappability_probe  |      28 |              8 |                  7 |       0.0167198  |     0.0529971 |      0.37795 |   0.0067294 |  0.01     |
-| chromatin_accessibility | discovery_ccre_enhancer  |     109 |            103 |                 67 |       1.94591    |     8.70133   |      0.7568  |   0.428371  |  0.581418 |
-| chromatin_accessibility | discovery_ccre_insulator |      41 |             38 |                 23 |       1.82025    |     4.90634   |      0.7732  |   0.428371  |  0.581418 |
-| chromatin_accessibility | discovery_ccre_promoter  |      93 |             84 |                 54 |       1.88854    |     7.8876    |      0.739   |   0.428371  |  0.581418 |
-| chromatin_accessibility | discovery_novel_non_ccre |      38 |             25 |                  3 |       0.338823   |     1.8079    |      0.6209  |   0.428371  |  0.581418 |
-| chromatin_accessibility | discovery_splicing_exon  |      42 |             34 |                  9 |       0.53013    |     4.95054   |      0.68335 |   0.428371  |  0.581418 |
-| chromatin_accessibility | discovery_utr_polyA      |      59 |             49 |                  8 |       0.629296   |     4.60827   |      0.7035  |   0.428371  |  0.581418 |
-| chromatin_accessibility | negative_control         |      68 |             34 |                  4 |       0.252222   |     2.93675   |      0.62485 |   0.428371  |  0.581418 |
-| chromatin_accessibility | young_mappability_probe  |      28 |             14 |                  6 |       0.300035   |     4.2976    |      0.54895 |   0.428371  |  0.581418 |
-| gene_expression         | discovery_ccre_enhancer  |     109 |             50 |                 44 |       0.0695214  |     3.14707   |      0.439   |   0.0256997 |  0.05     |
-| gene_expression         | discovery_ccre_insulator |      41 |              1 |                  1 |       0.0268887  |     0.211165  |      0.3045  |   0.0256997 |  0.05     |
-| gene_expression         | discovery_ccre_promoter  |      93 |             89 |                 87 |       0.775731   |     7.58342   |      0.7467  |   0.0256997 |  0.05     |
-| gene_expression         | discovery_novel_non_ccre |      38 |              9 |                  5 |       0.0255629  |     2.48508   |      0.268   |   0.0256997 |  0.05     |
-| gene_expression         | discovery_splicing_exon  |      42 |             18 |                 18 |       0.0742689  |     3.34546   |      0.39535 |   0.0256997 |  0.05     |
-| gene_expression         | discovery_utr_polyA      |      59 |             43 |                 41 |       0.176682   |     5.65847   |      0.488   |   0.0256997 |  0.05     |
-| gene_expression         | negative_control         |      68 |              1 |                  1 |       0.0150514  |     0.336841  |      0.32345 |   0.0256997 |  0.05     |
-| gene_expression         | young_mappability_probe  |      28 |             15 |                 13 |       0.107355   |     1.69487   |      0.50025 |   0.0256997 |  0.05     |
-| histone_marks           | discovery_ccre_enhancer  |     109 |            104 |                 51 |       1.24224    |     5.93693   |      0.7687  |   0.429631  |  0.448852 |
-| histone_marks           | discovery_ccre_insulator |      41 |             41 |                 12 |       0.985982   |     3.71753   |      0.7929  |   0.429631  |  0.448852 |
-| histone_marks           | discovery_ccre_promoter  |      93 |             86 |                 54 |       1.76093    |     6.34447   |      0.7633  |   0.429631  |  0.448852 |
-| histone_marks           | discovery_novel_non_ccre |      38 |             25 |                  1 |       0.445005   |     1.52424   |      0.66785 |   0.429631  |  0.448852 |
-| histone_marks           | discovery_splicing_exon  |      42 |             33 |                 11 |       0.660494   |     4.88394   |      0.7193  |   0.429631  |  0.448852 |
-| histone_marks           | discovery_utr_polyA      |      59 |             40 |                  8 |       0.354823   |     3.18831   |      0.665   |   0.429631  |  0.448852 |
-| histone_marks           | negative_control         |      68 |             40 |                  4 |       0.283466   |     2.84986   |      0.6163  |   0.429631  |  0.448852 |
-| histone_marks           | young_mappability_probe  |      28 |             24 |                 11 |       0.938213   |     6.74441   |      0.66765 |   0.429631  |  0.448852 |
-| polyadenylation         | discovery_ccre_enhancer  |     109 |              0 |                  0 |       0          |     0         |      0       |   0         |  0.05     |
-| polyadenylation         | discovery_ccre_insulator |      41 |              0 |                  0 |       0          |     0         |      0       |   0         |  0.05     |
-| polyadenylation         | discovery_ccre_promoter  |      93 |              0 |                  0 |       0          |     0         |      0       |   0         |  0.05     |
-| polyadenylation         | discovery_novel_non_ccre |      38 |              0 |                  0 |       0          |     0         |      0       |   0         |  0.05     |
-| polyadenylation         | discovery_splicing_exon  |      42 |              0 |                  0 |       0          |     0         |      0       |   0         |  0.05     |
-| polyadenylation         | discovery_utr_polyA      |      59 |              0 |                  0 |       0          |     0         |      0       |   0         |  0.05     |
-| polyadenylation         | negative_control         |      68 |              0 |                  0 |       0          |     0         |      0       |   0         |  0.05     |
-| polyadenylation         | young_mappability_probe  |      28 |              0 |                  0 |       0          |     0         |      0       |   0         |  0.05     |
-| splicing                | discovery_ccre_enhancer  |     109 |             40 |                 21 |       0          |     6.51302   |      0       |   0.232808  |  0.643239 |
-| splicing                | discovery_ccre_insulator |      41 |              8 |                  5 |       0          |     2.49609   |      0       |   0.232808  |  0.643239 |
-| splicing                | discovery_ccre_promoter  |      93 |             45 |                 29 |       0.0537109  |     8.79948   |      0.1573  |   0.232808  |  0.643239 |
-| splicing                | discovery_novel_non_ccre |      38 |             27 |                 12 |       0.500244   |     3.03906   |      0.4318  |   0.232808  |  0.643239 |
-| splicing                | discovery_splicing_exon  |      42 |             40 |                 25 |       1.90332    |     7.02474   |      0.3288  |   0.232808  |  0.643239 |
-| splicing                | discovery_utr_polyA      |      59 |             51 |                 31 |       1.67773    |     7.85286   |      0.368   |   0.232808  |  0.643239 |
-| splicing                | negative_control         |      68 |             18 |                  2 |       0          |     4.55208   |      0       |   0.232808  |  0.643239 |
-| splicing                | young_mappability_probe  |      28 |             16 |                  7 |       0.418701   |     7.71745   |      0.23995 |   0.232808  |  0.643239 |
-| tf_binding              | discovery_ccre_enhancer  |     109 |            105 |                 41 |       1.1375     |     6.32861   |      0.7789  |   0.705632  |  0.51526  |
-| tf_binding              | discovery_ccre_insulator |      41 |             39 |                 15 |       1.03056    |     6.11458   |      0.7453  |   0.705632  |  0.51526  |
-| tf_binding              | discovery_ccre_promoter  |      93 |             90 |                 34 |       1.21878    |     5.85525   |      0.7961  |   0.705632  |  0.51526  |
-| tf_binding              | discovery_novel_non_ccre |      38 |             31 |                  0 |       0.470793   |     1.66681   |      0.71375 |   0.705632  |  0.51526  |
-| tf_binding              | discovery_splicing_exon  |      42 |             32 |                  4 |       0.52408    |     4.64774   |      0.7164  |   0.705632  |  0.51526  |
-| tf_binding              | discovery_utr_polyA      |      59 |             48 |                  5 |       0.619824   |     3.15579   |      0.7324  |   0.705632  |  0.51526  |
-| tf_binding              | negative_control         |      68 |             53 |                  4 |       0.58022    |     2.40621   |      0.7043  |   0.705632  |  0.51526  |
-| tf_binding              | young_mappability_probe  |      28 |             20 |                  3 |       0.743041   |     5.49347   |      0.68545 |   0.705632  |  0.51526  |
-| tss_promoter            | discovery_ccre_enhancer  |     109 |             89 |                 53 |       0.890924   |     6.94423   |      0.7607  |   0.19837   |  0.358261 |
-| tss_promoter            | discovery_ccre_insulator |      41 |             28 |                  6 |       0.385435   |     3.92847   |      0.7093  |   0.19837   |  0.358261 |
-| tss_promoter            | discovery_ccre_promoter  |      93 |             82 |                 66 |       2.4298     |     9.17494   |      0.6805  |   0.19837   |  0.358261 |
-| tss_promoter            | discovery_novel_non_ccre |      38 |             17 |                  2 |       0.142997   |     1.59601   |      0.6294  |   0.19837   |  0.358261 |
-| tss_promoter            | discovery_splicing_exon  |      42 |             29 |                 12 |       0.470867   |     6.56779   |      0.5932  |   0.19837   |  0.358261 |
-| tss_promoter            | discovery_utr_polyA      |      59 |             39 |                 10 |       0.3932     |     4.04541   |      0.5504  |   0.19837   |  0.358261 |
-| tss_promoter            | negative_control         |      68 |             13 |                  4 |       0.0214345  |     1.45713   |      0.61225 |   0.19837   |  0.358261 |
-| tss_promoter            | young_mappability_probe  |      28 |             11 |                  8 |       0          |     8.45168   |      0.6013  |   0.19837   |  0.358261 |
+Each statistic is the largest eligible absolute mean over tracks. A retained track must replicate with consistent sign. Missing seed rows count as zero. Promoter, accessibility, TF and histone effects require a negative shuffled-minus-reference score. Splicing, 3D and polyadenylation use unsigned magnitudes.
 
-### Top Active Tissue × Functionality Combinations
+Reference strata use repeat family, catalog compartment and perturbed length. At least 80 controls and a median length ratio within a factor of 1.25 are required. The magnitude filter assigns p = 1 before BH while the raw empirical ranks remain available. Exploratory extrapolation uses a pooled-shape Pareto tail beyond the largest control where supported, bounded below by 1/(20n).
 
-| biosample_name                 | ontology_curie   | biosample_type                | functionality   |   n_active_tes |   n_empirical_hit_tes |   mean_abs_raw |   max_abs_raw |   max_empirical_z |
-|:-------------------------------|:-----------------|:------------------------------|:----------------|---------------:|----------------------:|---------------:|--------------:|------------------:|
-| testis                         | UBERON:0000473   | tissue                        | gene_expression |            122 |                   122 |       0.526833 |       2.56539 |          50.7938  |
-| prostate gland                 | UBERON:0002367   | tissue                        | gene_expression |            119 |                   119 |       0.52935  |       3.1837  |          63.1599  |
-| sigmoid colon                  | UBERON:0001159   | tissue                        | gene_expression |            117 |                   117 |       0.580798 |       4.42116 |          87.9093  |
-| ovary                          | UBERON:0000992   | tissue                        | gene_expression |            115 |                   115 |       0.510719 |       3.32687 |          66.0235  |
-| Peyer's patch                  | UBERON:0001211   | tissue                        | gene_expression |            114 |                   114 |       0.542253 |       4.40072 |          87.5005  |
-| urinary bladder                | UBERON:0001255   | tissue                        | gene_expression |            114 |                   114 |       0.539428 |       3.57069 |          70.8998  |
-| dorsolateral prefrontal cortex | UBERON:0009834   | tissue                        | splicing        |            114 |                   114 |       3.02959  |       7.85286 |          11.8464  |
-| SK-MEL-5                       | EFO:0005720      | cell_line                     | gene_expression |            112 |                   112 |       0.596999 |       5.39755 |         107.437   |
-| left lung                      | UBERON:0002168   | tissue                        | gene_expression |            112 |                   112 |       0.494061 |       3.47858 |          69.0577  |
-| stomach                        | UBERON:0000945   | tissue                        | gene_expression |            111 |                   111 |       0.617867 |       4.3933  |          87.3521  |
-| transverse colon               | UBERON:0001157   | tissue                        | gene_expression |            111 |                   111 |       0.52812  |       4.27535 |          84.993   |
-| spleen                         | UBERON:0002106   | tissue                        | gene_expression |            111 |                   111 |       0.610662 |       3.70369 |          73.5598  |
-| motor neuron                   | CL:0000100       | in_vitro_differentiated_cells | splicing        |            110 |                   110 |       2.9395   |       7.4362  |          11.1986  |
-| chorionic villus               | UBERON:0007106   | tissue                        | splicing        |            109 |                   109 |       2.95325  |       6.51823 |           9.77152 |
-| K562                           | EFO:0002067      | cell_line                     | gene_expression |            108 |                   108 |       0.636751 |       7.58342 |         151.154   |
-| cerebellum                     | UBERON:0002037   | tissue                        | gene_expression |            108 |                   108 |       0.469118 |       4.19355 |          83.357   |
-| uterus                         | UBERON:0000995   | tissue                        | gene_expression |            108 |                   108 |       0.467011 |       3.22169 |          63.9199  |
-| kidney                         | UBERON:0002113   | tissue                        | gene_expression |            107 |                   107 |       0.724714 |       7.22893 |         144.065   |
-| NCI-H460                       | EFO:0003044      | cell_line                     | gene_expression |            107 |                   107 |       0.514988 |       3.6222  |          71.9301  |
-| upper lobe of left lung        | UBERON:0008952   | tissue                        | gene_expression |            107 |                   107 |       0.526923 |       3.51634 |          69.8128  |
-| HCT116                         | EFO:0002824      | cell_line                     | gene_expression |            107 |                   107 |       0.519647 |       3.16232 |          62.7323  |
-| urinary bladder                | UBERON:0001255   | tissue                        | splicing        |            107 |                   107 |       3.00566  |       7.90365 |          11.9253  |
-| cortex of kidney               | UBERON:0001225   | tissue                        | gene_expression |            106 |                   106 |       0.567321 |       6.49796 |         129.445   |
-| outer medulla of kidney        | UBERON:0001293   | tissue                        | gene_expression |            106 |                   106 |       0.573686 |       6.47027 |         128.891   |
-| placental basal plate          | NTR:0003013      | tissue                        | gene_expression |            106 |                   106 |       0.620458 |       5.83038 |         116.094   |
+Tissue counts use sign-consistent retained scores, including top-25 rows below the storage threshold. The run-wide biosample panel is a descriptive denominator. A missing cached score cannot establish absence of activity.
 
-### Retrotransposon Subfamily Enrichment (Fisher's Exact + BH FDR)
+### Selection sensitivity
 
-| functionality           | repName   | repClass   | repFamily   |   n_tested |   n_empirical_hits |   hit_rate |   baseline_hit_rate |   enrichment_ratio |   fisher_p |   max_empirical_z | top_biosample             | top_target_feature   |    fdr_q |
-|:------------------------|:----------|:-----------|:------------|-----------:|-------------------:|-----------:|--------------------:|-------------------:|-----------:|------------------:|:--------------------------|:---------------------|---------:|
-| chromatin_3d            | LTR41B    | LTR        | ERVL        |          3 |                  3 |     1      |              0.1171 |               8.54 | 0.0015168  |          38.4635  | HFFc6                     |                      | 0.312462 |
-| gene_expression         | MIRc      | SINE       | MIR         |          7 |                  7 |     1      |              0.5098 |               1.96 | 0.00850752 |          65.1626  | H7                        | LINC01162            | 0.699025 |
-| tf_binding              | LTR41B    | LTR        | ERVL        |          3 |                  3 |     1      |              0.2488 |               4.02 | 0.0150575  |          10.9129  | bronchial epithelial cell | CTCF                 | 0.699025 |
-| histone_marks           | LTR5_Hs   | LTR        | ERVK        |          4 |                  4 |     1      |              0.361  |               2.77 | 0.0165401  |           6.67691 | HUES48                    | H3K27ac              | 0.699025 |
-| tss_promoter            | LTR5_Hs   | LTR        | ERVK        |          4 |                  4 |     1      |              0.3829 |               2.61 | 0.020995   |           5.72201 | Caco-2                    |                      | 0.699025 |
-| chromatin_accessibility | LTR5_Hs   | LTR        | ERVK        |          4 |                  4 |     1      |              0.4146 |               2.41 | 0.0289467  |           3.08784 | WERI-Rb-1                 |                      | 0.699025 |
-| splicing                | AluSx     | SINE       | Alu         |          3 |                  3 |     1      |              0.3171 |               3.15 | 0.0313744  |           6.86266 | adrenal gland             | C8orf44-SGK3         | 0.699025 |
-| splicing                | L2a       | LINE       | L2          |          9 |                  6 |     0.6667 |              0.3171 |               2.1  | 0.0317109  |           7.44299 | Ammon's horn              | PSMG2                | 0.699025 |
-| gene_expression         | AluY      | SINE       | Alu         |          5 |                  5 |     1      |              0.5098 |               1.96 | 0.0336135  |          58.538   | K562                      | LINC02505            | 0.699025 |
-| splicing                | MIR3      | SINE       | MIR         |          7 |                  5 |     0.7143 |              0.3171 |               2.25 | 0.0353004  |          13.318   | left ventricle myocardium | ANKRD9               | 0.699025 |
-| chromatin_3d            | L1PA2     | LINE       | L1          |          3 |                  2 |     0.6667 |              0.1171 |               5.69 | 0.0373266  |           4.62677 | HFFc6                     |                      | 0.699025 |
-| histone_marks           | LTR41B    | LTR        | ERVL        |          3 |                  3 |     1      |              0.361  |               2.77 | 0.0464264  |           6.76446 | CD14-positive monocyte    | H3K4me1              | 0.7803   |
-| tf_binding              | MamRTE1   | LINE       | RTE-BovB    |          4 |                  3 |     0.75   |              0.2488 |               3.01 | 0.0492422  |           3.3396  | HepG2                     | MAFF                 | 0.7803   |
-| tss_promoter            | LTR41B    | LTR        | ERVL        |          3 |                  3 |     1      |              0.3829 |               2.61 | 0.0554867  |          11.7486  | K562                      |                      | 0.816447 |
-| chromatin_accessibility | L1MC5a    | LINE       | L1          |          3 |                  3 |     1      |              0.4146 |               2.41 | 0.0705468  |           4.30267 | PC-3                      |                      | 0.908291 |
-| chromatin_accessibility | LTR41B    | LTR        | ERVL        |          3 |                  3 |     1      |              0.4146 |               2.41 | 0.0705468  |          10.1836  | memory B cell             |                      | 0.908291 |
-| tss_promoter            | MLT1K     | LTR        | ERVL-MaLR   |          7 |                  5 |     0.7143 |              0.3829 |               1.87 | 0.0788684  |          22.8159  | K562                      |                      | 0.9557   |
-| gene_expression         | L2a       | LINE       | L2          |          9 |                  7 |     0.7778 |              0.5098 |               1.53 | 0.0973193  |          89.5675  | heart                     | ENSG00000286071      | 0.963305 |
-| tf_binding              | MIR       | SINE       | MIR         |          5 |                  3 |     0.6    |              0.2488 |               2.41 | 0.10094    |          10.0196  | bronchial epithelial cell | CTCF                 | 0.963305 |
-| gene_expression         | AluSc     | SINE       | Alu         |          3 |                  3 |     1      |              0.5098 |               1.96 | 0.131526   |          32.4272  | BE2C                      | F11R                 | 0.963305 |
-| splicing                | AluSq2    | SINE       | Alu         |          7 |                  4 |     0.5714 |              0.3171 |               1.8  | 0.147321   |           5.36116 | Ammon's horn              | FN3K                 | 0.963305 |
-| gene_expression         | HAL1      | LINE       | L1          |          5 |                  4 |     0.8    |              0.5098 |               1.57 | 0.198401   |          53.0307  | adrenal gland             | ENSG00000238901      | 0.963305 |
-| gene_expression         | MIRb      | SINE       | MIR         |         12 |                  8 |     0.6667 |              0.5098 |               1.31 | 0.209728   |          82.3348  | heart                     | ENSG00000288951      | 0.963305 |
-| splicing                | L2c       | LINE       | L2          |         16 |                  7 |     0.4375 |              0.3171 |               1.38 | 0.213813   |           8.45373 | breast epithelium         | RBAK-RBAKDN          | 0.963305 |
-| tss_promoter            | L2a       | LINE       | L2          |          9 |                  5 |     0.5556 |              0.3829 |               1.45 | 0.229662   |          21.0624  | heart                     |                      | 0.963305 |
+0 of 97 non-cCRE discoveries with Atlas data have at least 80 comparable controls on other chromosomes.
+The separate `atlas_sensitivity.tsv` compares non-cCRE copies within family and compartment, length within a factor of 1.25 and maximum AVI within two Phred units. It excludes the focal chromosome. This diagnostic cannot reproduce selection on individual functionality maxima.
+
+### Group contrasts
+
+Two-sided stratified rank comparisons describe selection-associated shifts. The win probability counts ties as half. The chromosome range omits each chromosome in turn and is a sensitivity diagnostic. Strict maximum expectations use within-stratum label permutations with ties.
+
+| functionality           | discovery_subset   |   leave_chrom_out_auc_min |   leave_chrom_out_auc_max |   n_discovery_tested |   n_controls |   prob_discovery_exceeds_control |   van_elteren_z |   van_elteren_p_two_sided |   frac_discovery_p_le_0.05 |   frac_controls_p_le_0.05 |   n_exceed_all_controls |   expected_exceed_all |   n_empirical_fdr_hits |   n_tail_model_candidates |        bh_q |
+|:------------------------|:-------------------|--------------------------:|--------------------------:|---------------------:|-------------:|---------------------------------:|----------------:|--------------------------:|---------------------------:|--------------------------:|------------------------:|----------------------:|-----------------------:|--------------------------:|------------:|
+| chromatin_3d            | all                |                  0.690854 |                  0.71816  |                   77 |          537 |                           0.7048 |           5.782 |               7.40235e-09 |                     0.2338 |                    0.0466 |                       7 |                  0.71 |                      0 |                         1 | 1.97396e-08 |
+| chromatin_3d            | cCRE               |                  0.753276 |                  0.792705 |                   52 |          537 |                           0.7703 |           6.403 |               1.52069e-10 |                     0.3269 |                    0.0466 |                       7 |                  0.48 |                      0 |                         1 | 5.34009e-10 |
+| chromatin_3d            | non_cCRE           |                  0.541185 |                  0.587227 |                   25 |          537 |                           0.5685 |           1.09  |               0.2756      |                     0.04   |                    0.0466 |                       0 |                  0.23 |                      0 |                         0 | 0.321906    |
+| chromatin_accessibility | all                |                  0.735837 |                  0.768101 |                   77 |          537 |                           0.7499 |           7.232 |               4.75233e-13 |                     0.3636 |                    0.0466 |                      17 |                  0.71 |                      0 |                        11 | 2.8514e-12  |
+| chromatin_accessibility | cCRE               |                  0.843364 |                  0.885627 |                   52 |          537 |                           0.8561 |           8.545 |               1.28803e-17 |                     0.5192 |                    0.0466 |                      17 |                  0.48 |                      0 |                        11 | 3.09128e-16 |
+| chromatin_accessibility | non_cCRE           |                  0.508994 |                  0.5511   |                   25 |          537 |                           0.5289 |           0.522 |               0.601665    |                     0.04   |                    0.0466 |                       0 |                  0.23 |                      0 |                         0 | 0.627824    |
+| gene_expression         | all                |                  0.688614 |                  0.723404 |                   77 |          537 |                           0.7078 |           5.978 |               2.26354e-09 |                     0.3377 |                    0.0466 |                      13 |                  0.71 |                      0 |                        10 | 6.79062e-09 |
+| gene_expression         | cCRE               |                  0.761123 |                  0.78955  |                   52 |          537 |                           0.776  |           6.595 |               4.23987e-11 |                     0.4231 |                    0.0466 |                      13 |                  0.48 |                      0 |                        10 | 2.03514e-10 |
+| gene_expression         | non_cCRE           |                  0.5403   |                  0.592812 |                   25 |          537 |                           0.566  |           1.077 |               0.281668    |                     0.16   |                    0.0466 |                       0 |                  0.23 |                      0 |                         0 | 0.321906    |
+| histone_marks           | all                |                  0.753793 |                  0.776006 |                   77 |          537 |                           0.765  |           7.551 |               4.3217e-14  |                     0.3247 |                    0.0466 |                      18 |                  0.71 |                      0 |                         8 | 3.45736e-13 |
+| histone_marks           | cCRE               |                  0.843152 |                  0.86876  |                   52 |          537 |                           0.8542 |           8.412 |               4.02043e-17 |                     0.4423 |                    0.0466 |                      17 |                  0.48 |                      0 |                         8 | 4.82452e-16 |
+| histone_marks           | non_cCRE           |                  0.557408 |                  0.601186 |                   25 |          537 |                           0.5794 |           1.324 |               0.185356    |                     0.08   |                    0.0466 |                       1 |                  0.23 |                      0 |                         0 | 0.247142    |
+| polyadenylation         | all                |                  0.564054 |                  0.597967 |                   77 |          537 |                           0.5723 |           2.217 |               0.0265977   |                     0.1558 |                    0.0466 |                       8 |                  0.71 |                      0 |                         4 | 0.0375497   |
+| polyadenylation         | cCRE               |                  0.527197 |                  0.579783 |                   52 |          537 |                           0.5456 |           1.227 |               0.219681    |                     0.1923 |                    0.0466 |                       8 |                  0.48 |                      0 |                         4 | 0.277492    |
+| polyadenylation         | non_cCRE           |                  0.613278 |                  0.653917 |                   25 |          537 |                           0.628  |           2.291 |               0.0219836   |                     0.08   |                    0.0466 |                       0 |                  0.23 |                      0 |                         0 | 0.0329755   |
+| splicing                | all                |                  0.629834 |                  0.665438 |                   77 |          537 |                           0.647  |           4.201 |               2.65826e-05 |                     0.1948 |                    0.0466 |                       5 |                  0.71 |                      0 |                         1 | 4.90757e-05 |
+| splicing                | cCRE               |                  0.56824  |                  0.623245 |                   52 |          537 |                           0.6045 |           2.581 |               0.00985648  |                     0.1731 |                    0.0466 |                       3 |                  0.48 |                      0 |                         1 | 0.0157704   |
+| splicing                | non_cCRE           |                  0.708264 |                  0.764338 |                   25 |          537 |                           0.7354 |           3.998 |               6.39576e-05 |                     0.24   |                    0.0466 |                       2 |                  0.23 |                      0 |                         0 | 0.000109642 |
+| tf_binding              | all                |                  0.642632 |                  0.671419 |                   77 |          537 |                           0.6593 |           4.577 |               4.72029e-06 |                     0.1558 |                    0.0466 |                       5 |                  0.71 |                      0 |                         3 | 9.44058e-06 |
+| tf_binding              | cCRE               |                  0.715033 |                  0.760281 |                   52 |          537 |                           0.7307 |           5.481 |               4.22743e-08 |                     0.2308 |                    0.0466 |                       5 |                  0.48 |                      0 |                         3 | 9.22349e-08 |
+| tf_binding              | non_cCRE           |                  0.48729  |                  0.533429 |                   25 |          537 |                           0.5107 |           0.197 |               0.843693    |                     0      |                    0.0466 |                       0 |                  0.23 |                      0 |                         0 | 0.843693    |
+| tss_promoter            | all                |                  0.67799  |                  0.702231 |                   77 |          537 |                           0.69   |           5.576 |               2.46002e-08 |                     0.3117 |                    0.0466 |                      16 |                  0.71 |                      0 |                        12 | 5.90405e-08 |
+| tss_promoter            | cCRE               |                  0.745501 |                  0.781962 |                   52 |          537 |                           0.7644 |           6.4   |               1.55753e-10 |                     0.4231 |                    0.0466 |                      16 |                  0.48 |                      0 |                        12 | 5.34009e-10 |
+| tss_promoter            | non_cCRE           |                  0.499967 |                  0.557796 |                   25 |          537 |                           0.5353 |           0.643 |               0.520088    |                     0.08   |                    0.0466 |                       0 |                  0.23 |                      0 |                         0 | 0.567369    |
+
+### Ranked testable copies
+
+| Rank | Label | Group | TE Subfamily | Class | Compartment | Top Functionality | Top Signed Δ | Rank score | Empirical q | Tail-model q (exploratory) | Top Tissue | Top Target / Gene | Stage 1 AVI Phred | Atlas Link |
+|---:|---|---|---|---|---|---|---:|---:|---:|---:|---|---|---:|---|
+| 1 | `young_hominid_lineage_specific_515` | young_mappability_probe | `L1PA2` | LINE | intronic | `gene_expression` | `-1.695` | `33.67` | `0.0849` | `0.0228` | mesendoderm | `ENSG00000231255` | 24.7 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr7:87040260:G%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 2 | `ccre_PLS_promoter_39` | discovery_ccre_promoter | `MIRc` | SINE | promoter_2kb | `gene_expression` | `-2.686` | `53.36` | `0.0849` | `0.0228` | CD14-positive monocyte | `SDSL` | 32.1 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr12:113422217:T%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 3 | `ccre_PLS_promoter_143` | discovery_ccre_promoter | `MIR3` | SINE | promoter_2kb | `tss_promoter` | `-6.587` | `42.45` | `0.0849` | `0.0228` | GM12878 | `` | 34.3 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr1:174874358:C%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 4 | `ccre_PLS_promoter_41` | discovery_ccre_promoter | `MIRb` | SINE | promoter_2kb | `tss_promoter` | `-6.536` | `42.12` | `0.0849` | `0.0228` | K562 | `` | 24.5 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr22:38034408:C%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 5 | `ccre_PLS_promoter_203` | discovery_ccre_promoter | `MIR` | SINE | promoter_2kb | `gene_expression` | `-3.077` | `61.19` | `0.0849` | `0.0228` | small intestine | `TMED11P` | 23.7 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr4:1136290:T%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 6 | `ccre_pELS_proximal_enhancer_359` | discovery_ccre_enhancer | `AluSg` | SINE | promoter_2kb | `chromatin_accessibility` | `-3.796` | `30.37` | `0.0849` | `0.0261` | placenta | `` | 23.2 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr6:31929614:G%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 7 | `ccre_PLS_promoter_385` | discovery_ccre_promoter | `MIR` | SINE | promoter_2kb | `gene_expression` | `-2.753` | `54.71` | `0.0849` | `0.0228` | immature natural killer cell | `ENSG00000264254` | 22.2 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr18:5310294:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 8 | `ccre_CTCF_insulator_1972` | discovery_ccre_insulator | `L1MD2` | LINE | intronic | `chromatin_accessibility` | `-4.496` | `13.21` | `0.0849` | `0.0228` | WTC11 | `` | 21.1 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr12:39807252:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 9 | `ccre_PLS_promoter_234` | discovery_ccre_promoter | `MIRc` | SINE | promoter_2kb | `polyadenylation` | `+1.054` | `21.09` | `0.0849` | `0.0228` | heart | `HSPB6` | 24.5 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr19:35757177:G%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 10 | `ccre_pELS_proximal_enhancer_2173` | discovery_ccre_enhancer | `MER31B` | LTR | promoter_2kb | `tss_promoter` | `-4.366` | `20.79` | `0.0849` | `0.0336` | K562 | `` | 22.4 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr5:142388872:A%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 11 | `young_hominid_lineage_specific_964` | young_mappability_probe | `L1HS` | LINE | intronic | `gene_expression` | `-0.712` | `14.00` | `0.0849` | `0.0228` | H7 | `RAG1` | 22.3 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr11:36557199:C%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 12 | `ccre_pELS_proximal_enhancer_3102` | discovery_ccre_enhancer | `AluJr4` | SINE | promoter_2kb | `chromatin_accessibility` | `-5.669` | `45.35` | `0.0849` | `0.0228` | fibroblast of dermis | `` | 22.2 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr2:68465422:T%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 13 | `ccre_dELS_distal_enhancer_1441` | discovery_ccre_enhancer | `HAL1` | LINE | intronic | `gene_expression` | `-0.411` | `7.99` | `0.0849` | `0.0261` | immature natural killer cell | `SLC18A2-AS1` | 26.3 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr10:117260217:C%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 14 | `ccre_pELS_proximal_enhancer_2343` | discovery_ccre_enhancer | `MER41A` | LTR | promoter_2kb | `tss_promoter` | `-4.503` | `21.47` | `0.0849` | `0.0331` | Calu3 | `` | 19.4 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr12:133079869:T%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 15 | `ccre_PLS_promoter_212` | discovery_ccre_promoter | `L1ME3` | LINE | promoter_2kb | `tss_promoter` | `-3.016` | `10.12` | `0.0849` | `0.0336` | A673 | `` | 20.3 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr2:169789929:A%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 16 | `ccre_pELS_proximal_enhancer_3455` | discovery_ccre_enhancer | `AluJr4` | SINE | promoter_2kb | `chromatin_accessibility` | `-3.356` | `26.85` | `0.0849` | `0.0336` | fibroblast of dermis | `` | 21.5 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr16:69242158:G%3EA&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 17 | `ccre_pELS_proximal_enhancer_2967` | discovery_ccre_enhancer | `MER51A` | LTR | promoter_2kb | `tss_promoter` | `-4.170` | `19.82` | `0.0849` | `0.0347` | Caco-2 | `` | 21.2 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr12:79991115:G%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 18 | `ccre_pELS_proximal_enhancer_1451` | discovery_ccre_enhancer | `AluSq` | SINE | promoter_2kb | `polyadenylation` | `+0.950` | `19.00` | `0.0849` | `0.0397` | kidney | `ENSG00000268797` | 16.9 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr19:40812666:C%3ET&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 19 | `ccre_PLS_promoter_129` | discovery_ccre_promoter | `L1PA11` | LINE | promoter_2kb | `gene_expression` | `-1.482` | `28.98` | `0.0849` | `0.0397` | B cell | `ENSG00000288548` | 21.6 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr6:5072560:C%3EG&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+| 20 | `ccre_CTCF_insulator_2551` | discovery_ccre_insulator | `L1ME2` | LINE | intronic | `chromatin_accessibility` | `-2.534` | `7.08` | `0.0849` | `0.0483` | IMR-90 | `` | 24.6 | [Atlas](https://deepmind.google.com/science/alphagenome/atlas?q=chr2:171800883:A%3EC&m=variant&lItems=avi,section:RNA_SEQ,section:DNASE,section:CHIP_TF) |
+
+### Functionality Breakdown by Cohort Group (`negative_control` rows: controls called when tested against the other controls; `tau` is descriptive only)
+
+| functionality           | pilot_group              |   n_tes |   n_testable |   n_passes_mag |   n_empirical_hits |   n_tail_model_hits |   n_exceed_all_controls |   median_abs_raw |   max_abs_raw |   median_tau |   empirical_p_cutoff |   tail_model_p_cutoff |   hit_rate |
+|:------------------------|:-------------------------|--------:|-------------:|---------------:|-------------------:|--------------------:|------------------------:|-----------------:|--------------:|-------------:|---------------------:|----------------------:|-----------:|
+| chromatin_3d            | discovery_ccre_enhancer  |     109 |           24 |             17 |                  0 |                   0 |                       2 |       0.00929768 |     0.391365  |      0.4152  |                    0 |             0.0040206 |          0 |
+| chromatin_3d            | discovery_ccre_insulator |      41 |            8 |             10 |                  0 |                   0 |                       0 |       0.00928556 |     0.30216   |      0.4651  |                    0 |             0.0040206 |          0 |
+| chromatin_3d            | discovery_ccre_promoter  |      93 |           17 |             14 |                  0 |                   1 |                       3 |       0.0101682  |     0.290211  |      0.4624  |                    0 |             0.0040206 |          0 |
+| chromatin_3d            | discovery_novel_non_ccre |      38 |           22 |              1 |                  0 |                   0 |                       0 |       0.00573275 |     0.0387713 |      0.40925 |                    0 |             0.0040206 |          0 |
+| chromatin_3d            | discovery_splicing_exon  |      42 |            0 |              1 |                  0 |                   0 |                       0 |       0.00661996 |     0.0563407 |      0.3873  |                    0 |             0.0040206 |        nan |
+| chromatin_3d            | discovery_utr_polyA      |      59 |            0 |              1 |                  0 |                   0 |                       0 |       0.00561521 |     0.0330558 |      0.3573  |                    0 |             0.0040206 |        nan |
+| chromatin_3d            | negative_control         |    1807 |          537 |             50 |                  0 |                   0 |                       5 |       0.0041067  |     0.115799  |      0.3757  |                    0 |             0.0040206 |          0 |
+| chromatin_3d            | young_mappability_probe  |      28 |            6 |             10 |                  0 |                   0 |                       2 |       0.0204151  |     0.0529971 |      0.4158  |                    0 |             0.0040206 |          0 |
+| chromatin_accessibility | discovery_ccre_enhancer  |     109 |           24 |            101 |                  0 |                   4 |                       6 |       1.86237    |     8.70133   |      0.90955 |                    0 |             0.0040206 |          0 |
+| chromatin_accessibility | discovery_ccre_insulator |      41 |            8 |             38 |                  0 |                   3 |                       4 |       1.90695    |     4.90634   |      0.9194  |                    0 |             0.0040206 |          0 |
+| chromatin_accessibility | discovery_ccre_promoter  |      93 |           17 |             82 |                  0 |                   3 |                       6 |       1.86628    |     7.8876    |      0.8961  |                    0 |             0.0040206 |          0 |
+| chromatin_accessibility | discovery_novel_non_ccre |      38 |           22 |             16 |                  0 |                   0 |                       0 |       0.194626   |     1.67014   |      0.97285 |                    0 |             0.0040206 |          0 |
+| chromatin_accessibility | discovery_splicing_exon  |      42 |            0 |             31 |                  0 |                   0 |                       0 |       0.337892   |     4.95054   |      0.9483  |                    0 |             0.0040206 |        nan |
+| chromatin_accessibility | discovery_utr_polyA      |      59 |            0 |             44 |                  0 |                   0 |                       0 |       0.54083    |     4.60827   |      0.95055 |                    0 |             0.0040206 |        nan |
+| chromatin_accessibility | negative_control         |    1807 |          537 |           1056 |                  0 |                   2 |                       5 |       0.335357   |     4.9494    |      0.95605 |                    0 |             0.0040206 |          0 |
+| chromatin_accessibility | young_mappability_probe  |      28 |            6 |             14 |                  0 |                   1 |                       1 |       0.213884   |     4.2976    |      0.9913  |                    0 |             0.0040206 |          0 |
+| gene_expression         | discovery_ccre_enhancer  |     109 |           24 |             48 |                  0 |                   1 |                       2 |       0.0641567  |     3.14707   |      0.96025 |                    0 |             0.0040206 |          0 |
+| gene_expression         | discovery_ccre_insulator |      41 |            8 |              1 |                  0 |                   0 |                       0 |       0.02127    |     0.174116  |      0.9724  |                    0 |             0.0040206 |          0 |
+| gene_expression         | discovery_ccre_promoter  |      93 |           17 |             88 |                  0 |                   7 |                       8 |       0.66029    |     7.58342   |      0.8586  |                    0 |             0.0040206 |          0 |
+| gene_expression         | discovery_novel_non_ccre |      38 |           22 |              5 |                  0 |                   0 |                       0 |       0.0242548  |     0.479819  |      0.9725  |                    0 |             0.0040206 |          0 |
+| gene_expression         | discovery_splicing_exon  |      42 |            0 |             18 |                  0 |                   0 |                       0 |       0.0569317  |     3.34546   |      0.9482  |                    0 |             0.0040206 |        nan |
+| gene_expression         | discovery_utr_polyA      |      59 |            0 |             25 |                  0 |                   0 |                       0 |       0.0845597  |     1.39388   |      0.9243  |                    0 |             0.0040206 |        nan |
+| gene_expression         | negative_control         |    1807 |          537 |            348 |                  0 |                   1 |                       5 |       0.0229394  |     3.28698   |      0.9728  |                    0 |             0.0040206 |          0 |
+| gene_expression         | young_mappability_probe  |      28 |            6 |             15 |                  0 |                   2 |                       3 |       0.11149    |     1.69487   |      0.89145 |                    0 |             0.0040206 |          0 |
+| histone_marks           | discovery_ccre_enhancer  |     109 |           24 |             99 |                  0 |                   1 |                       5 |       1.20899    |     5.93693   |      0.8802  |                    0 |             0.0040206 |          0 |
+| histone_marks           | discovery_ccre_insulator |      41 |            8 |             41 |                  0 |                   0 |                       1 |       0.888635   |     3.71753   |      0.8977  |                    0 |             0.0040206 |          0 |
+| histone_marks           | discovery_ccre_promoter  |      93 |           17 |             83 |                  0 |                   6 |                       9 |       1.69401    |     6.34447   |      0.8584  |                    0 |             0.0040206 |          0 |
+| histone_marks           | discovery_novel_non_ccre |      38 |           22 |             24 |                  0 |                   0 |                       1 |       0.351056   |     1.39066   |      0.93645 |                    0 |             0.0040206 |          0 |
+| histone_marks           | discovery_splicing_exon  |      42 |            0 |             34 |                  0 |                   0 |                       0 |       0.58724    |     4.88394   |      0.8976  |                    0 |             0.0040206 |        nan |
+| histone_marks           | discovery_utr_polyA      |      59 |            0 |             36 |                  0 |                   0 |                       0 |       0.313206   |     3.18831   |      0.9039  |                    0 |             0.0040206 |        nan |
+| histone_marks           | negative_control         |    1807 |          537 |            986 |                  0 |                   1 |                       5 |       0.276322   |     4.1563    |      0.93445 |                    0 |             0.0040206 |          0 |
+| histone_marks           | young_mappability_probe  |      28 |            6 |             25 |                  0 |                   1 |                       2 |       0.863001   |     6.74441   |      0.9539  |                    0 |             0.0040206 |          0 |
+| polyadenylation         | discovery_ccre_enhancer  |     109 |           24 |             12 |                  0 |                   1 |                       4 |       0          |     0.949857  |      0.97    |                    0 |             0.0040206 |          0 |
+| polyadenylation         | discovery_ccre_insulator |      41 |            8 |              0 |                  0 |                   0 |                       0 |       0          |     0.0273561 |      0.9682  |                    0 |             0.0040206 |          0 |
+| polyadenylation         | discovery_ccre_promoter  |      93 |           17 |             18 |                  0 |                   2 |                       3 |       0          |     6.02326   |      0.9272  |                    0 |             0.0040206 |          0 |
+| polyadenylation         | discovery_novel_non_ccre |      38 |           22 |              1 |                  0 |                   0 |                       0 |       0.0118065  |     2.48508   |      0.96825 |                    0 |             0.0040206 |          0 |
+| polyadenylation         | discovery_splicing_exon  |      42 |            0 |              6 |                  0 |                   0 |                       0 |       0.0113628  |     1.03346   |      0.96705 |                    0 |             0.0040206 |        nan |
+| polyadenylation         | discovery_utr_polyA      |      59 |            0 |             30 |                  0 |                   0 |                       0 |       0.113702   |     5.65847   |      0.7039  |                    0 |             0.0040206 |        nan |
+| polyadenylation         | negative_control         |    1807 |          537 |             53 |                  0 |                   1 |                       5 |       0          |    10.924     |      0.9708  |                    0 |             0.0040206 |          0 |
+| polyadenylation         | young_mappability_probe  |      28 |            6 |              3 |                  0 |                   1 |                       1 |       0          |     1.48413   |      0.9634  |                    0 |             0.0040206 |          0 |
+| splicing                | discovery_ccre_enhancer  |     109 |           24 |             41 |                  0 |                   0 |                       0 |       0          |     6.51302   |      0.6139  |                    0 |             0.0040206 |          0 |
+| splicing                | discovery_ccre_insulator |      41 |            8 |              5 |                  0 |                   0 |                       0 |       0          |     2.2168    |      0.95    |                    0 |             0.0040206 |          0 |
+| splicing                | discovery_ccre_promoter  |      93 |           17 |             44 |                  0 |                   0 |                       2 |       0.0333354  |     8.79948   |      0.5263  |                    0 |             0.0040206 |          0 |
+| splicing                | discovery_novel_non_ccre |      38 |           22 |             26 |                  0 |                   0 |                       2 |       0.224564   |     2.61426   |      0.5093  |                    0 |             0.0040206 |          0 |
+| splicing                | discovery_splicing_exon  |      42 |            0 |             39 |                  0 |                   0 |                       0 |       1.18848    |     7.02474   |      0.4168  |                    0 |             0.0040206 |        nan |
+| splicing                | discovery_utr_polyA      |      59 |            0 |             52 |                  0 |                   0 |                       0 |       0.975749   |     7.85286   |      0.421   |                    0 |             0.0040206 |        nan |
+| splicing                | negative_control         |    1807 |          537 |            433 |                  0 |                   0 |                       5 |       0.0144857  |     8.6276    |      0.9245  |                    0 |             0.0040206 |          0 |
+| splicing                | young_mappability_probe  |      28 |            6 |             13 |                  0 |                   1 |                       1 |       0.0853574  |     7.71745   |      0.60095 |                    0 |             0.0040206 |          0 |
+| tf_binding              | discovery_ccre_enhancer  |     109 |           24 |            102 |                  0 |                   1 |                       1 |       1.1629     |     6.32861   |      0.9444  |                    0 |             0.0040206 |          0 |
+| tf_binding              | discovery_ccre_insulator |      41 |            8 |             40 |                  0 |                   1 |                       1 |       1.2252     |     6.11458   |      0.8947  |                    0 |             0.0040206 |          0 |
+| tf_binding              | discovery_ccre_promoter  |      93 |           17 |             90 |                  0 |                   0 |                       2 |       1.22959    |     5.85525   |      0.9283  |                    0 |             0.0040206 |          0 |
+| tf_binding              | discovery_novel_non_ccre |      38 |           22 |             29 |                  0 |                   0 |                       0 |       0.443569   |     1.45675   |      0.9693  |                    0 |             0.0040206 |          0 |
+| tf_binding              | discovery_splicing_exon  |      42 |            0 |             29 |                  0 |                   0 |                       0 |       0.405618   |     4.64774   |      0.964   |                    0 |             0.0040206 |        nan |
+| tf_binding              | discovery_utr_polyA      |      59 |            0 |             48 |                  0 |                   0 |                       0 |       0.550304   |     3.15579   |      0.9699  |                    0 |             0.0040206 |        nan |
+| tf_binding              | negative_control         |    1807 |          537 |           1312 |                  0 |                   2 |                       5 |       0.479055   |     6.88652   |      0.9687  |                    0 |             0.0040206 |          0 |
+| tf_binding              | young_mappability_probe  |      28 |            6 |             20 |                  0 |                   1 |                       1 |       0.667564   |     5.49347   |      0.9858  |                    0 |             0.0040206 |          0 |
+| tss_promoter            | discovery_ccre_enhancer  |     109 |           24 |             86 |                  0 |                   5 |                       7 |       0.911078   |     6.94423   |      0.94225 |                    0 |             0.0040206 |          0 |
+| tss_promoter            | discovery_ccre_insulator |      41 |            8 |             25 |                  0 |                   0 |                       0 |       0.362277   |     3.94668   |      0.9516  |                    0 |             0.0040206 |          0 |
+| tss_promoter            | discovery_ccre_promoter  |      93 |           17 |             82 |                  0 |                   6 |                       8 |       2.16803    |     9.17494   |      0.8144  |                    0 |             0.0040206 |          0 |
+| tss_promoter            | discovery_novel_non_ccre |      38 |           22 |             13 |                  0 |                   0 |                       0 |       0.110225   |     1.50795   |      0.9777  |                    0 |             0.0040206 |          0 |
+| tss_promoter            | discovery_splicing_exon  |      42 |            0 |             28 |                  0 |                   0 |                       0 |       0.475267   |     6.56779   |      0.9025  |                    0 |             0.0040206 |        nan |
+| tss_promoter            | discovery_utr_polyA      |      59 |            0 |             34 |                  0 |                   0 |                       0 |       0.264499   |     4.04541   |      0.93865 |                    0 |             0.0040206 |        nan |
+| tss_promoter            | negative_control         |    1807 |          537 |            649 |                  0 |                   0 |                       5 |       0.161176   |     4.48908   |      0.96795 |                    0 |             0.0040206 |          0 |
+| tss_promoter            | young_mappability_probe  |      28 |            6 |             10 |                  0 |                   1 |                       1 |       0.0359092  |     8.45168   |      0.99715 |                    0 |             0.0040206 |          0 |
+
+### Tissue × Functionality Combinations Among Called Copies (empirical and tail screens)
+
+| biosample_name                                            | ontology_curie   | biosample_type   | functionality   |   n_candidate_tes |   mean_abs_raw |   max_abs_raw |   max_empirical_z |
+|:----------------------------------------------------------|:-----------------|:-----------------|:----------------|------------------:|---------------:|--------------:|------------------:|
+| Caco-2                                                    | EFO:0001099      | cell_line        | tss_promoter    |                 7 |        4.26112 |       8.45168 |           35.4222 |
+| immature natural killer cell                              | CL:0000823       | primary_cell     | gene_expression |                 5 |        1.48145 |       2.75339 |           54.7126 |
+| K562                                                      | EFO:0002067      | cell_line        | tss_promoter    |                 5 |        3.67798 |       6.53576 |           42.1182 |
+| basophil                                                  | CL:0000767       | primary_cell     | tss_promoter    |                 5 |        3.61023 |       6.36196 |           40.9751 |
+| monocyte                                                  | CL:0000576       | primary_cell     | tss_promoter    |                 5 |        3.69534 |       5.84781 |           37.5934 |
+| CD14-positive monocyte                                    | CL:0001054       | primary_cell     | histone_marks   |                 5 |        2.54874 |       3.04856 |           20.5755 |
+| CD4-positive, CD25-positive, alpha-beta regulatory T cell | CL:0000792       | primary_cell     | gene_expression |                 4 |        1.35272 |       2.60807 |           51.8063 |
+| CD8-positive, alpha-beta memory T cell                    | CL:0000909       | primary_cell     | gene_expression |                 4 |        1.38074 |       2.51307 |           49.9063 |
+| CD8-positive, alpha-beta T cell                           | CL:0000625       | primary_cell     | gene_expression |                 4 |        1.19099 |       2.51132 |           49.8713 |
+| natural killer cell                                       | CL:0000623       | primary_cell     | gene_expression |                 4 |        1.50616 |       2.4912  |           49.4689 |
+| venous blood                                              | UBERON:0013756   | tissue           | gene_expression |                 4 |        1.5012  |       2.47647 |           49.1744 |
+| CD4-positive, alpha-beta memory T cell                    | CL:0000897       | primary_cell     | gene_expression |                 4 |        1.46466 |       2.46852 |           49.0154 |
+| naive thymus-derived CD8-positive, alpha-beta T cell      | CL:0000900       | primary_cell     | gene_expression |                 4 |        1.47734 |       2.46564 |           48.9578 |
+| naive thymus-derived CD4-positive, alpha-beta T cell      | CL:0000895       | primary_cell     | gene_expression |                 4 |        1.40679 |       2.45934 |           48.8318 |
+| T-cell                                                    | CL:0000084       | primary_cell     | gene_expression |                 4 |        1.44392 |       2.41407 |           47.9263 |
+| CD4-positive, alpha-beta T cell                           | CL:0000624       | primary_cell     | gene_expression |                 4 |        1.19062 |       2.32117 |           46.0684 |
+| B cell                                                    | CL:0000236       | primary_cell     | gene_expression |                 4 |        1.45778 |       2.15017 |           42.6483 |
+| peripheral blood mononuclear cell                         | CL:2000001       | primary_cell     | gene_expression |                 4 |        1.46359 |       2.06477 |           40.9404 |
+| mononuclear cell                                          | CL:0000842       | primary_cell     | gene_expression |                 4 |        1.28817 |       1.89875 |           37.6199 |
+| eosinophil                                                | CL:0000771       | primary_cell     | tss_promoter    |                 4 |        3.94764 |       5.71202 |           36.7003 |
+| Calu3                                                     | EFO:0002819      | cell_line        | tss_promoter    |                 4 |        4.13275 |       5.6323  |           36.176  |
+| common myeloid progenitor, CD34-positive                  | CL:0001059       | primary_cell     | gene_expression |                 4 |        1.04759 |       1.76072 |           34.8593 |
+| T-helper 17 cell                                          | CL:0000899       | primary_cell     | gene_expression |                 4 |        1.15656 |       1.68631 |           33.3711 |
+| natural killer cell                                       | CL:0000623       | primary_cell     | tss_promoter    |                 4 |        3.12306 |       4.37218 |           27.8878 |
+| CD14-positive monocyte                                    | CL:0001054       | primary_cell     | gene_expression |                 3 |        1.53415 |       2.68554 |           53.3557 |
+
+### Retrotransposon Subfamily Enrichment (exact test stratified by cCRE class x null stratum, BH FDR over all tested subfamilies)
+
+_No eligible subfamily tests._
 
 ## 3. Visualizations
 
 - Calibration across functionalities: `pilot_calibration_by_functionality.png`
-- TE × Functionality heatmap: `te_x_functionality_heatmap.png`
-- Stage 1 Atlas AVI vs. Stage 2 Perturbation: `stage1_atlas_vs_stage2_perturb.png`
+- `te_x_functionality_heatmap.png`
+- `stage1_atlas_vs_stage2_perturb.png`
 - TE × Tissue heatmap (`gene_expression`): `te_x_tissue_gene_expression.png`
 - TE × Tissue heatmap (`chromatin_accessibility`): `te_x_tissue_chromatin_accessibility.png`
 - TE × Tissue heatmap (`tss_promoter`): `te_x_tissue_tss_promoter.png`
 - TE × Tissue heatmap (`tf_binding`): `te_x_tissue_tf_binding.png`
 - TE × Tissue heatmap (`splicing`): `te_x_tissue_splicing.png`
 
-## 4. Deep Mechanistic Dissections (Top Hits)
+## 4. Deep Mechanistic Dissections (Top-Ranked Copies; Called Copies First)
 
-### `ccre_PLS_promoter_153` (`chr18:8913646-8914109:+:LTR2`)
-- **Top functionality**: `gene_expression` | **Plotted biosample**: `K562` (`EFO:0002067`)
-- **ISM peak 15-bp sequence** (centered at 1-based `8913801`): `GACCTAATCGGTTAT`
-- Track overlay: `dissect_ccre_PLS_promoter_153_tracks.png`
-- ISM SeqLogo: `dissect_ccre_PLS_promoter_153_ism.png`
+### `young_hominid_lineage_specific_515` (`chr7:87039756-87045768:+:L1PA2`)
+- **Evidence**: exploratory tail-model candidate (gene_expression,tss_promoter,chromatin_accessibility,histone_marks,tf_binding,polyadenylation,splicing) | empirical q = `0.0849` | tail-model q = `0.0228`
+- **Top functionality**: `gene_expression` | **Plotted biosample**: `mesendoderm` (`NTR:0000856`)
+- **ISM readout**: `DNASE` track `NTR:0000856 DNase-seq` (plotted biosample)
+- **ISM peak 15-bp sequence** (centered at 1-based `87040253`): `GCTCGAACTGGGTGG`
+- Track overlay: `dissect_young_hominid_lineage_specific_515_tracks.png`
+- ISM SeqLogo: `dissect_young_hominid_lineage_specific_515_ism.png`
 
-### `ccre_dELS_distal_enhancer_5339` (`chr12:26884702-26885241:-:LTR41B`)
-- **Top functionality**: `chromatin_3d` | **Plotted biosample**: `HFFc6` (`EFO:0009318`)
-- **ISM peak 15-bp sequence** (centered at 1-based `26885138`): `TCGCCCTCTGCTGGC`
-- Track overlay: `dissect_ccre_dELS_distal_enhancer_5339_tracks.png`
-- ISM SeqLogo: `dissect_ccre_dELS_distal_enhancer_5339_ism.png`
+### `ccre_PLS_promoter_143` (`chr1:174874333-174874445:-:MIR3`)
+- **Evidence**: exploratory tail-model candidate (tss_promoter,histone_marks,gene_expression,polyadenylation) | empirical q = `0.0849` | tail-model q = `0.0228`
+- **Top functionality**: `tss_promoter` | **Plotted biosample**: `GM12878` (`EFO:0002784`)
+- **ISM readout**: `CAGE` track `hCAGE EFO:0002784` (plotted biosample)
+- **ISM peak 15-bp sequence** (centered at 1-based `174874335`): `CCAGGAATCTATTCT`
+- Track overlay: `dissect_ccre_PLS_promoter_143_tracks.png`
+- ISM SeqLogo: `dissect_ccre_PLS_promoter_143_ism.png`
 
-### `ccre_PLS_promoter_205` (`chr11:58939456-58939812:+:LOR1-int`)
-- **Top functionality**: `tss_promoter` | **Plotted biosample**: `liver` (`UBERON:0002107`)
-- **ISM peak 15-bp sequence** (centered at 1-based `58939648`): `ATCCAGATAGGTGAC`
-- Track overlay: `dissect_ccre_PLS_promoter_205_tracks.png`
-- ISM SeqLogo: `dissect_ccre_PLS_promoter_205_ism.png`
+### `ccre_pELS_proximal_enhancer_359` (`chr6:31929442-31929741:+:AluSg`)
+- **Evidence**: exploratory tail-model candidate (chromatin_accessibility,histone_marks,tf_binding,tss_promoter) | empirical q = `0.0849` | tail-model q = `0.0261`
+- **Top functionality**: `chromatin_accessibility` | **Plotted biosample**: `placenta` (`UBERON:0001987`)
+- **ISM readout**: `DNASE` track `UBERON:0001987 DNase-seq` (plotted biosample)
+- **ISM peak 15-bp sequence** (centered at 1-based `31929617`): `TCAGGAGGCTGAGGC`
+- Track overlay: `dissect_ccre_pELS_proximal_enhancer_359_tracks.png`
+- ISM SeqLogo: `dissect_ccre_pELS_proximal_enhancer_359_ism.png`
 
-### `gencode_utr_overlap_1477` (`chr15:56889932-56890090:-:MLT1K`)
-- **Top functionality**: `splicing` | **Plotted biosample**: `dorsolateral prefrontal cortex` (`UBERON:0009834`)
-- **ISM peak 15-bp sequence** (centered at 1-based `56890013`): `TCACATACCTGAAAA`
-- Track overlay: `dissect_gencode_utr_overlap_1477_tracks.png`
-- ISM SeqLogo: `dissect_gencode_utr_overlap_1477_ism.png`
+### `ccre_PLS_promoter_234` (`chr19:35757163-35757360:-:MIRc`)
+- **Evidence**: exploratory tail-model candidate (polyadenylation,gene_expression) | empirical q = `0.0849` | tail-model q = `0.0228`
+- **Top functionality**: `polyadenylation` | **Plotted biosample**: `heart` (`UBERON:0000948`)
+- **ISM readout**: `DNASE` track `UBERON:0000948 DNase-seq` (plotted biosample)
+- **ISM peak 15-bp sequence** (centered at 1-based `35757193`): `ATGCCTGGCAAATGC`
+- Track overlay: `dissect_ccre_PLS_promoter_234_tracks.png`
+- ISM SeqLogo: `dissect_ccre_PLS_promoter_234_ism.png`
 
-### `ccre_CTCF_insulator_1972` (`chr12:39807174-39807532:+:L1MD2`)
-- **Top functionality**: `tf_binding` | **Plotted biosample**: `HEK293` (`EFO:0001182`)
-- **ISM peak 15-bp sequence** (centered at 1-based `39807255`): `AGGGATCCCTGTGGT`
-- Track overlay: `dissect_ccre_CTCF_insulator_1972_tracks.png`
-- ISM SeqLogo: `dissect_ccre_CTCF_insulator_1972_ism.png`
+### `ccre_PLS_promoter_201` (`chr19:32666068-32666230:-:L1M5`)
+- **Evidence**: exploratory tail-model candidate (histone_marks) | empirical q = `0.0849` | tail-model q = `0.0483`
+- **Top functionality**: `histone_marks` | **Plotted biosample**: `skeletal muscle tissue` (`UBERON:0001134`)
+- **ISM readout**: `DNASE` track `UBERON:0011907 DNase-seq` (plotted biosample has no track for this output; strongest track across all biosamples used)
+- **ISM peak 15-bp sequence** (centered at 1-based `32666129`): `TTCTTCGATGTCCTC`
+- Track overlay: `dissect_ccre_PLS_promoter_201_tracks.png`
+- ISM SeqLogo: `dissect_ccre_PLS_promoter_201_ism.png`
 
-### `ccre_dELS_distal_enhancer_2934` (`chr7:980456-980599:+:L1ME4b`)
-- **Top functionality**: `histone_marks` | **Plotted biosample**: `DOHH2` (`EFO:0002167`)
-- **ISM peak 15-bp sequence** (centered at 1-based `980591`): `TGTAAATATGCAAAT`
-- Track overlay: `dissect_ccre_dELS_distal_enhancer_2934_tracks.png`
-- ISM SeqLogo: `dissect_ccre_dELS_distal_enhancer_2934_ism.png`
+### `ccre_PLS_promoter_39` (`chr12:113422145-113422229:+:MIRc`)
+- **Evidence**: exploratory tail-model candidate (gene_expression,tss_promoter,histone_marks,chromatin_accessibility,chromatin_3d) | empirical q = `0.0849` | tail-model q = `0.0228`
+- **Top functionality**: `gene_expression` | **Plotted biosample**: `CD14-positive monocyte` (`CL:0001054`)
+- **ISM readout**: `DNASE` track `CL:0001054 DNase-seq` (plotted biosample)
+- **ISM peak 15-bp sequence** (centered at 1-based `113422191`): `ATAAGTTCCCTTTTC`
+- Track overlay: `dissect_ccre_PLS_promoter_39_tracks.png`
+- ISM SeqLogo: `dissect_ccre_PLS_promoter_39_ism.png`
 
-### `ccre_dELS_distal_enhancer_3906` (`chr19:39563417-39564105:-:L1M1`)
-- **Top functionality**: `chromatin_accessibility` | **Plotted biosample**: `retinal pigment epithelial cell` (`CL:0002586`)
-- **ISM peak 15-bp sequence** (centered at 1-based `39563620`): `CCTTATGGCCTAGAC`
-- Track overlay: `dissect_ccre_dELS_distal_enhancer_3906_tracks.png`
-- ISM SeqLogo: `dissect_ccre_dELS_distal_enhancer_3906_ism.png`
+### `ccre_PLS_promoter_41` (`chr22:38034345-38034469:+:MIRb`)
+- **Evidence**: exploratory tail-model candidate (tss_promoter,histone_marks,gene_expression,chromatin_accessibility) | empirical q = `0.0849` | tail-model q = `0.0228`
+- **Top functionality**: `tss_promoter` | **Plotted biosample**: `K562` (`EFO:0002067`)
+- **ISM readout**: `CAGE` track `hCAGE EFO:0002067` (plotted biosample)
+- **ISM peak 15-bp sequence** (centered at 1-based `38034423`): `AACCCTTCTCTGGGC`
+- Track overlay: `dissect_ccre_PLS_promoter_41_tracks.png`
+- ISM SeqLogo: `dissect_ccre_PLS_promoter_41_ism.png`
 
-### `novel_intronic_non_ccre_732` (`chrX:105917730-105917852:-:L2c`)
-- **Top functionality**: `polyadenylation` | **Plotted biosample**: `SK-MEL-5` (`EFO:0005720`)
-- **ISM peak 15-bp sequence** (centered at 1-based `105917776`): `TGAATCAAAAGTGTC`
-- Track overlay: `dissect_novel_intronic_non_ccre_732_tracks.png`
-- ISM SeqLogo: `dissect_novel_intronic_non_ccre_732_ism.png`
+### `ccre_PLS_promoter_203` (`chr4:1136282-1136406:-:MIR`)
+- **Evidence**: exploratory tail-model candidate (gene_expression,tss_promoter,histone_marks,chromatin_accessibility) | empirical q = `0.0849` | tail-model q = `0.0228`
+- **Top functionality**: `gene_expression` | **Plotted biosample**: `small intestine` (`UBERON:0002108`)
+- **ISM readout**: `DNASE` track `UBERON:0002108 DNase-seq` (plotted biosample)
+- **ISM peak 15-bp sequence** (centered at 1-based `1136317`): `ACAGACTCAGTCACC`
+- Track overlay: `dissect_ccre_PLS_promoter_203_tracks.png`
+- ISM SeqLogo: `dissect_ccre_PLS_promoter_203_ism.png`
 
-## 4b. AlphaGenome v2 Hybrid Follow-Up (Top 35 Hits — CpG Methylation, Single-Cell ATAC & Single-Cell RNA)
+## 4b. AlphaGenome v2 follow-up
 
-Each top `v1`-discovered hit was re-evaluated on **AlphaGenome v2** conditioned on its top discovered tissue (`condition_curie`), adding per-CpG `METHYLATION`, `SC_ATAC`, and `SC_GENE_EXPRESSION` alongside `v2` bulk validation (full table in `stage3_v2_followup.tsv`):
+Returned scores for 40 of 40 selected copies. See `stage3_coverage.tsv` for evidence labels and missing results. The single-seed follow-up uses the leading v1 tissue where supported or a fallback from the same functionality. Feature counts vary by output, and there are no v2 controls. These maxima are exploratory. Full results are in `stage3_v2_followup.tsv`.
 
-| pilot_label                    | repName   | biosample_name                 | condition_curie   | v2_output_type     |   v2_best_raw_score | v2_top_target   |
-|:-------------------------------|:----------|:-------------------------------|:------------------|:-------------------|--------------------:|:----------------|
-| gencode_utr_overlap_1477       | MLT1K     | dorsolateral prefrontal cortex | UBERON:0009834    | METHYLATION        |          0.0284858  | CpG:56889711    |
-| gencode_utr_overlap_1477       | MLT1K     | dorsolateral prefrontal cortex | UBERON:0009834    | SC_ATAC            |          0.0264482  |                 |
-| gencode_utr_overlap_1477       | MLT1K     | dorsolateral prefrontal cortex | UBERON:0009834    | SC_GENE_EXPRESSION |          0.278319   | ENSG00000275343 |
-| gencode_utr_overlap_1477       | MLT1K     | dorsolateral prefrontal cortex | UBERON:0009834    | RNA_SEQ            |          0.327808   | ENSG00000275343 |
-| gencode_utr_overlap_1477       | MLT1K     | dorsolateral prefrontal cortex | UBERON:0009834    | CAGE               |         -0.378857   |                 |
-| gencode_utr_overlap_1477       | MLT1K     | dorsolateral prefrontal cortex | UBERON:0009834    | ATAC               |          0.0209486  |                 |
-| gencode_utr_overlap_1477       | MLT1K     | dorsolateral prefrontal cortex | UBERON:0009834    | DNASE              |         -0.062336   |                 |
-| gencode_utr_overlap_1477       | MLT1K     | dorsolateral prefrontal cortex | UBERON:0009834    | CHIP_TF            |         -0.38308    | EZH2phosphoT487 |
-| gencode_utr_overlap_1477       | MLT1K     | dorsolateral prefrontal cortex | UBERON:0009834    | CHIP_HISTONE       |         -0.442145   | H3K36me3        |
-| gencode_utr_overlap_1477       | MLT1K     | dorsolateral prefrontal cortex | UBERON:0009834    | SPLICE_SITES       |          0.893881   | ENSG00000285253 |
-| ccre_PLS_promoter_153          | LTR2      | K562                           | EFO:0002067       | METHYLATION        |          1.74524    | CpG:8914242     |
-| ccre_PLS_promoter_153          | LTR2      | K562                           | EFO:0002067       | SC_ATAC            |         -4.18358    |                 |
-| ccre_PLS_promoter_153          | LTR2      | K562                           | EFO:0002067       | SC_GENE_EXPRESSION |         -9.34579    | ENSG00000287719 |
-| ccre_PLS_promoter_153          | LTR2      | K562                           | EFO:0002067       | RNA_SEQ            |         -8.7204     | ENSG00000287719 |
-| ccre_PLS_promoter_153          | LTR2      | K562                           | EFO:0002067       | CAGE               |         -2.22382    |                 |
-| ccre_PLS_promoter_153          | LTR2      | K562                           | EFO:0002067       | ATAC               |         -3.27444    |                 |
-| ccre_PLS_promoter_153          | LTR2      | K562                           | EFO:0002067       | DNASE              |         -4.2109     |                 |
-| ccre_PLS_promoter_153          | LTR2      | K562                           | EFO:0002067       | CHIP_TF            |         -4.45794    | CBFA2T3         |
-| ccre_PLS_promoter_153          | LTR2      | K562                           | EFO:0002067       | CHIP_HISTONE       |         -4.85251    | H3K4me3         |
-| ccre_dELS_distal_enhancer_5339 | LTR41B    | HFFc6                          | EFO:0009318       | METHYLATION        |          2.78087    | CpG:26885277    |
-| ccre_dELS_distal_enhancer_5339 | LTR41B    | HFFc6                          | EFO:0009318       | SC_ATAC            |         -2.19509    |                 |
-| ccre_dELS_distal_enhancer_5339 | LTR41B    | HFFc6                          | EFO:0009318       | SC_GENE_EXPRESSION |         -0.0425994  | INTS13          |
-| ccre_dELS_distal_enhancer_5339 | LTR41B    | HFFc6                          | EFO:0009318       | RNA_SEQ            |         -0.0648589  | INTS13          |
-| ccre_dELS_distal_enhancer_5339 | LTR41B    | HFFc6                          | EFO:0009318       | CAGE               |         -0.0100869  |                 |
-| ccre_dELS_distal_enhancer_5339 | LTR41B    | HFFc6                          | EFO:0009318       | ATAC               |         -1.46327    |                 |
-| ccre_dELS_distal_enhancer_5339 | LTR41B    | HFFc6                          | EFO:0009318       | DNASE              |         -0.354132   |                 |
-| ccre_dELS_distal_enhancer_5339 | LTR41B    | HFFc6                          | EFO:0009318       | CHIP_TF            |         -1.9693     | CTCF            |
-| ccre_dELS_distal_enhancer_5339 | LTR41B    | HFFc6                          | EFO:0009318       | CHIP_HISTONE       |         -1.7442     | H3K4me2         |
-| ccre_PLS_promoter_205          | LOR1-int  | liver                          | UBERON:0002107    | METHYLATION        |          0.787855   | CpG:58939329    |
-| ccre_PLS_promoter_205          | LOR1-int  | liver                          | UBERON:0002107    | SC_ATAC            |         -0.818917   |                 |
-| ccre_PLS_promoter_205          | LOR1-int  | liver                          | UBERON:0002107    | SC_GENE_EXPRESSION |         -0.311962   | GLYATL1         |
-| ccre_PLS_promoter_205          | LOR1-int  | liver                          | UBERON:0002107    | RNA_SEQ            |          0.36923    | ENSG00000255523 |
-| ccre_PLS_promoter_205          | LOR1-int  | liver                          | UBERON:0002107    | CAGE               |         -3.76611    |                 |
-| ccre_PLS_promoter_205          | LOR1-int  | liver                          | UBERON:0002107    | ATAC               |         -1.10353    |                 |
-| ccre_PLS_promoter_205          | LOR1-int  | liver                          | UBERON:0002107    | DNASE              |         -0.978837   |                 |
-| ccre_PLS_promoter_205          | LOR1-int  | liver                          | UBERON:0002107    | CHIP_TF            |         -1.90968    | POLR2AphosphoS5 |
-| ccre_PLS_promoter_205          | LOR1-int  | liver                          | UBERON:0002107    | CHIP_HISTONE       |         -1.6685     | H3K4me3         |
-| ccre_PLS_promoter_205          | LOR1-int  | liver                          | UBERON:0002107    | SPLICE_SITES       |          0.916959   | GLYATL1         |
-| ccre_dELS_distal_enhancer_2934 | L1ME4b    | DOHH2                          | EFO:0002167       | METHYLATION        |          2.78857    | CpG:980607      |
-| ccre_dELS_distal_enhancer_2934 | L1ME4b    | DOHH2                          | EFO:0002167       | SC_ATAC            |         -3.57902    |                 |
-| ccre_dELS_distal_enhancer_2934 | L1ME4b    | DOHH2                          | EFO:0002167       | SC_GENE_EXPRESSION |         -1.91814    | CYP2W1          |
-| ccre_dELS_distal_enhancer_2934 | L1ME4b    | DOHH2                          | EFO:0002167       | RNA_SEQ            |         -1.45103    | CYP2W1          |
-| ccre_dELS_distal_enhancer_2934 | L1ME4b    | DOHH2                          | EFO:0002167       | CAGE               |         -1.02844    |                 |
-| ccre_dELS_distal_enhancer_2934 | L1ME4b    | DOHH2                          | EFO:0002167       | ATAC               |         -3.64789    |                 |
-| ccre_dELS_distal_enhancer_2934 | L1ME4b    | DOHH2                          | EFO:0002167       | DNASE              |         -4.52206    |                 |
-| ccre_dELS_distal_enhancer_2934 | L1ME4b    | DOHH2                          | EFO:0002167       | CHIP_TF            |         -3.21442    | RBFOX2          |
-| ccre_dELS_distal_enhancer_2934 | L1ME4b    | DOHH2                          | EFO:0002167       | CHIP_HISTONE       |         -5.48427    | H3K27ac         |
-| novel_intronic_non_ccre_732    | L2c       | SK-MEL-5                       | EFO:0005720       | METHYLATION        |         -0.189723   | CpG:105917639   |
-| novel_intronic_non_ccre_732    | L2c       | SK-MEL-5                       | EFO:0005720       | SC_ATAC            |          0.191311   |                 |
-| novel_intronic_non_ccre_732    | L2c       | SK-MEL-5                       | EFO:0005720       | SC_GENE_EXPRESSION |          0.0132289  | NRK             |
-| novel_intronic_non_ccre_732    | L2c       | SK-MEL-5                       | EFO:0005720       | RNA_SEQ            |          0.0396719  | NRK             |
-| novel_intronic_non_ccre_732    | L2c       | SK-MEL-5                       | EFO:0005720       | CAGE               |          0.0100297  |                 |
-| novel_intronic_non_ccre_732    | L2c       | SK-MEL-5                       | EFO:0005720       | ATAC               |          0.25738    |                 |
-| novel_intronic_non_ccre_732    | L2c       | SK-MEL-5                       | EFO:0005720       | DNASE              |          0.66574    |                 |
-| novel_intronic_non_ccre_732    | L2c       | SK-MEL-5                       | EFO:0005720       | CHIP_TF            |          0.273033   | POLR2AphosphoS5 |
-| novel_intronic_non_ccre_732    | L2c       | SK-MEL-5                       | EFO:0005720       | CHIP_HISTONE       |          0.20361    | H3K4me2         |
-| novel_intronic_non_ccre_732    | L2c       | SK-MEL-5                       | EFO:0005720       | SPLICE_SITES       |          0.00388416 | NRK             |
-| ccre_CTCF_insulator_1972       | L1MD2     | HEK293                         | EFO:0001182       | METHYLATION        |         -0.460397   | CpG:39807016    |
-| ccre_CTCF_insulator_1972       | L1MD2     | HEK293                         | EFO:0001182       | SC_ATAC            |         -1.6133     |                 |
-| ccre_CTCF_insulator_1972       | L1MD2     | HEK293                         | EFO:0001182       | SC_GENE_EXPRESSION |          0.0235162  | ENSG00000199571 |
-| ccre_CTCF_insulator_1972       | L1MD2     | HEK293                         | EFO:0001182       | RNA_SEQ            |          0.0053153  | ENSG00000199571 |
-| ccre_CTCF_insulator_1972       | L1MD2     | HEK293                         | EFO:0001182       | CAGE               |         -0.135332   |                 |
-| ccre_CTCF_insulator_1972       | L1MD2     | HEK293                         | EFO:0001182       | ATAC               |         -2.48107    |                 |
-| ccre_CTCF_insulator_1972       | L1MD2     | HEK293                         | EFO:0001182       | DNASE              |         -2.3787     |                 |
-| ccre_CTCF_insulator_1972       | L1MD2     | HEK293                         | EFO:0001182       | CHIP_TF            |         -5.83367    | CTCF            |
-| ccre_CTCF_insulator_1972       | L1MD2     | HEK293                         | EFO:0001182       | CHIP_HISTONE       |         -0.472446   | H4K8ac          |
-| ccre_CTCF_insulator_1972       | L1MD2     | HEK293                         | EFO:0001182       | SPLICE_SITES       |          0.00920549 | SLC2A13         |
-| ccre_dELS_distal_enhancer_3906 | L1M1      | MG63                           | EFO:0002234       | METHYLATION        |         -0.893355   | CpG:39563125    |
-| ccre_dELS_distal_enhancer_3906 | L1M1      | MG63                           | EFO:0002234       | SC_ATAC            |         -3.61566    |                 |
-| ccre_dELS_distal_enhancer_3906 | L1M1      | MG63                           | EFO:0002234       | SC_GENE_EXPRESSION |          0.033143   | ENSG00000269588 |
-| ccre_dELS_distal_enhancer_3906 | L1M1      | MG63                           | EFO:0002234       | RNA_SEQ            |          0.00857496 | NCCRP1          |
-| ccre_dELS_distal_enhancer_3906 | L1M1      | MG63                           | EFO:0002234       | CAGE               |         -0.0692326  |                 |
-| ccre_dELS_distal_enhancer_3906 | L1M1      | MG63                           | EFO:0002234       | ATAC               |         -3.84251    |                 |
-| ccre_dELS_distal_enhancer_3906 | L1M1      | MG63                           | EFO:0002234       | DNASE              |         -6.8239     |                 |
-| ccre_dELS_distal_enhancer_3906 | L1M1      | MG63                           | EFO:0002234       | CHIP_TF            |         -2.54118    | FOSL2           |
-| ccre_dELS_distal_enhancer_3906 | L1M1      | MG63                           | EFO:0002234       | CHIP_HISTONE       |         -1.57302    | H3K4me1         |
-| ccre_PLS_promoter_2            | MER61A    | H4                             | EFO:0002184       | METHYLATION        |          1.09818    | CpG:87728413    |
-| ccre_PLS_promoter_2            | MER61A    | H4                             | EFO:0002184       | SC_ATAC            |         -2.37911    |                 |
-| ccre_PLS_promoter_2            | MER61A    | H4                             | EFO:0002184       | SC_GENE_EXPRESSION |         -5.95333    | ENSG00000289575 |
-| ccre_PLS_promoter_2            | MER61A    | H4                             | EFO:0002184       | RNA_SEQ            |         -6.16001    | ENSG00000289575 |
+| pilot_label                        | repName   | evidence               | biosample_name         | condition_curie   | condition_is_top_v1_tissue   | v2_output_type     |   v2_best_raw_score |   v2_n_features_scored | v2_top_target   |
+|:-----------------------------------|:----------|:-----------------------|:-----------------------|:------------------|:-----------------------------|:-------------------|--------------------:|-----------------------:|:----------------|
+| young_hominid_lineage_specific_515 | L1PA2     | tail_model_exploratory | mesendoderm            | NTR:0000856       | True                         | METHYLATION        |          -0.329268  |                     18 | CpG:87039604    |
+| young_hominid_lineage_specific_515 | L1PA2     | tail_model_exploratory | mesendoderm            | NTR:0000856       | True                         | SC_ATAC            |          -2.08535   |                      5 |                 |
+| young_hominid_lineage_specific_515 | L1PA2     | tail_model_exploratory | mesendoderm            | NTR:0000856       | True                         | SC_GENE_EXPRESSION |          -2.30619   |                    119 | GRM3-AS1        |
+| young_hominid_lineage_specific_515 | L1PA2     | tail_model_exploratory | mesendoderm            | NTR:0000856       | True                         | RNA_SEQ            |          -2.10674   |                     85 | ENSG00000231255 |
+| young_hominid_lineage_specific_515 | L1PA2     | tail_model_exploratory | mesendoderm            | NTR:0000856       | True                         | CAGE               |          -1.10981   |                      4 |                 |
+| young_hominid_lineage_specific_515 | L1PA2     | tail_model_exploratory | mesendoderm            | NTR:0000856       | True                         | ATAC               |          -1.7171    |                      2 |                 |
+| young_hominid_lineage_specific_515 | L1PA2     | tail_model_exploratory | mesendoderm            | NTR:0000856       | True                         | DNASE              |          -2.14569   |                      2 |                 |
+| young_hominid_lineage_specific_515 | L1PA2     | tail_model_exploratory | mesendoderm            | NTR:0000856       | True                         | CHIP_TF            |          -3.87399   |                    911 | POLR2G          |
+| young_hominid_lineage_specific_515 | L1PA2     | tail_model_exploratory | mesendoderm            | NTR:0000856       | True                         | CHIP_HISTONE       |          -2.05887   |                     43 | H3K27ac         |
+| young_hominid_lineage_specific_515 | L1PA2     | tail_model_exploratory | mesendoderm            | NTR:0000856       | True                         | SPLICE_SITES       |           0.826011  |                      2 | ELAPOR2         |
+| ccre_PLS_promoter_143              | MIR3      | tail_model_exploratory | GM12878                | EFO:0002784       | True                         | METHYLATION        |           2.08405   |                     28 | CpG:174874459   |
+| ccre_PLS_promoter_143              | MIR3      | tail_model_exploratory | GM12878                | EFO:0002784       | True                         | SC_ATAC            |          -2.08693   |                      5 |                 |
+| ccre_PLS_promoter_143              | MIR3      | tail_model_exploratory | GM12878                | EFO:0002784       | True                         | SC_GENE_EXPRESSION |          -0.147052  |                    147 | ENSG00000237249 |
+| ccre_PLS_promoter_143              | MIR3      | tail_model_exploratory | GM12878                | EFO:0002784       | True                         | RNA_SEQ            |          -0.121065  |                    105 | ENSG00000237249 |
+| ccre_PLS_promoter_143              | MIR3      | tail_model_exploratory | GM12878                | EFO:0002784       | True                         | CAGE               |          -5.50267   |                      4 |                 |
+| ccre_PLS_promoter_143              | MIR3      | tail_model_exploratory | GM12878                | EFO:0002784       | True                         | ATAC               |          -2.8111    |                      2 |                 |
+| ccre_PLS_promoter_143              | MIR3      | tail_model_exploratory | GM12878                | EFO:0002784       | True                         | DNASE              |          -2.56475   |                      2 |                 |
+| ccre_PLS_promoter_143              | MIR3      | tail_model_exploratory | GM12878                | EFO:0002784       | True                         | CHIP_TF            |          -1.70199   |                    911 | SAP130          |
+| ccre_PLS_promoter_143              | MIR3      | tail_model_exploratory | GM12878                | EFO:0002784       | True                         | CHIP_HISTONE       |          -1.99421   |                     43 | H3K4me3         |
+| ccre_PLS_promoter_143              | MIR3      | tail_model_exploratory | GM12878                | EFO:0002784       | True                         | SPLICE_SITES       |           0.539661  |                      2 | RABGAP1L        |
+| ccre_pELS_proximal_enhancer_359    | AluSg     | tail_model_exploratory | placenta               | UBERON:0001987    | True                         | METHYLATION        |           2.65426   |                     24 | CpG:31929760    |
+| ccre_pELS_proximal_enhancer_359    | AluSg     | tail_model_exploratory | placenta               | UBERON:0001987    | True                         | SC_ATAC            |          -2.6089    |                      5 |                 |
+| ccre_pELS_proximal_enhancer_359    | AluSg     | tail_model_exploratory | placenta               | UBERON:0001987    | True                         | SC_GENE_EXPRESSION |          -0.315114  |                    847 | C2              |
+| ccre_pELS_proximal_enhancer_359    | AluSg     | tail_model_exploratory | placenta               | UBERON:0001987    | True                         | RNA_SEQ            |          -0.392845  |                    605 | C2              |
+| ccre_pELS_proximal_enhancer_359    | AluSg     | tail_model_exploratory | placenta               | UBERON:0001987    | True                         | CAGE               |          -0.170589  |                      4 |                 |
+| ccre_pELS_proximal_enhancer_359    | AluSg     | tail_model_exploratory | placenta               | UBERON:0001987    | True                         | ATAC               |          -2.41932   |                      2 |                 |
+| ccre_pELS_proximal_enhancer_359    | AluSg     | tail_model_exploratory | placenta               | UBERON:0001987    | True                         | DNASE              |          -4.60207   |                      2 |                 |
+| ccre_pELS_proximal_enhancer_359    | AluSg     | tail_model_exploratory | placenta               | UBERON:0001987    | True                         | CHIP_TF            |          -2.05263   |                    911 | ZNF687          |
+| ccre_pELS_proximal_enhancer_359    | AluSg     | tail_model_exploratory | placenta               | UBERON:0001987    | True                         | CHIP_HISTONE       |          -3.05201   |                     43 | H3K27ac         |
+| ccre_pELS_proximal_enhancer_359    | AluSg     | tail_model_exploratory | placenta               | UBERON:0001987    | True                         | SPLICE_SITES       |           0.0134946 |                      4 | C2              |
+| ccre_PLS_promoter_234              | MIRc      | tail_model_exploratory | heart                  | UBERON:0000948    | True                         | METHYLATION        |           0.166965  |                    124 | CpG:35757420    |
+| ccre_PLS_promoter_234              | MIRc      | tail_model_exploratory | heart                  | UBERON:0000948    | True                         | SC_ATAC            |           0.240291  |                      5 |                 |
+| ccre_PLS_promoter_234              | MIRc      | tail_model_exploratory | heart                  | UBERON:0000948    | True                         | SC_GENE_EXPRESSION |           0.629086  |                    637 | HSPB6           |
+| ccre_PLS_promoter_234              | MIRc      | tail_model_exploratory | heart                  | UBERON:0000948    | True                         | RNA_SEQ            |           0.326778  |                    470 | HSPB6           |
+| ccre_PLS_promoter_234              | MIRc      | tail_model_exploratory | heart                  | UBERON:0000948    | True                         | CAGE               |           0.638123  |                      4 |                 |
+| ccre_PLS_promoter_234              | MIRc      | tail_model_exploratory | heart                  | UBERON:0000948    | True                         | ATAC               |           0.345543  |                      2 |                 |
+| ccre_PLS_promoter_234              | MIRc      | tail_model_exploratory | heart                  | UBERON:0000948    | True                         | DNASE              |           0.42      |                      2 |                 |
+| ccre_PLS_promoter_234              | MIRc      | tail_model_exploratory | heart                  | UBERON:0000948    | True                         | CHIP_TF            |           0.527865  |                    911 | CTCF            |
+| ccre_PLS_promoter_234              | MIRc      | tail_model_exploratory | heart                  | UBERON:0000948    | True                         | CHIP_HISTONE       |          -0.377306  |                     43 | H3K4me1         |
+| ccre_PLS_promoter_234              | MIRc      | tail_model_exploratory | heart                  | UBERON:0000948    | True                         | SPLICE_SITES       |           0.0667385 |                      2 | HSPB6           |
+| ccre_PLS_promoter_201              | L1M5      | tail_model_exploratory | skeletal muscle tissue | UBERON:0001134    | True                         | METHYLATION        |           2.22738   |                     42 | CpG:32666291    |
+| ccre_PLS_promoter_201              | L1M5      | tail_model_exploratory | skeletal muscle tissue | UBERON:0001134    | True                         | SC_ATAC            |          -2.29283   |                      5 |                 |
+| ccre_PLS_promoter_201              | L1M5      | tail_model_exploratory | skeletal muscle tissue | UBERON:0001134    | True                         | SC_GENE_EXPRESSION |          -4.46303   |                    224 | ENSG00000267557 |
+| ccre_PLS_promoter_201              | L1M5      | tail_model_exploratory | skeletal muscle tissue | UBERON:0001134    | True                         | RNA_SEQ            |          -1.59611   |                    165 | ENSG00000267557 |
+| ccre_PLS_promoter_201              | L1M5      | tail_model_exploratory | skeletal muscle tissue | UBERON:0001134    | True                         | CAGE               |          -0.941784  |                      4 |                 |
+| ccre_PLS_promoter_201              | L1M5      | tail_model_exploratory | skeletal muscle tissue | UBERON:0001134    | True                         | ATAC               |          -2.11699   |                      2 |                 |
+| ccre_PLS_promoter_201              | L1M5      | tail_model_exploratory | skeletal muscle tissue | UBERON:0001134    | True                         | DNASE              |          -3.37547   |                      2 |                 |
+| ccre_PLS_promoter_201              | L1M5      | tail_model_exploratory | skeletal muscle tissue | UBERON:0001134    | True                         | CHIP_TF            |          -2.44082   |                    911 | ZNF687          |
+| ccre_PLS_promoter_201              | L1M5      | tail_model_exploratory | skeletal muscle tissue | UBERON:0001134    | True                         | CHIP_HISTONE       |          -5.26534   |                     43 | H3K27ac         |
+| ccre_PLS_promoter_201              | L1M5      | tail_model_exploratory | skeletal muscle tissue | UBERON:0001134    | True                         | SPLICE_SITES       |           0.0383027 |                      2 | ANKRD27         |
+| ccre_PLS_promoter_39               | MIRc      | tail_model_exploratory | venous blood           | UBERON:0013756    | False                        | METHYLATION        |           1.37455   |                     44 | CpG:113422113   |
+| ccre_PLS_promoter_39               | MIRc      | tail_model_exploratory | venous blood           | UBERON:0013756    | False                        | SC_ATAC            |          -2.00257   |                      5 |                 |
+| ccre_PLS_promoter_39               | MIRc      | tail_model_exploratory | venous blood           | UBERON:0013756    | False                        | SC_GENE_EXPRESSION |          -1.78298   |                    217 | SDSL            |
+| ccre_PLS_promoter_39               | MIRc      | tail_model_exploratory | venous blood           | UBERON:0013756    | False                        | RNA_SEQ            |          -1.77517   |                    155 | SDSL            |
+| ccre_PLS_promoter_39               | MIRc      | tail_model_exploratory | venous blood           | UBERON:0013756    | False                        | CAGE               |          -2.26062   |                      4 |                 |
+| ccre_PLS_promoter_39               | MIRc      | tail_model_exploratory | venous blood           | UBERON:0013756    | False                        | ATAC               |          -2.35168   |                      2 |                 |
+| ccre_PLS_promoter_39               | MIRc      | tail_model_exploratory | venous blood           | UBERON:0013756    | False                        | DNASE              |          -2.54736   |                      2 |                 |
+| ccre_PLS_promoter_39               | MIRc      | tail_model_exploratory | venous blood           | UBERON:0013756    | False                        | CHIP_TF            |          -2.04813   |                    911 | POLR2G          |
+| ccre_PLS_promoter_39               | MIRc      | tail_model_exploratory | venous blood           | UBERON:0013756    | False                        | CHIP_HISTONE       |          -1.77044   |                     43 | H3K27ac         |
+| ccre_PLS_promoter_39               | MIRc      | tail_model_exploratory | venous blood           | UBERON:0013756    | False                        | SPLICE_SITES       |           0.0945516 |                      2 | SDS             |
+| ccre_PLS_promoter_203              | MIR       | tail_model_exploratory | small intestine        | UBERON:0002108    | True                         | METHYLATION        |           0.609684  |                     24 | CpG:1136030     |
+| ccre_PLS_promoter_203              | MIR       | tail_model_exploratory | small intestine        | UBERON:0002108    | True                         | SC_ATAC            |          -1.37186   |                      5 |                 |
+| ccre_PLS_promoter_203              | MIR       | tail_model_exploratory | small intestine        | UBERON:0002108    | True                         | SC_GENE_EXPRESSION |          -1.69179   |                    294 | TMED11P         |
+| ccre_PLS_promoter_203              | MIR       | tail_model_exploratory | small intestine        | UBERON:0002108    | True                         | RNA_SEQ            |          -2.09807   |                    210 | TMED11P         |
+| ccre_PLS_promoter_203              | MIR       | tail_model_exploratory | small intestine        | UBERON:0002108    | True                         | CAGE               |          -2.38454   |                      4 |                 |
+| ccre_PLS_promoter_203              | MIR       | tail_model_exploratory | small intestine        | UBERON:0002108    | True                         | ATAC               |          -1.50914   |                      2 |                 |
+| ccre_PLS_promoter_203              | MIR       | tail_model_exploratory | small intestine        | UBERON:0002108    | True                         | DNASE              |          -2.26269   |                      2 |                 |
+| ccre_PLS_promoter_203              | MIR       | tail_model_exploratory | small intestine        | UBERON:0002108    | True                         | CHIP_TF            |          -1.30883   |                    911 | POLR2AphosphoS5 |
+| ccre_PLS_promoter_203              | MIR       | tail_model_exploratory | small intestine        | UBERON:0002108    | True                         | CHIP_HISTONE       |          -1.35463   |                     43 | H3K4me1         |
+| ccre_PLS_promoter_41               | MIRb      | tail_model_exploratory | K562                   | EFO:0002067       | True                         | METHYLATION        |           2.27402   |                     68 | CpG:38034506    |
+| ccre_PLS_promoter_41               | MIRb      | tail_model_exploratory | K562                   | EFO:0002067       | True                         | SC_ATAC            |          -1.56608   |                      5 |                 |
+| ccre_PLS_promoter_41               | MIRb      | tail_model_exploratory | K562                   | EFO:0002067       | True                         | SC_GENE_EXPRESSION |          -1.83163   |                    392 | ENSG00000222044 |
+| ccre_PLS_promoter_41               | MIRb      | tail_model_exploratory | K562                   | EFO:0002067       | True                         | RNA_SEQ            |          -1.14347   |                    285 | ENSG00000222044 |
+| ccre_PLS_promoter_41               | MIRb      | tail_model_exploratory | K562                   | EFO:0002067       | True                         | CAGE               |          -0.58425   |                      4 |                 |
+| ccre_PLS_promoter_41               | MIRb      | tail_model_exploratory | K562                   | EFO:0002067       | True                         | ATAC               |          -2.21748   |                      2 |                 |
+| ccre_PLS_promoter_41               | MIRb      | tail_model_exploratory | K562                   | EFO:0002067       | True                         | DNASE              |          -3.65132   |                      2 |                 |
+| ccre_PLS_promoter_41               | MIRb      | tail_model_exploratory | K562                   | EFO:0002067       | True                         | CHIP_TF            |          -4.96059   |                    911 | MAX             |
+| ccre_PLS_promoter_41               | MIRb      | tail_model_exploratory | K562                   | EFO:0002067       | True                         | CHIP_HISTONE       |          -2.12829   |                     43 | H3K27ac         |
+| ccre_PLS_promoter_41               | MIRb      | tail_model_exploratory | K562                   | EFO:0002067       | True                         | SPLICE_SITES       |           0.0117518 |                      2 | POLR2F          |
+| ccre_CTCF_insulator_1972           | L1MD2     | tail_model_exploratory | WTC11                  | EFO:0009747       | True                         | METHYLATION        |          -0.225033  |                     14 | CpG:39806982    |
 
 ## 5. Genome-Wide Scale-Up Projections
 
-| Genome-Wide Tier | Approx. Copies | Stage 1 (Atlas AVI) Est. Wall Time (4 workers) | Stage 2 (1 Mb K=3) Est. Wall Time (if run on top 10%) |
+Linear extrapolation from this run's median API latencies, assuming 4 concurrent requests and ignoring client-side overhead and throttling (measured wall time was about 2-3x higher).
+
+| Genome-Wide Tier | Approx. Copies | Stage 1 (Atlas AVI) Est. Wall Time | Stage 2 (K=3) Est. Wall Time (if run on top 10%) |
 |---|---:|---:|---:|
-| Focused Subfamily / Gene-Panel Screen | 1,000 | ~0.1 h | ~0.1 h |
-| High-Priority cCRE + Exonized TE Screen | 25,000 | ~3.6 h | ~1.7 h |
-| Broad cCRE-Overlapping Genome-Wide Pool | 100,000 | ~14.5 h | ~6.9 h |
+| Focused Subfamily / Gene-Panel Screen | 1,000 | ~0.0 h | ~0.0 h |
+| High-Priority cCRE + Exonized TE Screen | 25,000 | ~1.2 h | ~1.0 h |
+| Broad cCRE-Overlapping Genome-Wide Pool | 100,000 | ~4.7 h | ~4.1 h |

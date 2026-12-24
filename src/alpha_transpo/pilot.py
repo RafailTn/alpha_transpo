@@ -8,6 +8,7 @@ from pathlib import Path
 import numpy as np
 import polars as pl
 
+from alpha_transpo.controls import build_matched_cohort
 from alpha_transpo.config import CATALOG_DIR, PILOT_DIR, ensure_dirs
 
 logger = logging.getLogger(__name__)
@@ -39,13 +40,21 @@ def _pick_first_matching(
     return row
 
 
+LTR7_SUBFAMILIES = ["LTR7", "LTR7A", "LTR7B", "LTR7C", "LTR7Y"]
+LTR10_SUBFAMILIES = ["LTR10A", "LTR10B", "LTR10B1", "LTR10B2", "LTR10C", "LTR10D", "LTR10E", "LTR10F", "LTR10G"]
+LITERATURE_POSITIVES = frozenset(
+    {"pos_THE1B_CSF1R", "pos_MER41_AIM2", "pos_MER41_APOL1", "pos_MER41B_IFI6"}
+)
+
+
 def build_pilot_cohort(
     *,
     catalog_path: Path | None = None,
     output_path: Path | None = None,
     seed: int = 2026,
+    n_controls: int = 300,
 ) -> Path:
-    """Select ~36 retrotransposon copies spanning positives, matched negatives, and discovery strata."""
+    """Select ~26 positives / discovery probes plus ``n_controls`` matched negative controls."""
     ensure_dirs()
     cat_path = catalog_path or (CATALOG_DIR / "hg38_retrotransposons.parquet")
     out_path = output_path or (PILOT_DIR / "pilot_cohort.parquet")
@@ -113,7 +122,7 @@ def build_pilot_cohort(
         (
             "pos_LTR7_PLS_promoter",
             df.filter(
-                pl.col("repName").str.starts_with("LTR7")
+                pl.col("repName").is_in(LTR7_SUBFAMILIES)
                 & pl.col("ccre_class").str.contains("PLS")
                 & (pl.col("length") >= 250)
                 & (pl.col("length") <= 800)
@@ -127,7 +136,7 @@ def build_pilot_cohort(
         (
             "pos_LTR10_dELS_enhancer",
             df.filter(
-                pl.col("repName").str.starts_with("LTR10")
+                pl.col("repName").is_in(LTR10_SUBFAMILIES)
                 & pl.col("ccre_class").str.contains("dELS")
                 & (pl.col("nearest_tss_dist") >= 5_000)
                 & (pl.col("nearest_tss_dist") <= 80_000)
@@ -169,7 +178,7 @@ def build_pilot_cohort(
             True,
         ),
         (
-            "pos_Alu_exonized_splicing",
+            "pos_Alu_exon_overlap",
             df.filter(
                 pl.col("repFamily") == "Alu"
             ).filter(
@@ -181,7 +190,7 @@ def build_pilot_cohort(
                 & (~pl.col("low_mappability_risk"))
             ),
             "splicing",
-            "Exonized Alu copy overlapping internal GENCODE exon (splicing benchmark)",
+            "Alu overlapping an annotated GENCODE exon of any transcript type (annotation-only splicing probe; not a validated exonization)",
             "swScore",
             True,
         ),
@@ -196,7 +205,7 @@ def build_pilot_cohort(
                 & (~pl.col("low_mappability_risk"))
             ),
             "polyadenylation",
-            "UTR-overlapping Alu copy inside protein-coding gene (polyA/UTR benchmark)",
+            "Alu overlapping an annotated UTR inside a protein-coding gene (annotation-only polyA/UTR probe)",
             "swScore",
             True,
         ),
@@ -210,14 +219,14 @@ def build_pilot_cohort(
         ):
             if label == "pos_LTR7_PLS_promoter":
                 sub_df = df.filter(
-                    pl.col("repName").str.starts_with("LTR7")
+                    pl.col("repName").is_in(LTR7_SUBFAMILIES)
                     & pl.col("overlaps_promoter_2kb")
                     & (pl.col("length") >= 250)
                     & (pl.col("length") <= 900)
                 )
             elif label == "pos_LTR10_dELS_enhancer":
                 sub_df = df.filter(
-                    pl.col("repName").str.starts_with("LTR10")
+                    pl.col("repName").is_in(LTR10_SUBFAMILIES)
                     & (pl.col("ccre_class") != "none")
                     & (pl.col("length") >= 250)
                     & (pl.col("length") <= 900)
@@ -251,50 +260,16 @@ def build_pilot_cohort(
             positives.append(picked)
             selected.append(picked)
 
-    # ------------------------------------------------------------------
-    # 2. MATCHED NEGATIVE CONTROLS (1 per positive control)
-    # ------------------------------------------------------------------
-    rng = np.random.default_rng(seed)
-    neg_pool = df.filter(
-        (pl.col("ccre_class") == "none")
-        & (~pl.col("overlaps_exon"))
-        & (~pl.col("overlaps_utr"))
-        & (~pl.col("overlaps_promoter_2kb"))
-        & (~pl.col("low_mappability_risk"))
-        & (pl.col("nearest_tss_dist") >= 15_000)
-        & (pl.col("nearest_tss_dist") <= 150_000)
-        & (pl.col("n_genes_within_500kb") >= 2)
-    )
-
-    for idx, pos in enumerate(positives, start=1):
-        lo_len = int(pos["length"] * 0.65)
-        hi_len = int(pos["length"] * 1.35)
-        cand = neg_pool.filter(
-            (pl.col("repClass") == pos["repClass"])
-            & (pl.col("repFamily") == pos["repFamily"])
-            & (pl.col("length") >= lo_len)
-            & (pl.col("length") <= hi_len)
-            & (~pl.col("te_id").is_in(list(used_ids)))
+    # Only these loci have published functional evidence; the remaining "positives" are chosen
+    # from annotation (cCRE / exon / UTR overlap) and their recovery is partly circular.
+    for pos in positives:
+        pos["positive_evidence"] = (
+            "literature" if pos["pilot_label"] in LITERATURE_POSITIVES else "annotation_only"
         )
-        if cand.height == 0:
-            cand = neg_pool.filter(
-                (pl.col("repClass") == pos["repClass"])
-                & (pl.col("length") >= lo_len)
-                & (pl.col("length") <= hi_len)
-                & (~pl.col("te_id").is_in(list(used_ids)))
-            )
-        if cand.height > 0:
-            pick_idx = int(rng.integers(0, cand.height))
-            row = cand.row(pick_idx, named=True)
-            used_ids.add(row["te_id"])
-            row["pilot_group"] = "negative_control"
-            row["pilot_label"] = f"neg_matched_{idx:02d}_{pos['repFamily']}"
-            row["expected_mechanism"] = "none"
-            row["pilot_note"] = (
-                f"Negative control matched to {pos['pilot_label']} "
-                f"(class={pos['repClass']}, len~{pos['length']}bp, non-cCRE)"
-            )
-            selected.append(row)
+
+    # Negative controls are NOT hand-matched 1:1 here: build_matched_cohort() (called below)
+    # draws family-, length- and gene-context-matched presumably-neutral copies for the whole cohort.
+    rng = np.random.default_rng(seed)
 
     # ------------------------------------------------------------------
     # 3. STRATIFIED GENOME-WIDE DISCOVERY CANDIDATES (~16 copies)
@@ -399,8 +374,18 @@ def build_pilot_cohort(
             row["pilot_note"] = note
             selected.append(row)
 
-    pilot_df = pl.DataFrame(selected)
-    pilot_df.write_parquet(out_path)
-    pilot_df.write_csv(out_path.with_suffix(".tsv"), separator="\t")
-    logger.info("Saved pilot cohort (%d copies) to %s", pilot_df.height, out_path)
+    pilot_df = pl.DataFrame(selected, infer_schema_length=None)
+    tested_path = out_path.with_name(out_path.stem + "_tested_only.parquet")
+    pilot_df.write_parquet(tested_path)
+    build_matched_cohort(
+        tested_path, out_path, catalog_path=cat_path, n_controls=n_controls, seed=seed
+    )
+    full = pl.read_parquet(out_path)
+    full.write_csv(out_path.with_suffix(".tsv"), separator="\t")
+    logger.info(
+        "Saved pilot cohort (%d tested copies + %d matched controls) to %s",
+        pilot_df.height,
+        full.height - pilot_df.height,
+        out_path,
+    )
     return out_path

@@ -21,3 +21,7 @@ results/**/by_tissue_and_functionality.tsv
 # OS / editor artifacts
 .DS_Store
 *.swp
+
+# Run logs and pre-fix result backups (superseded; kept locally for comparison)
+logs/
+results/_superseded_pre_fix/

@@ -1,0 +1,380 @@
+te_id	pilot_label	repName	condition_curie	biosample_name	condition_is_top_v1_tissue	v2_output_type	v2_functionality	v2_best_raw_score	v2_best_quantile	v2_top_target	v2_n_features_scored	evidence
+chr13:107913491-107913798:+:AluYk3	M3_tier2_other_cCRE_prom_182585	AluYk3	EFO:0002067	K562	True	METHYLATION	dna_methylation	1.6672954559326172		CpG:107913855	32	tail_model_exploratory
+chr13:107913491-107913798:+:AluYk3	M3_tier2_other_cCRE_prom_182585	AluYk3	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-4.601244926452637			5	tail_model_exploratory
+chr13:107913491-107913798:+:AluYk3	M3_tier2_other_cCRE_prom_182585	AluYk3	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.9260653257369995		ENSG00000274718	77	tail_model_exploratory
+chr13:107913491-107913798:+:AluYk3	M3_tier2_other_cCRE_prom_182585	AluYk3	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-1.9361591339111328		ENSG00000274718	60	tail_model_exploratory
+chr13:107913491-107913798:+:AluYk3	M3_tier2_other_cCRE_prom_182585	AluYk3	EFO:0002067	K562	True	CAGE	tss_promoter	-2.7935969829559326			4	tail_model_exploratory
+chr13:107913491-107913798:+:AluYk3	M3_tier2_other_cCRE_prom_182585	AluYk3	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-3.914355993270874			2	tail_model_exploratory
+chr13:107913491-107913798:+:AluYk3	M3_tier2_other_cCRE_prom_182585	AluYk3	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-4.204686164855957			2	tail_model_exploratory
+chr13:107913491-107913798:+:AluYk3	M3_tier2_other_cCRE_prom_182585	AluYk3	EFO:0002067	K562	True	CHIP_TF	tf_binding	-5.248933792114258		POLR2G	911	tail_model_exploratory
+chr13:107913491-107913798:+:AluYk3	M3_tier2_other_cCRE_prom_182585	AluYk3	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-4.862593650817871		H3K4me3	43	tail_model_exploratory
+chr16:23538576-23538863:+:AluJo	M1_tier4_PLS_pELS_41720	AluJo	EFO:0007748	EH	True	METHYLATION	dna_methylation	-0.2508828639984131		CpG:23538357	22	tail_model_exploratory
+chr16:23538576-23538863:+:AluJo	M1_tier4_PLS_pELS_41720	AluJo	EFO:0007748	EH	True	SC_ATAC	sc_chromatin_accessibility	-3.2932212352752686			5	tail_model_exploratory
+chr16:23538576-23538863:+:AluJo	M1_tier4_PLS_pELS_41720	AluJo	EFO:0007748	EH	True	SC_GENE_EXPRESSION	sc_gene_expression	0.05910444259643555		SUB1P4	224	tail_model_exploratory
+chr16:23538576-23538863:+:AluJo	M1_tier4_PLS_pELS_41720	AluJo	EFO:0007748	EH	True	RNA_SEQ	gene_expression	-0.054711341857910156		GGA2	165	tail_model_exploratory
+chr16:23538576-23538863:+:AluJo	M1_tier4_PLS_pELS_41720	AluJo	EFO:0007748	EH	True	CAGE	tss_promoter	-0.1906602680683136			4	tail_model_exploratory
+chr16:23538576-23538863:+:AluJo	M1_tier4_PLS_pELS_41720	AluJo	EFO:0007748	EH	True	ATAC	chromatin_accessibility	-3.3566009998321533			2	tail_model_exploratory
+chr16:23538576-23538863:+:AluJo	M1_tier4_PLS_pELS_41720	AluJo	EFO:0007748	EH	True	DNASE	chromatin_accessibility	-6.094727516174316			2	tail_model_exploratory
+chr16:23538576-23538863:+:AluJo	M1_tier4_PLS_pELS_41720	AluJo	EFO:0007748	EH	True	CHIP_TF	tf_binding	-1.7941551208496094		ZNF687	911	tail_model_exploratory
+chr16:23538576-23538863:+:AluJo	M1_tier4_PLS_pELS_41720	AluJo	EFO:0007748	EH	True	CHIP_HISTONE	histone_marks	-3.011890411376953		H3K27ac	43	tail_model_exploratory
+chr16:23538576-23538863:+:AluJo	M1_tier4_PLS_pELS_41720	AluJo	EFO:0007748	EH	True	SPLICE_SITES	splicing	0.008675836026668549		EARS2	2	tail_model_exploratory
+chr10:14677339-14677645:+:AluYm1	M3_tier2_other_cCRE_prom_212323	AluYm1	EFO:0002067	K562	True	METHYLATION	dna_methylation	-1.2434730529785156		CpG:14677821	26	tail_model_exploratory
+chr10:14677339-14677645:+:AluYm1	M3_tier2_other_cCRE_prom_212323	AluYm1	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-0.9035630226135254			5	tail_model_exploratory
+chr10:14677339-14677645:+:AluYm1	M3_tier2_other_cCRE_prom_212323	AluYm1	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-3.2196011543273926		RNA5SP302	189	tail_model_exploratory
+chr10:14677339-14677645:+:AluYm1	M3_tier2_other_cCRE_prom_212323	AluYm1	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-1.4547042846679688		RNA5SP302	140	tail_model_exploratory
+chr10:14677339-14677645:+:AluYm1	M3_tier2_other_cCRE_prom_212323	AluYm1	EFO:0002067	K562	True	CAGE	tss_promoter	-0.3040630519390106			4	tail_model_exploratory
+chr10:14677339-14677645:+:AluYm1	M3_tier2_other_cCRE_prom_212323	AluYm1	EFO:0002067	K562	True	ATAC	chromatin_accessibility	0.4260873794555664			2	tail_model_exploratory
+chr10:14677339-14677645:+:AluYm1	M3_tier2_other_cCRE_prom_212323	AluYm1	EFO:0002067	K562	True	DNASE	chromatin_accessibility	1.9752185344696045			2	tail_model_exploratory
+chr10:14677339-14677645:+:AluYm1	M3_tier2_other_cCRE_prom_212323	AluYm1	EFO:0002067	K562	True	CHIP_TF	tf_binding	2.8162612915039062		RAD21	911	tail_model_exploratory
+chr10:14677339-14677645:+:AluYm1	M3_tier2_other_cCRE_prom_212323	AluYm1	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-2.960507392883301		H3K4me2	43	tail_model_exploratory
+chr10:14677339-14677645:+:AluYm1	M3_tier2_other_cCRE_prom_212323	AluYm1	EFO:0002067	K562	True	SPLICE_SITES	splicing	0.6968640685081482		FAM107B	2	tail_model_exploratory
+chr20:660479-660649:+:AluSz6	M3_tier2_other_cCRE_prom_50253	AluSz6	UBERON:0013756	venous blood	False	METHYLATION	dna_methylation	1.108720302581787		CpG:660436	32	tail_model_exploratory
+chr20:660479-660649:+:AluSz6	M3_tier2_other_cCRE_prom_50253	AluSz6	UBERON:0013756	venous blood	False	SC_ATAC	sc_chromatin_accessibility	-2.932006359100342			5	tail_model_exploratory
+chr20:660479-660649:+:AluSz6	M3_tier2_other_cCRE_prom_50253	AluSz6	UBERON:0013756	venous blood	False	SC_GENE_EXPRESSION	sc_gene_expression	-2.1480817794799805		SCRT2	210	tail_model_exploratory
+chr20:660479-660649:+:AluSz6	M3_tier2_other_cCRE_prom_50253	AluSz6	UBERON:0013756	venous blood	False	RNA_SEQ	gene_expression	-1.6096343994140625		SCRT2	150	tail_model_exploratory
+chr20:660479-660649:+:AluSz6	M3_tier2_other_cCRE_prom_50253	AluSz6	UBERON:0013756	venous blood	False	CAGE	tss_promoter	-2.582045316696167			4	tail_model_exploratory
+chr20:660479-660649:+:AluSz6	M3_tier2_other_cCRE_prom_50253	AluSz6	UBERON:0013756	venous blood	False	ATAC	chromatin_accessibility	-3.112553119659424			2	tail_model_exploratory
+chr20:660479-660649:+:AluSz6	M3_tier2_other_cCRE_prom_50253	AluSz6	UBERON:0013756	venous blood	False	DNASE	chromatin_accessibility	-3.6677167415618896			2	tail_model_exploratory
+chr20:660479-660649:+:AluSz6	M3_tier2_other_cCRE_prom_50253	AluSz6	UBERON:0013756	venous blood	False	CHIP_TF	tf_binding	-3.0502004623413086		POLR2AphosphoS5	911	tail_model_exploratory
+chr20:660479-660649:+:AluSz6	M3_tier2_other_cCRE_prom_50253	AluSz6	UBERON:0013756	venous blood	False	CHIP_HISTONE	histone_marks	-3.993833541870117		H3K27ac	43	tail_model_exploratory
+chr20:660479-660649:+:AluSz6	M3_tier2_other_cCRE_prom_50253	AluSz6	UBERON:0013756	venous blood	False	SPLICE_SITES	splicing	0.02917519584298134		ENSG00000270299	2	tail_model_exploratory
+chr1:26636878-26637170:-:AluY	M3_tier2_other_cCRE_prom_83271	AluY	EFO:0002713	Panc1	True	METHYLATION	dna_methylation	2.21327805519104		CpG:26636847	24	tail_model_exploratory
+chr1:26636878-26637170:-:AluY	M3_tier2_other_cCRE_prom_83271	AluY	EFO:0002713	Panc1	True	SC_ATAC	sc_chromatin_accessibility	-2.8210272789001465			5	tail_model_exploratory
+chr1:26636878-26637170:-:AluY	M3_tier2_other_cCRE_prom_83271	AluY	EFO:0002713	Panc1	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.30329227447509766		ENSG00000229247	371	tail_model_exploratory
+chr1:26636878-26637170:-:AluY	M3_tier2_other_cCRE_prom_83271	AluY	EFO:0002713	Panc1	True	RNA_SEQ	gene_expression	-0.31201791763305664		ENSG00000229247	265	tail_model_exploratory
+chr1:26636878-26637170:-:AluY	M3_tier2_other_cCRE_prom_83271	AluY	EFO:0002713	Panc1	True	CAGE	tss_promoter	0.18347761034965515			4	tail_model_exploratory
+chr1:26636878-26637170:-:AluY	M3_tier2_other_cCRE_prom_83271	AluY	EFO:0002713	Panc1	True	ATAC	chromatin_accessibility	-2.7010955810546875			2	tail_model_exploratory
+chr1:26636878-26637170:-:AluY	M3_tier2_other_cCRE_prom_83271	AluY	EFO:0002713	Panc1	True	DNASE	chromatin_accessibility	-3.86698579788208			2	tail_model_exploratory
+chr1:26636878-26637170:-:AluY	M3_tier2_other_cCRE_prom_83271	AluY	EFO:0002713	Panc1	True	CHIP_TF	tf_binding	-3.228537082672119		RBFOX2	911	tail_model_exploratory
+chr1:26636878-26637170:-:AluY	M3_tier2_other_cCRE_prom_83271	AluY	EFO:0002713	Panc1	True	CHIP_HISTONE	histone_marks	-4.896808624267578		H3K4me3	43	tail_model_exploratory
+chr6:152875793-152876094:+:AluY	M1_tier4_PLS_pELS_40726	AluY	EFO:0002067	K562	True	METHYLATION	dna_methylation	0.9420273303985596		CpG:152875715	16	tail_model_exploratory
+chr6:152875793-152876094:+:AluY	M1_tier4_PLS_pELS_40726	AluY	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-3.6111855506896973			5	tail_model_exploratory
+chr6:152875793-152876094:+:AluY	M1_tier4_PLS_pELS_40726	AluY	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-6.400035381317139		LINC02840	119	tail_model_exploratory
+chr6:152875793-152876094:+:AluY	M1_tier4_PLS_pELS_40726	AluY	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-3.7710351943969727		LINC02840	90	tail_model_exploratory
+chr6:152875793-152876094:+:AluY	M1_tier4_PLS_pELS_40726	AluY	EFO:0002067	K562	True	CAGE	tss_promoter	-1.8961780071258545			4	tail_model_exploratory
+chr6:152875793-152876094:+:AluY	M1_tier4_PLS_pELS_40726	AluY	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-3.3101091384887695			2	tail_model_exploratory
+chr6:152875793-152876094:+:AluY	M1_tier4_PLS_pELS_40726	AluY	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-2.5843119621276855			2	tail_model_exploratory
+chr6:152875793-152876094:+:AluY	M1_tier4_PLS_pELS_40726	AluY	EFO:0002067	K562	True	CHIP_TF	tf_binding	-4.132187843322754		POLR2G	911	tail_model_exploratory
+chr6:152875793-152876094:+:AluY	M1_tier4_PLS_pELS_40726	AluY	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-4.600235939025879		H3K4me3	43	tail_model_exploratory
+chr10:70210767-70211062:-:AluY	M3_tier2_other_cCRE_prom_80428	AluY	UBERON:0001157	transverse colon	True	METHYLATION	dna_methylation	0.07863235473632812		CpG:70210232	8	tail_model_exploratory
+chr10:70210767-70211062:-:AluY	M3_tier2_other_cCRE_prom_80428	AluY	UBERON:0001157	transverse colon	True	SC_ATAC	sc_chromatin_accessibility	0.306732177734375			5	tail_model_exploratory
+chr10:70210767-70211062:-:AluY	M3_tier2_other_cCRE_prom_80428	AluY	UBERON:0001157	transverse colon	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.06990313529968262		PPA1	140	tail_model_exploratory
+chr10:70210767-70211062:-:AluY	M3_tier2_other_cCRE_prom_80428	AluY	UBERON:0001157	transverse colon	True	RNA_SEQ	gene_expression	-0.11966904997825623		PPA1	105	tail_model_exploratory
+chr10:70210767-70211062:-:AluY	M3_tier2_other_cCRE_prom_80428	AluY	UBERON:0001157	transverse colon	True	CAGE	tss_promoter	0.9124979376792908			4	tail_model_exploratory
+chr10:70210767-70211062:-:AluY	M3_tier2_other_cCRE_prom_80428	AluY	UBERON:0001157	transverse colon	True	ATAC	chromatin_accessibility	0.7048900127410889			2	tail_model_exploratory
+chr10:70210767-70211062:-:AluY	M3_tier2_other_cCRE_prom_80428	AluY	UBERON:0001157	transverse colon	True	DNASE	chromatin_accessibility	1.5597224235534668			2	tail_model_exploratory
+chr10:70210767-70211062:-:AluY	M3_tier2_other_cCRE_prom_80428	AluY	UBERON:0001157	transverse colon	True	CHIP_TF	tf_binding	0.5485448837280273		MYC	911	tail_model_exploratory
+chr10:70210767-70211062:-:AluY	M3_tier2_other_cCRE_prom_80428	AluY	UBERON:0001157	transverse colon	True	CHIP_HISTONE	histone_marks	0.3176155090332031		H3K36me3	43	tail_model_exploratory
+chr10:70210767-70211062:-:AluY	M3_tier2_other_cCRE_prom_80428	AluY	UBERON:0001157	transverse colon	True	SPLICE_SITES	splicing	0.9699996113777161		PPA1	2	tail_model_exploratory
+chr19:52237933-52238076:-:FRAM	M3_tier2_other_cCRE_prom_248056	FRAM	EFO:0009318	HFFc6	True	METHYLATION	dna_methylation	2.9617695808410645		CpG:52237875	18	tail_model_exploratory
+chr19:52237933-52238076:-:FRAM	M3_tier2_other_cCRE_prom_248056	FRAM	EFO:0009318	HFFc6	True	SC_ATAC	sc_chromatin_accessibility	-1.766397476196289			5	tail_model_exploratory
+chr19:52237933-52238076:-:FRAM	M3_tier2_other_cCRE_prom_248056	FRAM	EFO:0009318	HFFc6	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.16422367095947266		ENSG00000277562	434	tail_model_exploratory
+chr19:52237933-52238076:-:FRAM	M3_tier2_other_cCRE_prom_248056	FRAM	EFO:0009318	HFFc6	True	RNA_SEQ	gene_expression	-0.06390237808227539		ENSG00000277562	310	tail_model_exploratory
+chr19:52237933-52238076:-:FRAM	M3_tier2_other_cCRE_prom_248056	FRAM	EFO:0009318	HFFc6	True	CAGE	tss_promoter	-0.18649214506149292			4	tail_model_exploratory
+chr19:52237933-52238076:-:FRAM	M3_tier2_other_cCRE_prom_248056	FRAM	EFO:0009318	HFFc6	True	ATAC	chromatin_accessibility	-2.114795446395874			2	tail_model_exploratory
+chr19:52237933-52238076:-:FRAM	M3_tier2_other_cCRE_prom_248056	FRAM	EFO:0009318	HFFc6	True	DNASE	chromatin_accessibility	-2.983941078186035			2	tail_model_exploratory
+chr19:52237933-52238076:-:FRAM	M3_tier2_other_cCRE_prom_248056	FRAM	EFO:0009318	HFFc6	True	CHIP_TF	tf_binding	-5.782329559326172		CTCF	911	tail_model_exploratory
+chr19:52237933-52238076:-:FRAM	M3_tier2_other_cCRE_prom_248056	FRAM	EFO:0009318	HFFc6	True	CHIP_HISTONE	histone_marks	1.0620307922363281		H3K9me3	43	tail_model_exploratory
+chr13:23248419-23248710:+:AluY	M3_tier2_other_cCRE_prom_150325	AluY	EFO:0002067	K562	True	METHYLATION	dna_methylation	-2.265225887298584		CpG:23248044	44	tail_model_exploratory
+chr13:23248419-23248710:+:AluY	M3_tier2_other_cCRE_prom_150325	AluY	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-2.7601876258850098			5	tail_model_exploratory
+chr13:23248419-23248710:+:AluY	M3_tier2_other_cCRE_prom_150325	AluY	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.3824272155761719		RNU6-58P	189	tail_model_exploratory
+chr13:23248419-23248710:+:AluY	M3_tier2_other_cCRE_prom_150325	AluY	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-0.22564983367919922		SGCG	140	tail_model_exploratory
+chr13:23248419-23248710:+:AluY	M3_tier2_other_cCRE_prom_150325	AluY	EFO:0002067	K562	True	CAGE	tss_promoter	-0.36835137009620667			4	tail_model_exploratory
+chr13:23248419-23248710:+:AluY	M3_tier2_other_cCRE_prom_150325	AluY	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-2.257457733154297			2	tail_model_exploratory
+chr13:23248419-23248710:+:AluY	M3_tier2_other_cCRE_prom_150325	AluY	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-3.0418527126312256			2	tail_model_exploratory
+chr13:23248419-23248710:+:AluY	M3_tier2_other_cCRE_prom_150325	AluY	EFO:0002067	K562	True	CHIP_TF	tf_binding	-3.744913101196289		POLR2G	911	tail_model_exploratory
+chr13:23248419-23248710:+:AluY	M3_tier2_other_cCRE_prom_150325	AluY	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-2.5547266006469727		H3K4me3	43	tail_model_exploratory
+chr13:23248419-23248710:+:AluY	M3_tier2_other_cCRE_prom_150325	AluY	EFO:0002067	K562	True	SPLICE_SITES	splicing	0.12573739886283875		SGCG	2	tail_model_exploratory
+chr13:83102229-83102468:+:AluY	M1_tier4_PLS_pELS_10086	AluY	EFO:0002067	K562	True	METHYLATION	dna_methylation	-0.9052507877349854		CpG:83102137	12	tail_model_exploratory
+chr13:83102229-83102468:+:AluY	M1_tier4_PLS_pELS_10086	AluY	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-5.218048095703125			5	tail_model_exploratory
+chr13:83102229-83102468:+:AluY	M1_tier4_PLS_pELS_10086	AluY	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-5.163938522338867		ENSG00000286385	28	tail_model_exploratory
+chr13:83102229-83102468:+:AluY	M1_tier4_PLS_pELS_10086	AluY	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-5.462116241455078		ENSG00000286385	20	tail_model_exploratory
+chr13:83102229-83102468:+:AluY	M1_tier4_PLS_pELS_10086	AluY	EFO:0002067	K562	True	CAGE	tss_promoter	-3.511197328567505			4	tail_model_exploratory
+chr13:83102229-83102468:+:AluY	M1_tier4_PLS_pELS_10086	AluY	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-4.506134986877441			2	tail_model_exploratory
+chr13:83102229-83102468:+:AluY	M1_tier4_PLS_pELS_10086	AluY	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-4.6444501876831055			2	tail_model_exploratory
+chr13:83102229-83102468:+:AluY	M1_tier4_PLS_pELS_10086	AluY	EFO:0002067	K562	True	CHIP_TF	tf_binding	-6.285764694213867		POLR2G	911	tail_model_exploratory
+chr13:83102229-83102468:+:AluY	M1_tier4_PLS_pELS_10086	AluY	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-5.20964241027832		H3K4me3	43	tail_model_exploratory
+chr4:72038896-72039051:-:AluYc	M1_tier4_PLS_pELS_1357	AluYc	EFO:0002067	K562	True	METHYLATION	dna_methylation	-0.9541902542114258		CpG:72038727	44	tail_model_exploratory
+chr4:72038896-72039051:-:AluYc	M1_tier4_PLS_pELS_1357	AluYc	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-3.9549560546875			5	tail_model_exploratory
+chr4:72038896-72039051:-:AluYc	M1_tier4_PLS_pELS_1357	AluYc	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-5.77768611907959		NPFFR2	42	tail_model_exploratory
+chr4:72038896-72039051:-:AluYc	M1_tier4_PLS_pELS_1357	AluYc	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-4.904111862182617		NPFFR2	30	tail_model_exploratory
+chr4:72038896-72039051:-:AluYc	M1_tier4_PLS_pELS_1357	AluYc	EFO:0002067	K562	True	CAGE	tss_promoter	-1.7680680751800537			4	tail_model_exploratory
+chr4:72038896-72039051:-:AluYc	M1_tier4_PLS_pELS_1357	AluYc	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-3.3247673511505127			2	tail_model_exploratory
+chr4:72038896-72039051:-:AluYc	M1_tier4_PLS_pELS_1357	AluYc	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-3.0949578285217285			2	tail_model_exploratory
+chr4:72038896-72039051:-:AluYc	M1_tier4_PLS_pELS_1357	AluYc	EFO:0002067	K562	True	CHIP_TF	tf_binding	-4.573035717010498		POLR2G	911	tail_model_exploratory
+chr4:72038896-72039051:-:AluYc	M1_tier4_PLS_pELS_1357	AluYc	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-3.8009653091430664		H3K4me3	43	tail_model_exploratory
+chr4:72038896-72039051:-:AluYc	M1_tier4_PLS_pELS_1357	AluYc	EFO:0002067	K562	True	SPLICE_SITES	splicing	0.9014049172401428		NPFFR2	2	tail_model_exploratory
+chr14:26843346-26843647:-:AluY	M1_tier4_PLS_pELS_13160	AluY	EFO:0002067	K562	True	METHYLATION	dna_methylation	-1.7342474460601807		CpG:26842970	6	tail_model_exploratory
+chr14:26843346-26843647:-:AluY	M1_tier4_PLS_pELS_13160	AluY	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-5.039134979248047			5	tail_model_exploratory
+chr14:26843346-26843647:-:AluY	M1_tier4_PLS_pELS_13160	AluY	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-5.129518508911133		ENSG00000258081	70	tail_model_exploratory
+chr14:26843346-26843647:-:AluY	M1_tier4_PLS_pELS_13160	AluY	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-4.395445823669434		MIR4307HG	50	tail_model_exploratory
+chr14:26843346-26843647:-:AluY	M1_tier4_PLS_pELS_13160	AluY	EFO:0002067	K562	True	CAGE	tss_promoter	-3.0883724689483643			4	tail_model_exploratory
+chr14:26843346-26843647:-:AluY	M1_tier4_PLS_pELS_13160	AluY	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-4.07835578918457			2	tail_model_exploratory
+chr14:26843346-26843647:-:AluY	M1_tier4_PLS_pELS_13160	AluY	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-3.6997838020324707			2	tail_model_exploratory
+chr14:26843346-26843647:-:AluY	M1_tier4_PLS_pELS_13160	AluY	EFO:0002067	K562	True	CHIP_TF	tf_binding	-4.882971286773682		POLR2G	911	tail_model_exploratory
+chr14:26843346-26843647:-:AluY	M1_tier4_PLS_pELS_13160	AluY	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-5.160022735595703		H3K4me3	43	tail_model_exploratory
+chr16:8112558-8112855:+:AluY	M1_tier4_PLS_pELS_31127	AluY	EFO:0002067	K562	True	METHYLATION	dna_methylation	2.1330130100250244		CpG:8112477	6	tail_model_exploratory
+chr16:8112558-8112855:+:AluY	M1_tier4_PLS_pELS_31127	AluY	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-4.852133274078369			5	tail_model_exploratory
+chr16:8112558-8112855:+:AluY	M1_tier4_PLS_pELS_31127	AluY	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-5.307033061981201		ENSG00000260289	77	tail_model_exploratory
+chr16:8112558-8112855:+:AluY	M1_tier4_PLS_pELS_31127	AluY	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-5.026749610900879		ENSG00000260289	65	tail_model_exploratory
+chr16:8112558-8112855:+:AluY	M1_tier4_PLS_pELS_31127	AluY	EFO:0002067	K562	True	CAGE	tss_promoter	-4.936171531677246			4	tail_model_exploratory
+chr16:8112558-8112855:+:AluY	M1_tier4_PLS_pELS_31127	AluY	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-4.582772254943848			2	tail_model_exploratory
+chr16:8112558-8112855:+:AluY	M1_tier4_PLS_pELS_31127	AluY	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-5.396190643310547			2	tail_model_exploratory
+chr16:8112558-8112855:+:AluY	M1_tier4_PLS_pELS_31127	AluY	EFO:0002067	K562	True	CHIP_TF	tf_binding	-5.237137317657471		RBFOX2	911	tail_model_exploratory
+chr16:8112558-8112855:+:AluY	M1_tier4_PLS_pELS_31127	AluY	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-4.92189884185791		H3K4me3	43	tail_model_exploratory
+chr21:22209807-22210118:-:AluY	M1_tier4_PLS_pELS_29781	AluY	EFO:0002067	K562	True	METHYLATION	dna_methylation	0.9201734066009521		CpG:22210139	16	tail_model_exploratory
+chr21:22209807-22210118:-:AluY	M1_tier4_PLS_pELS_29781	AluY	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-4.393715858459473			5	tail_model_exploratory
+chr21:22209807-22210118:-:AluY	M1_tier4_PLS_pELS_29781	AluY	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-4.925268173217773		ENSG00000226043	77	tail_model_exploratory
+chr21:22209807-22210118:-:AluY	M1_tier4_PLS_pELS_29781	AluY	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-3.9590940475463867		ENSG00000226043	60	tail_model_exploratory
+chr21:22209807-22210118:-:AluY	M1_tier4_PLS_pELS_29781	AluY	EFO:0002067	K562	True	CAGE	tss_promoter	-2.4707086086273193			4	tail_model_exploratory
+chr21:22209807-22210118:-:AluY	M1_tier4_PLS_pELS_29781	AluY	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-3.877084255218506			2	tail_model_exploratory
+chr21:22209807-22210118:-:AluY	M1_tier4_PLS_pELS_29781	AluY	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-3.7766032218933105			2	tail_model_exploratory
+chr21:22209807-22210118:-:AluY	M1_tier4_PLS_pELS_29781	AluY	EFO:0002067	K562	True	CHIP_TF	tf_binding	-4.532326698303223		POLR2G	911	tail_model_exploratory
+chr21:22209807-22210118:-:AluY	M1_tier4_PLS_pELS_29781	AluY	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-4.93424129486084		H3K4me3	43	tail_model_exploratory
+chr13:19794258-19794554:-:AluSx	M3_tier2_other_cCRE_prom_219346	AluSx	EFO:0007748	EH	True	METHYLATION	dna_methylation	0.3514496088027954		CpG:19794168	18	tail_model_exploratory
+chr13:19794258-19794554:-:AluSx	M3_tier2_other_cCRE_prom_219346	AluSx	EFO:0007748	EH	True	SC_ATAC	sc_chromatin_accessibility	-2.2743587493896484			5	tail_model_exploratory
+chr13:19794258-19794554:-:AluSx	M3_tier2_other_cCRE_prom_219346	AluSx	EFO:0007748	EH	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.014793634414672852		ST6GALNAC4P1	224	tail_model_exploratory
+chr13:19794258-19794554:-:AluSx	M3_tier2_other_cCRE_prom_219346	AluSx	EFO:0007748	EH	True	RNA_SEQ	gene_expression	-0.01893138885498047		PSPC1	160	tail_model_exploratory
+chr13:19794258-19794554:-:AluSx	M3_tier2_other_cCRE_prom_219346	AluSx	EFO:0007748	EH	True	CAGE	tss_promoter	-0.08214576542377472			4	tail_model_exploratory
+chr13:19794258-19794554:-:AluSx	M3_tier2_other_cCRE_prom_219346	AluSx	EFO:0007748	EH	True	ATAC	chromatin_accessibility	-2.7870447635650635			2	tail_model_exploratory
+chr13:19794258-19794554:-:AluSx	M3_tier2_other_cCRE_prom_219346	AluSx	EFO:0007748	EH	True	DNASE	chromatin_accessibility	-5.367970943450928			2	tail_model_exploratory
+chr13:19794258-19794554:-:AluSx	M3_tier2_other_cCRE_prom_219346	AluSx	EFO:0007748	EH	True	CHIP_TF	tf_binding	-2.355807304382324		SAP130	911	tail_model_exploratory
+chr13:19794258-19794554:-:AluSx	M3_tier2_other_cCRE_prom_219346	AluSx	EFO:0007748	EH	True	CHIP_HISTONE	histone_marks	-2.20687198638916		H3K27ac	43	tail_model_exploratory
+chr6:49950085-49950374:+:AluY	M1_tier4_PLS_pELS_7434	AluY	EFO:0002067	K562	True	METHYLATION	dna_methylation	1.4296793937683105		CpG:49950607	30	tail_model_exploratory
+chr6:49950085-49950374:+:AluY	M1_tier4_PLS_pELS_7434	AluY	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-2.681931495666504			5	tail_model_exploratory
+chr6:49950085-49950374:+:AluY	M1_tier4_PLS_pELS_7434	AluY	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-6.073861122131348		ENSG00000290804	147	tail_model_exploratory
+chr6:49950085-49950374:+:AluY	M1_tier4_PLS_pELS_7434	AluY	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-5.023985385894775		ENSG00000290804	105	tail_model_exploratory
+chr6:49950085-49950374:+:AluY	M1_tier4_PLS_pELS_7434	AluY	EFO:0002067	K562	True	CAGE	tss_promoter	-3.6457529067993164			4	tail_model_exploratory
+chr6:49950085-49950374:+:AluY	M1_tier4_PLS_pELS_7434	AluY	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-2.3517556190490723			2	tail_model_exploratory
+chr6:49950085-49950374:+:AluY	M1_tier4_PLS_pELS_7434	AluY	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-2.154736042022705			2	tail_model_exploratory
+chr6:49950085-49950374:+:AluY	M1_tier4_PLS_pELS_7434	AluY	EFO:0002067	K562	True	CHIP_TF	tf_binding	-3.599193572998047		POLR2G	911	tail_model_exploratory
+chr6:49950085-49950374:+:AluY	M1_tier4_PLS_pELS_7434	AluY	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-3.191134452819824		H3K4me3	43	tail_model_exploratory
+chr7:75772376-75772683:+:AluSx1	M1_tier4_PLS_pELS_30765	AluSx1	EFO:0002791	HeLa-S3	True	METHYLATION	dna_methylation	1.0926790237426758		CpG:75772249	18	tail_model_exploratory
+chr7:75772376-75772683:+:AluSx1	M1_tier4_PLS_pELS_30765	AluSx1	EFO:0002791	HeLa-S3	True	SC_ATAC	sc_chromatin_accessibility	-2.5927577018737793			5	tail_model_exploratory
+chr7:75772376-75772683:+:AluSx1	M1_tier4_PLS_pELS_30765	AluSx1	EFO:0002791	HeLa-S3	True	SC_GENE_EXPRESSION	sc_gene_expression	-2.8847343921661377		CCL26	322	tail_model_exploratory
+chr7:75772376-75772683:+:AluSx1	M1_tier4_PLS_pELS_30765	AluSx1	EFO:0002791	HeLa-S3	True	RNA_SEQ	gene_expression	-2.8472397327423096		CCL26	230	tail_model_exploratory
+chr7:75772376-75772683:+:AluSx1	M1_tier4_PLS_pELS_30765	AluSx1	EFO:0002791	HeLa-S3	True	CAGE	tss_promoter	-3.0768697261810303			4	tail_model_exploratory
+chr7:75772376-75772683:+:AluSx1	M1_tier4_PLS_pELS_30765	AluSx1	EFO:0002791	HeLa-S3	True	ATAC	chromatin_accessibility	-2.8021836280822754			2	tail_model_exploratory
+chr7:75772376-75772683:+:AluSx1	M1_tier4_PLS_pELS_30765	AluSx1	EFO:0002791	HeLa-S3	True	DNASE	chromatin_accessibility	-4.607306957244873			2	tail_model_exploratory
+chr7:75772376-75772683:+:AluSx1	M1_tier4_PLS_pELS_30765	AluSx1	EFO:0002791	HeLa-S3	True	CHIP_TF	tf_binding	-2.9481492042541504		POLR2G	911	tail_model_exploratory
+chr7:75772376-75772683:+:AluSx1	M1_tier4_PLS_pELS_30765	AluSx1	EFO:0002791	HeLa-S3	True	CHIP_HISTONE	histone_marks	-2.95635986328125		H3K27ac	43	tail_model_exploratory
+chr7:75772376-75772683:+:AluSx1	M1_tier4_PLS_pELS_30765	AluSx1	EFO:0002791	HeLa-S3	True	SPLICE_SITES	splicing	0.6963647603988647		CCL26	2	tail_model_exploratory
+chr6:73224492-73224794:+:AluY	M1_tier4_PLS_pELS_26757	AluY	EFO:0002824	HCT116	True	METHYLATION	dna_methylation	2.270585060119629		CpG:73224796	62	tail_model_exploratory
+chr6:73224492-73224794:+:AluY	M1_tier4_PLS_pELS_26757	AluY	EFO:0002824	HCT116	True	SC_ATAC	sc_chromatin_accessibility	-3.8261513710021973			5	tail_model_exploratory
+chr6:73224492-73224794:+:AluY	M1_tier4_PLS_pELS_26757	AluY	EFO:0002824	HCT116	True	SC_GENE_EXPRESSION	sc_gene_expression	-2.4350836277008057		KHDC1L	238	tail_model_exploratory
+chr6:73224492-73224794:+:AluY	M1_tier4_PLS_pELS_26757	AluY	EFO:0002824	HCT116	True	RNA_SEQ	gene_expression	-1.8451528549194336		KHDC1L	175	tail_model_exploratory
+chr6:73224492-73224794:+:AluY	M1_tier4_PLS_pELS_26757	AluY	EFO:0002824	HCT116	True	CAGE	tss_promoter	-2.4221177101135254			4	tail_model_exploratory
+chr6:73224492-73224794:+:AluY	M1_tier4_PLS_pELS_26757	AluY	EFO:0002824	HCT116	True	ATAC	chromatin_accessibility	-4.199528217315674			2	tail_model_exploratory
+chr6:73224492-73224794:+:AluY	M1_tier4_PLS_pELS_26757	AluY	EFO:0002824	HCT116	True	DNASE	chromatin_accessibility	-4.222875595092773			2	tail_model_exploratory
+chr6:73224492-73224794:+:AluY	M1_tier4_PLS_pELS_26757	AluY	EFO:0002824	HCT116	True	CHIP_TF	tf_binding	-2.9306716918945312		FOSL2	911	tail_model_exploratory
+chr6:73224492-73224794:+:AluY	M1_tier4_PLS_pELS_26757	AluY	EFO:0002824	HCT116	True	CHIP_HISTONE	histone_marks	-3.1854934692382812		H3K4me2	43	tail_model_exploratory
+chr6:73224492-73224794:+:AluY	M1_tier4_PLS_pELS_26757	AluY	EFO:0002824	HCT116	True	SPLICE_SITES	splicing	0.41164329648017883		ENSG00000243501	4	tail_model_exploratory
+chr7:145784670-145784929:+:AluY	M3_tier2_other_cCRE_prom_328351	AluY	EFO:0002067	K562	True	METHYLATION	dna_methylation	0.7977070808410645		CpG:145785170	36	tail_model_exploratory
+chr7:145784670-145784929:+:AluY	M3_tier2_other_cCRE_prom_328351	AluY	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-2.060380458831787			5	tail_model_exploratory
+chr7:145784670-145784929:+:AluY	M3_tier2_other_cCRE_prom_328351	AluY	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.7461068630218506		ENSG00000280144	35	tail_model_exploratory
+chr7:145784670-145784929:+:AluY	M3_tier2_other_cCRE_prom_328351	AluY	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-0.8188047409057617		ENSG00000280144	30	tail_model_exploratory
+chr7:145784670-145784929:+:AluY	M3_tier2_other_cCRE_prom_328351	AluY	EFO:0002067	K562	True	CAGE	tss_promoter	1.727766752243042			4	tail_model_exploratory
+chr7:145784670-145784929:+:AluY	M3_tier2_other_cCRE_prom_328351	AluY	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-1.4213471412658691			2	tail_model_exploratory
+chr7:145784670-145784929:+:AluY	M3_tier2_other_cCRE_prom_328351	AluY	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-0.5017638206481934			2	tail_model_exploratory
+chr7:145784670-145784929:+:AluY	M3_tier2_other_cCRE_prom_328351	AluY	EFO:0002067	K562	True	CHIP_TF	tf_binding	2.11434268951416		USF1	911	tail_model_exploratory
+chr7:145784670-145784929:+:AluY	M3_tier2_other_cCRE_prom_328351	AluY	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-1.7171688079833984		H3K27ac	43	tail_model_exploratory
+chr2:174032365-174032656:-:AluSx3	M3_tier2_other_cCRE_prom_260288	AluSx3	UBERON:0013756	venous blood	False	METHYLATION	dna_methylation	1.8295800685882568		CpG:174032355	30	tail_model_exploratory
+chr2:174032365-174032656:-:AluSx3	M3_tier2_other_cCRE_prom_260288	AluSx3	UBERON:0013756	venous blood	False	SC_ATAC	sc_chromatin_accessibility	-1.6154570579528809			5	tail_model_exploratory
+chr2:174032365-174032656:-:AluSx3	M3_tier2_other_cCRE_prom_260288	AluSx3	UBERON:0013756	venous blood	False	SC_GENE_EXPRESSION	sc_gene_expression	-0.6506576538085938		LINC01960	175	tail_model_exploratory
+chr2:174032365-174032656:-:AluSx3	M3_tier2_other_cCRE_prom_260288	AluSx3	UBERON:0013756	venous blood	False	RNA_SEQ	gene_expression	-0.7280659675598145		ENSG00000273258	130	tail_model_exploratory
+chr2:174032365-174032656:-:AluSx3	M3_tier2_other_cCRE_prom_260288	AluSx3	UBERON:0013756	venous blood	False	CAGE	tss_promoter	-2.2824203968048096			4	tail_model_exploratory
+chr2:174032365-174032656:-:AluSx3	M3_tier2_other_cCRE_prom_260288	AluSx3	UBERON:0013756	venous blood	False	ATAC	chromatin_accessibility	-1.9807920455932617			2	tail_model_exploratory
+chr2:174032365-174032656:-:AluSx3	M3_tier2_other_cCRE_prom_260288	AluSx3	UBERON:0013756	venous blood	False	DNASE	chromatin_accessibility	-1.9565057754516602			2	tail_model_exploratory
+chr2:174032365-174032656:-:AluSx3	M3_tier2_other_cCRE_prom_260288	AluSx3	UBERON:0013756	venous blood	False	CHIP_TF	tf_binding	-1.771413803100586		POLR2G	911	tail_model_exploratory
+chr2:174032365-174032656:-:AluSx3	M3_tier2_other_cCRE_prom_260288	AluSx3	UBERON:0013756	venous blood	False	CHIP_HISTONE	histone_marks	-2.2023725509643555		H3K27ac	43	tail_model_exploratory
+chr1:26315648-26315950:-:AluSq2	M1_tier4_PLS_pELS_1589	AluSq2	EFO:0002322	RPMI8226	False	METHYLATION	dna_methylation	-1.0448620319366455		CpG:26316214	24	tail_model_exploratory
+chr1:26315648-26315950:-:AluSq2	M1_tier4_PLS_pELS_1589	AluSq2	EFO:0002322	RPMI8226	False	SC_ATAC	sc_chromatin_accessibility	-2.198678493499756			5	tail_model_exploratory
+chr1:26315648-26315950:-:AluSq2	M1_tier4_PLS_pELS_1589	AluSq2	EFO:0002322	RPMI8226	False	SC_GENE_EXPRESSION	sc_gene_expression	-1.095157504081726		CD52	420	tail_model_exploratory
+chr1:26315648-26315950:-:AluSq2	M1_tier4_PLS_pELS_1589	AluSq2	EFO:0002322	RPMI8226	False	RNA_SEQ	gene_expression	-1.0682389736175537		CD52	305	tail_model_exploratory
+chr1:26315648-26315950:-:AluSq2	M1_tier4_PLS_pELS_1589	AluSq2	EFO:0002322	RPMI8226	False	CAGE	tss_promoter	-0.2983611822128296			4	tail_model_exploratory
+chr1:26315648-26315950:-:AluSq2	M1_tier4_PLS_pELS_1589	AluSq2	EFO:0002322	RPMI8226	False	ATAC	chromatin_accessibility	-2.553346633911133			2	tail_model_exploratory
+chr1:26315648-26315950:-:AluSq2	M1_tier4_PLS_pELS_1589	AluSq2	EFO:0002322	RPMI8226	False	DNASE	chromatin_accessibility	-3.2524099349975586			2	tail_model_exploratory
+chr1:26315648-26315950:-:AluSq2	M1_tier4_PLS_pELS_1589	AluSq2	EFO:0002322	RPMI8226	False	CHIP_TF	tf_binding	-2.184896945953369		SAP130	911	tail_model_exploratory
+chr1:26315648-26315950:-:AluSq2	M1_tier4_PLS_pELS_1589	AluSq2	EFO:0002322	RPMI8226	False	CHIP_HISTONE	histone_marks	-1.813232421875		H3K4me2	43	tail_model_exploratory
+chr1:26315648-26315950:-:AluSq2	M1_tier4_PLS_pELS_1589	AluSq2	EFO:0002322	RPMI8226	False	SPLICE_SITES	splicing	0.00813276693224907		UBXN11	2	tail_model_exploratory
+chr12:15348476-15348800:+:AluYe5	M2_tier3_CTCF_exon_UTR_12298	AluYe5	EFO:0002067	K562	True	METHYLATION	dna_methylation	0.7867376804351807		CpG:15348402	8	tail_model_exploratory
+chr12:15348476-15348800:+:AluYe5	M2_tier3_CTCF_exon_UTR_12298	AluYe5	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-3.771686553955078			5	tail_model_exploratory
+chr12:15348476-15348800:+:AluYe5	M2_tier3_CTCF_exon_UTR_12298	AluYe5	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-1.6097499132156372		RERG	126	tail_model_exploratory
+chr12:15348476-15348800:+:AluYe5	M2_tier3_CTCF_exon_UTR_12298	AluYe5	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-1.9808757305145264		RERG	90	tail_model_exploratory
+chr12:15348476-15348800:+:AluYe5	M2_tier3_CTCF_exon_UTR_12298	AluYe5	EFO:0002067	K562	True	CAGE	tss_promoter	-2.1136860847473145			4	tail_model_exploratory
+chr12:15348476-15348800:+:AluYe5	M2_tier3_CTCF_exon_UTR_12298	AluYe5	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-2.649618625640869			2	tail_model_exploratory
+chr12:15348476-15348800:+:AluYe5	M2_tier3_CTCF_exon_UTR_12298	AluYe5	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-3.0680184364318848			2	tail_model_exploratory
+chr12:15348476-15348800:+:AluYe5	M2_tier3_CTCF_exon_UTR_12298	AluYe5	EFO:0002067	K562	True	CHIP_TF	tf_binding	-3.288607597351074		RBFOX2	911	tail_model_exploratory
+chr12:15348476-15348800:+:AluYe5	M2_tier3_CTCF_exon_UTR_12298	AluYe5	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-3.9592103958129883		H3K4me3	43	tail_model_exploratory
+chr12:15348476-15348800:+:AluYe5	M2_tier3_CTCF_exon_UTR_12298	AluYe5	EFO:0002067	K562	True	SPLICE_SITES	splicing	0.5556214451789856		RERG	4	tail_model_exploratory
+chr21:22190554-22190821:+:AluY	M3_tier2_other_cCRE_prom_281892	AluY	EFO:0002067	K562	True	METHYLATION	dna_methylation	-0.6665520668029785		CpG:22191007	12	tail_model_exploratory
+chr21:22190554-22190821:+:AluY	M3_tier2_other_cCRE_prom_281892	AluY	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-3.852081298828125			5	tail_model_exploratory
+chr21:22190554-22190821:+:AluY	M3_tier2_other_cCRE_prom_281892	AluY	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-4.46636962890625		ENSG00000231136	77	tail_model_exploratory
+chr21:22190554-22190821:+:AluY	M3_tier2_other_cCRE_prom_281892	AluY	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-4.197320461273193		ENSG00000231136	60	tail_model_exploratory
+chr21:22190554-22190821:+:AluY	M3_tier2_other_cCRE_prom_281892	AluY	EFO:0002067	K562	True	CAGE	tss_promoter	-3.053307056427002			4	tail_model_exploratory
+chr21:22190554-22190821:+:AluY	M3_tier2_other_cCRE_prom_281892	AluY	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-3.4354605674743652			2	tail_model_exploratory
+chr21:22190554-22190821:+:AluY	M3_tier2_other_cCRE_prom_281892	AluY	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-2.489260196685791			2	tail_model_exploratory
+chr21:22190554-22190821:+:AluY	M3_tier2_other_cCRE_prom_281892	AluY	EFO:0002067	K562	True	CHIP_TF	tf_binding	-4.992934703826904		POLR2G	911	tail_model_exploratory
+chr21:22190554-22190821:+:AluY	M3_tier2_other_cCRE_prom_281892	AluY	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-4.447975158691406		H3K4me3	43	tail_model_exploratory
+chr15:95638216-95638514:-:AluYm1	M1_tier4_PLS_pELS_1880	AluYm1	EFO:0002067	K562	True	METHYLATION	dna_methylation	1.474733829498291		CpG:95638129	12	tail_model_exploratory
+chr15:95638216-95638514:-:AluYm1	M1_tier4_PLS_pELS_1880	AluYm1	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-3.5828423500061035			5	tail_model_exploratory
+chr15:95638216-95638514:-:AluYm1	M1_tier4_PLS_pELS_1880	AluYm1	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-5.608005046844482		ENSG00000275016	84	tail_model_exploratory
+chr15:95638216-95638514:-:AluYm1	M1_tier4_PLS_pELS_1880	AluYm1	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-4.879945278167725		ENSG00000275016	75	tail_model_exploratory
+chr15:95638216-95638514:-:AluYm1	M1_tier4_PLS_pELS_1880	AluYm1	EFO:0002067	K562	True	CAGE	tss_promoter	-2.367750883102417			4	tail_model_exploratory
+chr15:95638216-95638514:-:AluYm1	M1_tier4_PLS_pELS_1880	AluYm1	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-2.475412368774414			2	tail_model_exploratory
+chr15:95638216-95638514:-:AluYm1	M1_tier4_PLS_pELS_1880	AluYm1	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-2.1792383193969727			2	tail_model_exploratory
+chr15:95638216-95638514:-:AluYm1	M1_tier4_PLS_pELS_1880	AluYm1	EFO:0002067	K562	True	CHIP_TF	tf_binding	-4.572586536407471		POLR2G	911	tail_model_exploratory
+chr15:95638216-95638514:-:AluYm1	M1_tier4_PLS_pELS_1880	AluYm1	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-4.924154281616211		H3K4me3	43	tail_model_exploratory
+chr12:68676330-68676634:+:AluJb	M3_tier2_other_cCRE_prom_331164	AluJb	EFO:0007748	EH	False	METHYLATION	dna_methylation	1.280385971069336		CpG:68676290	26	tail_model_exploratory
+chr12:68676330-68676634:+:AluJb	M3_tier2_other_cCRE_prom_331164	AluJb	EFO:0007748	EH	False	SC_ATAC	sc_chromatin_accessibility	-1.971086025238037			5	tail_model_exploratory
+chr12:68676330-68676634:+:AluJb	M3_tier2_other_cCRE_prom_331164	AluJb	EFO:0007748	EH	False	SC_GENE_EXPRESSION	sc_gene_expression	0.13513028621673584		NUP107-DT	217	tail_model_exploratory
+chr12:68676330-68676634:+:AluJb	M3_tier2_other_cCRE_prom_331164	AluJb	EFO:0007748	EH	False	RNA_SEQ	gene_expression	-0.04089641571044922		NUP107-DT	155	tail_model_exploratory
+chr12:68676330-68676634:+:AluJb	M3_tier2_other_cCRE_prom_331164	AluJb	EFO:0007748	EH	False	CAGE	tss_promoter	-0.19167712330818176			4	tail_model_exploratory
+chr12:68676330-68676634:+:AluJb	M3_tier2_other_cCRE_prom_331164	AluJb	EFO:0007748	EH	False	ATAC	chromatin_accessibility	-2.546630859375			2	tail_model_exploratory
+chr12:68676330-68676634:+:AluJb	M3_tier2_other_cCRE_prom_331164	AluJb	EFO:0007748	EH	False	DNASE	chromatin_accessibility	-5.149318695068359			2	tail_model_exploratory
+chr12:68676330-68676634:+:AluJb	M3_tier2_other_cCRE_prom_331164	AluJb	EFO:0007748	EH	False	CHIP_TF	tf_binding	-2.9185757637023926		FOSL2	911	tail_model_exploratory
+chr12:68676330-68676634:+:AluJb	M3_tier2_other_cCRE_prom_331164	AluJb	EFO:0007748	EH	False	CHIP_HISTONE	histone_marks	-2.0515193939208984		H3K4me3	43	tail_model_exploratory
+chr8:126292632-126292914:+:AluY	M1_tier4_PLS_pELS_65	AluY	EFO:0002067	K562	True	METHYLATION	dna_methylation	-1.9329454898834229		CpG:126293210	20	tail_model_exploratory
+chr8:126292632-126292914:+:AluY	M1_tier4_PLS_pELS_65	AluY	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-4.523427486419678			5	tail_model_exploratory
+chr8:126292632-126292914:+:AluY	M1_tier4_PLS_pELS_65	AluY	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-5.156649589538574		LINC00861	112	tail_model_exploratory
+chr8:126292632-126292914:+:AluY	M1_tier4_PLS_pELS_65	AluY	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-3.7798430919647217		ENSG00000253841	85	tail_model_exploratory
+chr8:126292632-126292914:+:AluY	M1_tier4_PLS_pELS_65	AluY	EFO:0002067	K562	True	CAGE	tss_promoter	-2.755098581314087			4	tail_model_exploratory
+chr8:126292632-126292914:+:AluY	M1_tier4_PLS_pELS_65	AluY	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-4.2569122314453125			2	tail_model_exploratory
+chr8:126292632-126292914:+:AluY	M1_tier4_PLS_pELS_65	AluY	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-3.324890613555908			2	tail_model_exploratory
+chr8:126292632-126292914:+:AluY	M1_tier4_PLS_pELS_65	AluY	EFO:0002067	K562	True	CHIP_TF	tf_binding	-5.34560489654541		POLR2G	911	tail_model_exploratory
+chr8:126292632-126292914:+:AluY	M1_tier4_PLS_pELS_65	AluY	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-4.991082191467285		H3K4me3	43	tail_model_exploratory
+chr14:63101880-63102189:+:AluY	M1_tier4_PLS_pELS_23930	AluY	EFO:0002067	K562	True	METHYLATION	dna_methylation	-1.0968225002288818		CpG:63102347	18	tail_model_exploratory
+chr14:63101880-63102189:+:AluY	M1_tier4_PLS_pELS_23930	AluY	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-4.075348377227783			5	tail_model_exploratory
+chr14:63101880-63102189:+:AluY	M1_tier4_PLS_pELS_23930	AluY	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-5.330265998840332		KCNH5	112	tail_model_exploratory
+chr14:63101880-63102189:+:AluY	M1_tier4_PLS_pELS_23930	AluY	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-3.8308568000793457		KCNH5	80	tail_model_exploratory
+chr14:63101880-63102189:+:AluY	M1_tier4_PLS_pELS_23930	AluY	EFO:0002067	K562	True	CAGE	tss_promoter	-3.3173372745513916			4	tail_model_exploratory
+chr14:63101880-63102189:+:AluY	M1_tier4_PLS_pELS_23930	AluY	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-3.150279998779297			2	tail_model_exploratory
+chr14:63101880-63102189:+:AluY	M1_tier4_PLS_pELS_23930	AluY	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-3.0612282752990723			2	tail_model_exploratory
+chr14:63101880-63102189:+:AluY	M1_tier4_PLS_pELS_23930	AluY	EFO:0002067	K562	True	CHIP_TF	tf_binding	-4.954920768737793		POLR2G	911	tail_model_exploratory
+chr14:63101880-63102189:+:AluY	M1_tier4_PLS_pELS_23930	AluY	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-4.752483367919922		H3K4me3	43	tail_model_exploratory
+chr14:63101880-63102189:+:AluY	M1_tier4_PLS_pELS_23930	AluY	EFO:0002067	K562	True	SPLICE_SITES	splicing	0.9290300011634827		KCNH5	2	tail_model_exploratory
+chr11:112173262-112173417:+:AluJr	M1_tier4_PLS_pELS_20486	AluJr	UBERON:0002046	thyroid gland	True	METHYLATION	dna_methylation	0.973828911781311		CpG:112173502	22	tail_model_exploratory
+chr11:112173262-112173417:+:AluJr	M1_tier4_PLS_pELS_20486	AluJr	UBERON:0002046	thyroid gland	True	SC_ATAC	sc_chromatin_accessibility	-3.764505386352539			5	tail_model_exploratory
+chr11:112173262-112173417:+:AluJr	M1_tier4_PLS_pELS_20486	AluJr	UBERON:0002046	thyroid gland	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.2846692204475403		BCO2	336	tail_model_exploratory
+chr11:112173262-112173417:+:AluJr	M1_tier4_PLS_pELS_20486	AluJr	UBERON:0002046	thyroid gland	True	RNA_SEQ	gene_expression	-0.2061767578125		BCO2	240	tail_model_exploratory
+chr11:112173262-112173417:+:AluJr	M1_tier4_PLS_pELS_20486	AluJr	UBERON:0002046	thyroid gland	True	CAGE	tss_promoter	-0.2971647083759308			4	tail_model_exploratory
+chr11:112173262-112173417:+:AluJr	M1_tier4_PLS_pELS_20486	AluJr	UBERON:0002046	thyroid gland	True	ATAC	chromatin_accessibility	-4.099889755249023			2	tail_model_exploratory
+chr11:112173262-112173417:+:AluJr	M1_tier4_PLS_pELS_20486	AluJr	UBERON:0002046	thyroid gland	True	DNASE	chromatin_accessibility	-5.959290504455566			2	tail_model_exploratory
+chr11:112173262-112173417:+:AluJr	M1_tier4_PLS_pELS_20486	AluJr	UBERON:0002046	thyroid gland	True	CHIP_TF	tf_binding	-2.5842552185058594		POLR2AphosphoS5	911	tail_model_exploratory
+chr11:112173262-112173417:+:AluJr	M1_tier4_PLS_pELS_20486	AluJr	UBERON:0002046	thyroid gland	True	CHIP_HISTONE	histone_marks	-2.0315656661987305		H3K27ac	43	tail_model_exploratory
+chr11:112173262-112173417:+:AluJr	M1_tier4_PLS_pELS_20486	AluJr	UBERON:0002046	thyroid gland	True	SPLICE_SITES	splicing	0.1217162013053894		ENSG00000255292	2	tail_model_exploratory
+chr22:21555962-21556247:+:AluJb	M1_tier4_PLS_pELS_36008	AluJb	EFO:0007748	EH	True	METHYLATION	dna_methylation	2.4430341720581055		CpG:21556262	42	tail_model_exploratory
+chr22:21555962-21556247:+:AluJb	M1_tier4_PLS_pELS_36008	AluJb	EFO:0007748	EH	True	SC_ATAC	sc_chromatin_accessibility	-4.4604105949401855			5	tail_model_exploratory
+chr22:21555962-21556247:+:AluJb	M1_tier4_PLS_pELS_36008	AluJb	EFO:0007748	EH	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.31976842880249023		Metazoa_SRP	560	tail_model_exploratory
+chr22:21555962-21556247:+:AluJb	M1_tier4_PLS_pELS_36008	AluJb	EFO:0007748	EH	True	RNA_SEQ	gene_expression	-0.11037397384643555		RIMBP3C	410	tail_model_exploratory
+chr22:21555962-21556247:+:AluJb	M1_tier4_PLS_pELS_36008	AluJb	EFO:0007748	EH	True	CAGE	tss_promoter	-0.3251934349536896			4	tail_model_exploratory
+chr22:21555962-21556247:+:AluJb	M1_tier4_PLS_pELS_36008	AluJb	EFO:0007748	EH	True	ATAC	chromatin_accessibility	-4.387805938720703			2	tail_model_exploratory
+chr22:21555962-21556247:+:AluJb	M1_tier4_PLS_pELS_36008	AluJb	EFO:0007748	EH	True	DNASE	chromatin_accessibility	-8.538126945495605			2	tail_model_exploratory
+chr22:21555962-21556247:+:AluJb	M1_tier4_PLS_pELS_36008	AluJb	EFO:0007748	EH	True	CHIP_TF	tf_binding	-2.520444869995117		ZNF687	911	tail_model_exploratory
+chr22:21555962-21556247:+:AluJb	M1_tier4_PLS_pELS_36008	AluJb	EFO:0007748	EH	True	CHIP_HISTONE	histone_marks	-3.306218147277832		H3K27ac	43	tail_model_exploratory
+chr22:21555962-21556247:+:AluJb	M1_tier4_PLS_pELS_36008	AluJb	EFO:0007748	EH	True	SPLICE_SITES	splicing	0.006062924861907959		UBE2L3	2	tail_model_exploratory
+chr2:184204273-184204571:-:AluY	M1_tier4_PLS_pELS_31994	AluY	EFO:0002067	K562	True	METHYLATION	dna_methylation	-0.4929230213165283		CpG:184203994	6	tail_model_exploratory
+chr2:184204273-184204571:-:AluY	M1_tier4_PLS_pELS_31994	AluY	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-4.2003397941589355			5	tail_model_exploratory
+chr2:184204273-184204571:-:AluY	M1_tier4_PLS_pELS_31994	AluY	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	-4.623263359069824		ENSG00000286980	49	tail_model_exploratory
+chr2:184204273-184204571:-:AluY	M1_tier4_PLS_pELS_31994	AluY	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-3.3146321773529053		ENSG00000286980	40	tail_model_exploratory
+chr2:184204273-184204571:-:AluY	M1_tier4_PLS_pELS_31994	AluY	EFO:0002067	K562	True	CAGE	tss_promoter	-1.9329911470413208			4	tail_model_exploratory
+chr2:184204273-184204571:-:AluY	M1_tier4_PLS_pELS_31994	AluY	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-3.2839744091033936			2	tail_model_exploratory
+chr2:184204273-184204571:-:AluY	M1_tier4_PLS_pELS_31994	AluY	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-4.089569091796875			2	tail_model_exploratory
+chr2:184204273-184204571:-:AluY	M1_tier4_PLS_pELS_31994	AluY	EFO:0002067	K562	True	CHIP_TF	tf_binding	-4.136874198913574		POLR2G	911	tail_model_exploratory
+chr2:184204273-184204571:-:AluY	M1_tier4_PLS_pELS_31994	AluY	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-3.957548141479492		H3K4me3	43	tail_model_exploratory
+chr1:193111722-193112014:-:AluJo	M3_tier2_other_cCRE_prom_97955	AluJo	EFO:0001200	MCF 10A	True	METHYLATION	dna_methylation	1.7697510719299316		CpG:193111652	10	tail_model_exploratory
+chr1:193111722-193112014:-:AluJo	M3_tier2_other_cCRE_prom_97955	AluJo	EFO:0001200	MCF 10A	True	SC_ATAC	sc_chromatin_accessibility	-2.824059009552002			5	tail_model_exploratory
+chr1:193111722-193112014:-:AluJo	M3_tier2_other_cCRE_prom_97955	AluJo	EFO:0001200	MCF 10A	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.1063699722290039		GLRX2	147	tail_model_exploratory
+chr1:193111722-193112014:-:AluJo	M3_tier2_other_cCRE_prom_97955	AluJo	EFO:0001200	MCF 10A	True	RNA_SEQ	gene_expression	-0.14668774604797363		GLRX2	110	tail_model_exploratory
+chr1:193111722-193112014:-:AluJo	M3_tier2_other_cCRE_prom_97955	AluJo	EFO:0001200	MCF 10A	True	CAGE	tss_promoter	-0.22867104411125183			4	tail_model_exploratory
+chr1:193111722-193112014:-:AluJo	M3_tier2_other_cCRE_prom_97955	AluJo	EFO:0001200	MCF 10A	True	ATAC	chromatin_accessibility	-3.189866304397583			2	tail_model_exploratory
+chr1:193111722-193112014:-:AluJo	M3_tier2_other_cCRE_prom_97955	AluJo	EFO:0001200	MCF 10A	True	DNASE	chromatin_accessibility	-4.552650451660156			2	tail_model_exploratory
+chr1:193111722-193112014:-:AluJo	M3_tier2_other_cCRE_prom_97955	AluJo	EFO:0001200	MCF 10A	True	CHIP_TF	tf_binding	-3.130324363708496		CEBPB	911	tail_model_exploratory
+chr1:193111722-193112014:-:AluJo	M3_tier2_other_cCRE_prom_97955	AluJo	EFO:0001200	MCF 10A	True	CHIP_HISTONE	histone_marks	-2.38846492767334		H3K27ac	43	tail_model_exploratory
+chrX:71218601-71218900:+:AluY	M1_tier4_PLS_pELS_40646	AluY	EFO:0002067	K562	True	METHYLATION	dna_methylation	-1.650008201599121		CpG:71218088	24	tail_model_exploratory
+chrX:71218601-71218900:+:AluY	M1_tier4_PLS_pELS_40646	AluY	EFO:0002067	K562	True	SC_ATAC	sc_chromatin_accessibility	-2.276392936706543			5	tail_model_exploratory
+chrX:71218601-71218900:+:AluY	M1_tier4_PLS_pELS_40646	AluY	EFO:0002067	K562	True	SC_GENE_EXPRESSION	sc_gene_expression	0.354353666305542		GJB1	294	tail_model_exploratory
+chrX:71218601-71218900:+:AluY	M1_tier4_PLS_pELS_40646	AluY	EFO:0002067	K562	True	RNA_SEQ	gene_expression	-0.03833770751953125		GJB1	215	tail_model_exploratory
+chrX:71218601-71218900:+:AluY	M1_tier4_PLS_pELS_40646	AluY	EFO:0002067	K562	True	CAGE	tss_promoter	-0.2299642264842987			4	tail_model_exploratory
+chrX:71218601-71218900:+:AluY	M1_tier4_PLS_pELS_40646	AluY	EFO:0002067	K562	True	ATAC	chromatin_accessibility	-2.083183765411377			2	tail_model_exploratory
+chrX:71218601-71218900:+:AluY	M1_tier4_PLS_pELS_40646	AluY	EFO:0002067	K562	True	DNASE	chromatin_accessibility	-2.911707878112793			2	tail_model_exploratory
+chrX:71218601-71218900:+:AluY	M1_tier4_PLS_pELS_40646	AluY	EFO:0002067	K562	True	CHIP_TF	tf_binding	-2.6147384643554688		ZNF335	911	tail_model_exploratory
+chrX:71218601-71218900:+:AluY	M1_tier4_PLS_pELS_40646	AluY	EFO:0002067	K562	True	CHIP_HISTONE	histone_marks	-2.6321725845336914		H3K4me2	43	tail_model_exploratory
+chrX:71218601-71218900:+:AluY	M1_tier4_PLS_pELS_40646	AluY	EFO:0002067	K562	True	SPLICE_SITES	splicing	1.924411117215641e-05		GJB1	2	tail_model_exploratory
+chr12:31078689-31078986:-:AluY	M1_tier4_PLS_pELS_3620	AluY	EFO:0002150	Caki2	True	METHYLATION	dna_methylation	2.6270151138305664		CpG:31079065	24	tail_model_exploratory
+chr12:31078689-31078986:-:AluY	M1_tier4_PLS_pELS_3620	AluY	EFO:0002150	Caki2	True	SC_ATAC	sc_chromatin_accessibility	-4.732866287231445			5	tail_model_exploratory
+chr12:31078689-31078986:-:AluY	M1_tier4_PLS_pELS_3620	AluY	EFO:0002150	Caki2	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.29858386516571045		ENSG00000291250	266	tail_model_exploratory
+chr12:31078689-31078986:-:AluY	M1_tier4_PLS_pELS_3620	AluY	EFO:0002150	Caki2	True	RNA_SEQ	gene_expression	-0.2805461883544922		DDX11	190	tail_model_exploratory
+chr12:31078689-31078986:-:AluY	M1_tier4_PLS_pELS_3620	AluY	EFO:0002150	Caki2	True	CAGE	tss_promoter	-0.6413006782531738			4	tail_model_exploratory
+chr12:31078689-31078986:-:AluY	M1_tier4_PLS_pELS_3620	AluY	EFO:0002150	Caki2	True	ATAC	chromatin_accessibility	-4.554750442504883			2	tail_model_exploratory
+chr12:31078689-31078986:-:AluY	M1_tier4_PLS_pELS_3620	AluY	EFO:0002150	Caki2	True	DNASE	chromatin_accessibility	-6.94235897064209			2	tail_model_exploratory
+chr12:31078689-31078986:-:AluY	M1_tier4_PLS_pELS_3620	AluY	EFO:0002150	Caki2	True	CHIP_TF	tf_binding	-3.5770339965820312		SAP130	911	tail_model_exploratory
+chr12:31078689-31078986:-:AluY	M1_tier4_PLS_pELS_3620	AluY	EFO:0002150	Caki2	True	CHIP_HISTONE	histone_marks	-4.035163879394531		H3K27ac	43	tail_model_exploratory
+chr12:31078689-31078986:-:AluY	M1_tier4_PLS_pELS_3620	AluY	EFO:0002150	Caki2	True	SPLICE_SITES	splicing	0.08183461427688599		DDX11	2	tail_model_exploratory
+chr9:105711919-105712214:-:AluSz	M1_tier4_PLS_pELS_7927	AluSz	UBERON:0001134	skeletal muscle tissue	True	METHYLATION	dna_methylation	1.8655835390090942		CpG:105711751	20	tail_model_exploratory
+chr9:105711919-105712214:-:AluSz	M1_tier4_PLS_pELS_7927	AluSz	UBERON:0001134	skeletal muscle tissue	True	SC_ATAC	sc_chromatin_accessibility	-2.3820786476135254			5	tail_model_exploratory
+chr9:105711919-105712214:-:AluSz	M1_tier4_PLS_pELS_7927	AluSz	UBERON:0001134	skeletal muscle tissue	True	SC_GENE_EXPRESSION	sc_gene_expression	-2.9064126014709473		ENSG00000228366	98	tail_model_exploratory
+chr9:105711919-105712214:-:AluSz	M1_tier4_PLS_pELS_7927	AluSz	UBERON:0001134	skeletal muscle tissue	True	RNA_SEQ	gene_expression	-3.1477162837982178		ENSG00000228366	75	tail_model_exploratory
+chr9:105711919-105712214:-:AluSz	M1_tier4_PLS_pELS_7927	AluSz	UBERON:0001134	skeletal muscle tissue	True	CAGE	tss_promoter	-3.2438368797302246			4	tail_model_exploratory
+chr9:105711919-105712214:-:AluSz	M1_tier4_PLS_pELS_7927	AluSz	UBERON:0001134	skeletal muscle tissue	True	ATAC	chromatin_accessibility	-2.3315930366516113			2	tail_model_exploratory
+chr9:105711919-105712214:-:AluSz	M1_tier4_PLS_pELS_7927	AluSz	UBERON:0001134	skeletal muscle tissue	True	DNASE	chromatin_accessibility	-3.3950552940368652			2	tail_model_exploratory
+chr9:105711919-105712214:-:AluSz	M1_tier4_PLS_pELS_7927	AluSz	UBERON:0001134	skeletal muscle tissue	True	CHIP_TF	tf_binding	-2.359027862548828		ZNF687	911	tail_model_exploratory
+chr9:105711919-105712214:-:AluSz	M1_tier4_PLS_pELS_7927	AluSz	UBERON:0001134	skeletal muscle tissue	True	CHIP_HISTONE	histone_marks	-4.026581764221191		H3K27ac	43	tail_model_exploratory
+chr9:105711919-105712214:-:AluSz	M1_tier4_PLS_pELS_7927	AluSz	UBERON:0001134	skeletal muscle tissue	True	SPLICE_SITES	splicing	0.07563014328479767		TMEM38B	2	tail_model_exploratory
+chr10:114879692-114879957:-:AluJb	M3_tier2_other_cCRE_prom_405235	AluJb	EFO:0002234	MG63	True	METHYLATION	dna_methylation	1.7584936618804932		CpG:114879678	18	tail_model_exploratory
+chr10:114879692-114879957:-:AluJb	M3_tier2_other_cCRE_prom_405235	AluJb	EFO:0002234	MG63	True	SC_ATAC	sc_chromatin_accessibility	-1.5554895401000977			5	tail_model_exploratory
+chr10:114879692-114879957:-:AluJb	M3_tier2_other_cCRE_prom_405235	AluJb	EFO:0002234	MG63	True	SC_GENE_EXPRESSION	sc_gene_expression	0.04474472999572754		ENSG00000285582	91	tail_model_exploratory
+chr10:114879692-114879957:-:AluJb	M3_tier2_other_cCRE_prom_405235	AluJb	EFO:0002234	MG63	True	RNA_SEQ	gene_expression	0.19508838653564453		ATRNL1	75	tail_model_exploratory
+chr10:114879692-114879957:-:AluJb	M3_tier2_other_cCRE_prom_405235	AluJb	EFO:0002234	MG63	True	CAGE	tss_promoter	-0.04394606500864029			4	tail_model_exploratory
+chr10:114879692-114879957:-:AluJb	M3_tier2_other_cCRE_prom_405235	AluJb	EFO:0002234	MG63	True	ATAC	chromatin_accessibility	-2.086939573287964			2	tail_model_exploratory
+chr10:114879692-114879957:-:AluJb	M3_tier2_other_cCRE_prom_405235	AluJb	EFO:0002234	MG63	True	DNASE	chromatin_accessibility	-3.8770840167999268			2	tail_model_exploratory
+chr10:114879692-114879957:-:AluJb	M3_tier2_other_cCRE_prom_405235	AluJb	EFO:0002234	MG63	True	CHIP_TF	tf_binding	-3.8603601455688477		CTCF	911	tail_model_exploratory
+chr10:114879692-114879957:-:AluJb	M3_tier2_other_cCRE_prom_405235	AluJb	EFO:0002234	MG63	True	CHIP_HISTONE	histone_marks	-1.187896728515625		H3K4me2	43	tail_model_exploratory
+chr10:114879692-114879957:-:AluJb	M3_tier2_other_cCRE_prom_405235	AluJb	EFO:0002234	MG63	True	SPLICE_SITES	splicing	0.0026237964630126953		FHIP2A	2	tail_model_exploratory
+chr19:47723682-47723984:-:AluJo	M3_tier2_other_cCRE_prom_90267	AluJo	EFO:0001200	MCF 10A	True	METHYLATION	dna_methylation	2.7322535514831543		CpG:47723633	34	tail_model_exploratory
+chr19:47723682-47723984:-:AluJo	M3_tier2_other_cCRE_prom_90267	AluJo	EFO:0001200	MCF 10A	True	SC_ATAC	sc_chromatin_accessibility	-2.4617152214050293			5	tail_model_exploratory
+chr19:47723682-47723984:-:AluJo	M3_tier2_other_cCRE_prom_90267	AluJo	EFO:0001200	MCF 10A	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.04923820495605469		ENSG00000268746	343	tail_model_exploratory
+chr19:47723682-47723984:-:AluJo	M3_tier2_other_cCRE_prom_90267	AluJo	EFO:0001200	MCF 10A	True	RNA_SEQ	gene_expression	-0.05532550811767578		ENSG00000268746	245	tail_model_exploratory
+chr19:47723682-47723984:-:AluJo	M3_tier2_other_cCRE_prom_90267	AluJo	EFO:0001200	MCF 10A	True	CAGE	tss_promoter	-0.5797547101974487			4	tail_model_exploratory
+chr19:47723682-47723984:-:AluJo	M3_tier2_other_cCRE_prom_90267	AluJo	EFO:0001200	MCF 10A	True	ATAC	chromatin_accessibility	-2.8751444816589355			2	tail_model_exploratory
+chr19:47723682-47723984:-:AluJo	M3_tier2_other_cCRE_prom_90267	AluJo	EFO:0001200	MCF 10A	True	DNASE	chromatin_accessibility	-4.281334400177002			2	tail_model_exploratory
+chr19:47723682-47723984:-:AluJo	M3_tier2_other_cCRE_prom_90267	AluJo	EFO:0001200	MCF 10A	True	CHIP_TF	tf_binding	-2.778738021850586		CEBPB	911	tail_model_exploratory
+chr19:47723682-47723984:-:AluJo	M3_tier2_other_cCRE_prom_90267	AluJo	EFO:0001200	MCF 10A	True	CHIP_HISTONE	histone_marks	-2.1884307861328125		H3K4me2	43	tail_model_exploratory
+chr19:47723682-47723984:-:AluJo	M3_tier2_other_cCRE_prom_90267	AluJo	EFO:0001200	MCF 10A	True	SPLICE_SITES	splicing	0.0018651485443115234		EHD2	2	tail_model_exploratory
+chr22:39437372-39437493:+:AluSx3	M3_tier2_other_cCRE_prom_109455	AluSx3	EFO:0001099	Caco-2	True	METHYLATION	dna_methylation	2.624258041381836		CpG:39437366	38	tail_model_exploratory
+chr22:39437372-39437493:+:AluSx3	M3_tier2_other_cCRE_prom_109455	AluSx3	EFO:0001099	Caco-2	True	SC_ATAC	sc_chromatin_accessibility	-1.5458765029907227			5	tail_model_exploratory
+chr22:39437372-39437493:+:AluSx3	M3_tier2_other_cCRE_prom_109455	AluSx3	EFO:0001099	Caco-2	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.023755550384521484		MGAT3	273	tail_model_exploratory
+chr22:39437372-39437493:+:AluSx3	M3_tier2_other_cCRE_prom_109455	AluSx3	EFO:0001099	Caco-2	True	RNA_SEQ	gene_expression	0.024831295013427734		ENSG00000280216	205	tail_model_exploratory
+chr22:39437372-39437493:+:AluSx3	M3_tier2_other_cCRE_prom_109455	AluSx3	EFO:0001099	Caco-2	True	CAGE	tss_promoter	-0.2089272439479828			4	tail_model_exploratory
+chr22:39437372-39437493:+:AluSx3	M3_tier2_other_cCRE_prom_109455	AluSx3	EFO:0001099	Caco-2	True	ATAC	chromatin_accessibility	-2.111018180847168			2	tail_model_exploratory
+chr22:39437372-39437493:+:AluSx3	M3_tier2_other_cCRE_prom_109455	AluSx3	EFO:0001099	Caco-2	True	DNASE	chromatin_accessibility	-2.6744513511657715			2	tail_model_exploratory
+chr22:39437372-39437493:+:AluSx3	M3_tier2_other_cCRE_prom_109455	AluSx3	EFO:0001099	Caco-2	True	CHIP_TF	tf_binding	-3.577289581298828		CTCF	911	tail_model_exploratory
+chr22:39437372-39437493:+:AluSx3	M3_tier2_other_cCRE_prom_109455	AluSx3	EFO:0001099	Caco-2	True	CHIP_HISTONE	histone_marks	-2.044048309326172		H3K4me2	43	tail_model_exploratory
+chr3:48222784-48223087:-:AluSx	M1_tier4_PLS_pELS_18408	AluSx	EFO:0006711	OCI-LY7	False	METHYLATION	dna_methylation	1.4720308780670166		CpG:48222677	20	tail_model_exploratory
+chr3:48222784-48223087:-:AluSx	M1_tier4_PLS_pELS_18408	AluSx	EFO:0006711	OCI-LY7	False	SC_ATAC	sc_chromatin_accessibility	-3.663512706756592			5	tail_model_exploratory
+chr3:48222784-48223087:-:AluSx	M1_tier4_PLS_pELS_18408	AluSx	EFO:0006711	OCI-LY7	False	SC_GENE_EXPRESSION	sc_gene_expression	-5.830453872680664		CAMP	329	tail_model_exploratory
+chr3:48222784-48223087:-:AluSx	M1_tier4_PLS_pELS_18408	AluSx	EFO:0006711	OCI-LY7	False	RNA_SEQ	gene_expression	-5.925492763519287		CAMP	240	tail_model_exploratory
+chr3:48222784-48223087:-:AluSx	M1_tier4_PLS_pELS_18408	AluSx	EFO:0006711	OCI-LY7	False	CAGE	tss_promoter	-1.5802032947540283			4	tail_model_exploratory
+chr3:48222784-48223087:-:AluSx	M1_tier4_PLS_pELS_18408	AluSx	EFO:0006711	OCI-LY7	False	ATAC	chromatin_accessibility	-4.614363670349121			2	tail_model_exploratory
+chr3:48222784-48223087:-:AluSx	M1_tier4_PLS_pELS_18408	AluSx	EFO:0006711	OCI-LY7	False	DNASE	chromatin_accessibility	-5.257493495941162			2	tail_model_exploratory
+chr3:48222784-48223087:-:AluSx	M1_tier4_PLS_pELS_18408	AluSx	EFO:0006711	OCI-LY7	False	CHIP_TF	tf_binding	-4.899110317230225		POLR2G	911	tail_model_exploratory
+chr3:48222784-48223087:-:AluSx	M1_tier4_PLS_pELS_18408	AluSx	EFO:0006711	OCI-LY7	False	CHIP_HISTONE	histone_marks	-7.0139665603637695		H3K27ac	43	tail_model_exploratory
+chr16:89545835-89546082:-:AluJr	M2_tier3_CTCF_exon_UTR_22316	AluJr	EFO:0001099	Caco-2	True	METHYLATION	dna_methylation	0.6999584436416626		CpG:89546085	56	tail_model_exploratory
+chr16:89545835-89546082:-:AluJr	M2_tier3_CTCF_exon_UTR_22316	AluJr	EFO:0001099	Caco-2	True	SC_ATAC	sc_chromatin_accessibility	-1.5495028495788574			5	tail_model_exploratory
+chr16:89545835-89546082:-:AluJr	M2_tier3_CTCF_exon_UTR_22316	AluJr	EFO:0001099	Caco-2	True	SC_GENE_EXPRESSION	sc_gene_expression	-0.01365971565246582		CPNE7	371	tail_model_exploratory
+chr16:89545835-89546082:-:AluJr	M2_tier3_CTCF_exon_UTR_22316	AluJr	EFO:0001099	Caco-2	True	RNA_SEQ	gene_expression	-0.014254570007324219		CPNE7	265	tail_model_exploratory
+chr16:89545835-89546082:-:AluJr	M2_tier3_CTCF_exon_UTR_22316	AluJr	EFO:0001099	Caco-2	True	CAGE	tss_promoter	-0.4133714437484741			4	tail_model_exploratory
+chr16:89545835-89546082:-:AluJr	M2_tier3_CTCF_exon_UTR_22316	AluJr	EFO:0001099	Caco-2	True	ATAC	chromatin_accessibility	-1.9813189506530762			2	tail_model_exploratory
+chr16:89545835-89546082:-:AluJr	M2_tier3_CTCF_exon_UTR_22316	AluJr	EFO:0001099	Caco-2	True	DNASE	chromatin_accessibility	-2.229576587677002			2	tail_model_exploratory
+chr16:89545835-89546082:-:AluJr	M2_tier3_CTCF_exon_UTR_22316	AluJr	EFO:0001099	Caco-2	True	CHIP_TF	tf_binding	-1.3522615432739258		SAP130	911	tail_model_exploratory
+chr16:89545835-89546082:-:AluJr	M2_tier3_CTCF_exon_UTR_22316	AluJr	EFO:0001099	Caco-2	True	CHIP_HISTONE	histone_marks	-1.8427534103393555		H3K4me2	43	tail_model_exploratory
+chr16:89545835-89546082:-:AluJr	M2_tier3_CTCF_exon_UTR_22316	AluJr	EFO:0001099	Caco-2	True	SPLICE_SITES	splicing	0.015225827693939209		SPG7	2	tail_model_exploratory
+chr1:222773171-222773428:+:AluSz6	M1_tier4_PLS_pELS_9298	AluSz6	EFO:0002784	GM12878	False	METHYLATION	dna_methylation	0.6551315784454346		CpG:222773695	18	tail_model_exploratory
+chr1:222773171-222773428:+:AluSz6	M1_tier4_PLS_pELS_9298	AluSz6	EFO:0002784	GM12878	False	SC_ATAC	sc_chromatin_accessibility	-2.1183290481567383			5	tail_model_exploratory
+chr1:222773171-222773428:+:AluSz6	M1_tier4_PLS_pELS_9298	AluSz6	EFO:0002784	GM12878	False	SC_GENE_EXPRESSION	sc_gene_expression	-4.246379375457764		ENSG00000287684	168	tail_model_exploratory
+chr1:222773171-222773428:+:AluSz6	M1_tier4_PLS_pELS_9298	AluSz6	EFO:0002784	GM12878	False	RNA_SEQ	gene_expression	-0.7041926383972168		ENSG00000287684	125	tail_model_exploratory
+chr1:222773171-222773428:+:AluSz6	M1_tier4_PLS_pELS_9298	AluSz6	EFO:0002784	GM12878	False	CAGE	tss_promoter	-1.8682398796081543			4	tail_model_exploratory
+chr1:222773171-222773428:+:AluSz6	M1_tier4_PLS_pELS_9298	AluSz6	EFO:0002784	GM12878	False	ATAC	chromatin_accessibility	-2.4176688194274902			2	tail_model_exploratory
+chr1:222773171-222773428:+:AluSz6	M1_tier4_PLS_pELS_9298	AluSz6	EFO:0002784	GM12878	False	DNASE	chromatin_accessibility	-2.4384512901306152			2	tail_model_exploratory
+chr1:222773171-222773428:+:AluSz6	M1_tier4_PLS_pELS_9298	AluSz6	EFO:0002784	GM12878	False	CHIP_TF	tf_binding	-2.2098889350891113		POLR2G	911	tail_model_exploratory
+chr1:222773171-222773428:+:AluSz6	M1_tier4_PLS_pELS_9298	AluSz6	EFO:0002784	GM12878	False	CHIP_HISTONE	histone_marks	-2.882664680480957		H3K27ac	43	tail_model_exploratory

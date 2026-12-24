@@ -1,0 +1,2 @@
+STRING Database access terms notice recorded on 2026-12-23.
+User notified to review terms at https://string-db.org/cgi/access.

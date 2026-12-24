@@ -1,0 +1,33 @@
+{
+  "family": "SVA",
+  "n_discovery_tes": 504,
+  "n_testable_discovery_tes": 0,
+  "evidence_note": "All edges describe model screens. Neither edge class establishes discovery FDR.",
+  "n_track_rows_empirical_screen": 0,
+  "n_track_rows_tail_model_exploratory": 0,
+  "bg_all_named_genes_in_1mb_windows": 0,
+  "bg_coding_genes_in_1mb_windows": 0,
+  "n_te_gene_edges": 0,
+  "n_unique_regulated_genes_all": 0,
+  "n_unique_regulated_coding_genes": 0,
+  "n_activating_edges": 0,
+  "n_repressive_edges": 0,
+  "n_splicing_edges": 0,
+  "n_polyadenylation_edges": 0,
+  "n_tf_te_edges": 0,
+  "n_unique_bound_tfs": 0,
+  "n_tripartite_chains": 0,
+  "n_same_lineage_tripartite": 0,
+  "n_multigene_hubs_ge2": 0,
+  "n_multigene_hubs_ge5": 0,
+  "n_regulated_tf_trans_hub_edges": 0,
+  "n_regulated_tf_unique_genes": 0,
+  "geneset_sizes": {
+    "all_regulated_coding": 0,
+    "activated_coding": 0,
+    "repressive_coding": 0,
+    "splicing_coding": 0,
+    "polyadenylation_coding": 0,
+    "upstream_tfs": 0
+  }
+}

@@ -1,0 +1,981 @@
+transcription_factor	repName	evidence	n_bound_in_subfam	n_tested_in_subfam	total_bound_all	expected_bound_stratified	enrichment_ratio	stratified_exact_p	max_z	fdr_q
+POLR2G	AluY	exploratory_association	21	249	32	13.567	1.55	0.00043643760073197943	14.33	0.30621068927151035
+RBFOX2	AluY	exploratory_association	17	249	24	10.495	1.62	0.0006249197740234905	13.56	0.30621068927151035
+POLR2A	AluY	exploratory_association	10	249	15	6.071	1.65	0.011333844216403542	9.87	1.0
+FOS	AluSx	exploratory_association	3	93	6	0.579	5.18	0.011864145844408995	10.09	1.0
+ATF3	AluJb	exploratory_association	3	175	6	0.661	4.54	0.015696649029982346	13.33	1.0
+POLR2G	AluYe5	exploratory_association	2	8	32	0.246	8.14	0.016666666666666666	10.06	1.0
+RBFOX2	AluYe5	exploratory_association	1	8	24	0.021	48.0	0.020833333333333332	10.74	1.0
+POLR2AphosphoS5	AluYe5	exploratory_association	1	8	15	0.021	48.0	0.020833333333333332	7.72	1.0
+SUPT5H	AluYe5	exploratory_association	1	8	3	0.021	48.0	0.020833333333333332	6.32	1.0
+CEBPB	AluJr	exploratory_association	5	104	22	1.819	2.75	0.02162658526045831	12.6	1.0
+POLR2AphosphoS5	AluY	exploratory_association	10	249	15	6.538	1.53	0.02371285871222863	10.44	1.0
+EP300	AluJb	exploratory_association	2	175	4	0.328	6.1	0.032716049382716016	10.94	1.0
+ATF3	AluJo	exploratory_association	3	97	6	0.934	3.21	0.037441077441077386	16.42	1.0
+CEBPA	FRAM	exploratory_association	1	14	7	0.042	24.0	0.04166666666666667	4.88	1.0
+HNF4A	FRAM	exploratory_association	1	14	4	0.042	24.0	0.04166666666666667	4.79	1.0
+CEBPG	AluJo	exploratory_association	2	97	3	0.484	4.13	0.04461279461279456	14.14	1.0
+NFIL3	AluJo	exploratory_association	2	97	3	0.484	4.13	0.04461279461279456	9.02	1.0
+HLF	AluJo	exploratory_association	2	97	3	0.484	4.13	0.04461279461279456	11.23	1.0
+CEBPD	AluJo	exploratory_association	2	97	3	0.484	4.13	0.04461279461279456	9.98	1.0
+JUND	AluJo	exploratory_association	3	97	8	0.949	3.16	0.04600649350649344	12.73	1.0
+FOS	AluJb	exploratory_association	3	175	6	0.927	3.24	0.0460953836611731	11.24	1.0
+POLR2G	AluYk3	exploratory_association	1	4	32	0.05	20.0	0.05	11.91	1.0
+POLR2A	AluYk3	exploratory_association	1	4	15	0.05	20.0	0.05	8.07	1.0
+RBFOX2	AluYk3	exploratory_association	1	4	24	0.05	20.0	0.05	11.2	1.0
+RBFOX2	AluYm1	exploratory_association	2	12	24	0.603	3.32	0.05131578947368421	7.16	1.0
+CEBPA	AluJo	exploratory_association	3	97	7	1.0	3.0	0.05492091003976997	14.26	1.0
+POLR2G	AluYm1	exploratory_association	2	12	32	0.648	3.09	0.05574162679425838	7.63	1.0
+RARA	AluJb	exploratory_association	2	175	4	0.472	4.24	0.05982905982905976	13.65	1.0
+GATAD2A	AluJb	exploratory_association	2	175	4	0.472	4.24	0.05982905982905976	12.87	1.0
+PAXIP1	AluJb	exploratory_association	2	175	3	0.472	4.24	0.05982905982905976	10.29	1.0
+SAP130	AluJb	exploratory_association	2	175	4	0.472	4.24	0.05982905982905976	9.57	1.0
+CTCF	AluJb	exploratory_association	5	175	16	2.513	1.99	0.06357220666044186	11.5	1.0
+CEBPA	AluJr	exploratory_association	2	104	7	0.472	4.24	0.06688806334196398	7.44	1.0
+FOSL2	AluJb	exploratory_association	3	175	8	1.061	2.83	0.07013753519601468	9.54	1.0
+ATF4	AluJo	exploratory_association	2	97	4	0.575	3.48	0.08039995918783789	18.31	1.0
+POLR2A	AluYe5	exploratory_association	1	8	15	0.092	10.84	0.0907738095238095	8.3	1.0
+ZNF384	AluSx3	exploratory_association	1	23	7	0.091	11.0	0.09090909090909087	6.41	1.0
+ATF4	AluYk4	exploratory_association	1	8	4	0.091	11.0	0.0909090909090909	6.28	1.0
+POLR2G	AluYk4	exploratory_association	1	8	32	0.091	11.0	0.0909090909090909	5.4	1.0
+RBFOX2	AluYk4	exploratory_association	1	8	24	0.091	11.0	0.0909090909090909	5.43	1.0
+POLR2AphosphoS5	AluYk3	exploratory_association	1	4	15	0.1	10.0	0.1	8.86	1.0
+CEBPB	AluJb	exploratory_association	5	175	22	2.63	1.9	0.10242292947470433	20.42	1.0
+JUN	AluJb	exploratory_association	2	175	5	0.617	3.24	0.10783625730994142	11.37	1.0
+EP300	AluJo	exploratory_association	2	97	4	0.684	2.92	0.12334455667788985	9.16	1.0
+FOSL2	AluSx	exploratory_association	2	93	8	0.644	3.1	0.12514619883040926	8.4	1.0
+JUND	AluSx	exploratory_association	2	93	8	0.648	3.09	0.12713295920961817	10.22	1.0
+GLIS1	AluSx	exploratory_association	2	93	3	0.733	2.73	0.12941176470588225	7.96	1.0
+GLIS1	AluJb	exploratory_association	1	175	3	0.133	7.5	0.13333333333333316	10.14	1.0
+CTCF	AluSx3	exploratory_association	1	23	16	0.143	7.0	0.14285714285714277	11.81	1.0
+JUN	AluJo	exploratory_association	2	97	5	0.747	2.68	0.15015151515151495	9.25	1.0
+ZNF384	AluJo	exploratory_association	2	97	7	0.762	2.63	0.15692216280451549	11.69	1.0
+CEBPB	AluJo	exploratory_association	4	97	22	2.247	1.78	0.16381457352477324	24.28	1.0
+ARID5B	AluJr	exploratory_association	1	104	3	0.183	5.47	0.17746913580246895	4.99	1.0
+CEBPG	AluJb	exploratory_association	1	175	3	0.194	5.14	0.185185185185185	17.0	1.0
+NFIL3	AluJb	exploratory_association	1	175	3	0.194	5.14	0.185185185185185	13.18	1.0
+HLF	AluJb	exploratory_association	1	175	3	0.194	5.14	0.185185185185185	13.03	1.0
+CEBPD	AluJb	exploratory_association	1	175	3	0.194	5.14	0.185185185185185	11.24	1.0
+RAD21	AluSx	exploratory_association	1	93	4	0.217	4.62	0.2066666666666665	6.77	1.0
+RARA	AluJr	exploratory_association	1	104	4	0.22	4.55	0.20910493827160476	5.54	1.0
+GATAD2A	AluJr	exploratory_association	1	104	4	0.22	4.55	0.20910493827160476	4.46	1.0
+PAXIP1	AluJr	exploratory_association	1	104	3	0.22	4.55	0.20910493827160476	4.85	1.0
+SAP130	AluJr	exploratory_association	1	104	4	0.22	4.55	0.20910493827160476	4.9	1.0
+FOSL2	AluJr	exploratory_association	1	104	8	0.25	4.01	0.23230452674897098	6.69	1.0
+FOSL2	AluJo	exploratory_association	2	97	8	0.951	2.1	0.23765245043022784	13.1	1.0
+CEBPB	FRAM	exploratory_association	1	14	22	0.243	4.11	0.2384259259259259	5.78	1.0
+JUND	AluJb	exploratory_association	2	175	8	1.017	1.97	0.2684766263484796	12.43	1.0
+ZNF384	AluSx	exploratory_association	1	93	7	0.327	3.06	0.2891812865497073	7.05	1.0
+HNF4A	AluJr	exploratory_association	1	104	4	0.329	3.04	0.2999737325978457	5.18	1.0
+RAD21	AluJb	exploratory_association	1	175	4	0.333	3.0	0.30666666666666625	10.93	1.0
+ZNF384	AluJr	exploratory_association	1	104	7	0.346	2.89	0.3110047846889949	6.75	1.0
+CEBPB	AluSp	exploratory_association	1	46	22	0.361	2.77	0.3143936128526644	6.31	1.0
+POLR2G	AluYc	exploratory_association	2	17	32	1.333	1.5	0.3181818181818181	7.95	1.0
+CTCF	FLAM_A	exploratory_association	1	14	16	0.336	2.98	0.3214285714285714	5.49	1.0
+ATF4	AluJb	exploratory_association	1	175	4	0.376	2.66	0.3333333333333329	18.67	1.0
+ARID5B	AluJb	exploratory_association	1	175	3	0.361	2.77	0.3333333333333329	11.66	1.0
+JUN	AluSx	exploratory_association	1	93	5	0.45	2.22	0.3876023391812863	7.18	1.0
+SUPT5H	AluY	exploratory_association	2	249	3	1.273	1.57	0.3939393939393933	7.88	1.0
+CTCF	AluJo	exploratory_association	3	97	16	2.331	1.29	0.39729100529100464	16.2	1.0
+CEBPB	AluSz6	exploratory_association	1	49	22	0.483	2.07	0.40711462450592834	8.45	1.0
+RAD21	AluJo	exploratory_association	2	97	4	1.5	1.33	0.4299999999999993	11.69	1.0
+ZNF384	AluY	exploratory_association	2	249	7	1.445	1.38	0.44242290217522356	10.33	1.0
+CTCF	AluSz	exploratory_association	2	102	16	1.478	1.35	0.4666666666666662	10.8	1.0
+ARID5B	AluJo	exploratory_association	1	97	3	0.567	1.76	0.48933782267115516	4.61	1.0
+CEBPB	AluSx	exploratory_association	2	93	22	1.611	1.24	0.4944738199791896	11.36	1.0
+HNF4A	AluJb	exploratory_association	1	175	4	0.611	1.64	0.5035460992907795	12.01	1.0
+RARA	AluJo	exploratory_association	1	97	4	0.604	1.65	0.5089786756453414	4.53	1.0
+GATAD2A	AluJo	exploratory_association	1	97	4	0.604	1.65	0.5089786756453414	6.11	1.0
+SAP130	AluJo	exploratory_association	1	97	4	0.604	1.65	0.5089786756453414	6.34	1.0
+CTCF	FRAM	exploratory_association	1	14	16	0.55	1.82	0.525	13.95	1.0
+RBFOX2	AluJo	exploratory_association	2	97	24	1.688	1.18	0.5320100619614268	13.5	1.0
+HNF4A	AluJo	exploratory_association	1	97	4	0.734	1.36	0.57625904434415	4.7	1.0
+POLR2G	AluJo	exploratory_association	2	97	32	1.889	1.06	0.5966392388223866	11.57	1.0
+POLR2AphosphoS5	AluJo	exploratory_association	1	97	15	1.061	0.94	0.6871111111111099	10.48	1.0
+CEBPA	AluJb	exploratory_association	1	175	7	1.052	0.95	0.7074468085106377	19.76	1.0
+POLR2A	AluSx1	exploratory_association	1	69	15	1.144	0.87	0.732601737540009	5.3	1.0
+POLR2AphosphoS5	AluJb	exploratory_association	1	175	15	1.185	0.84	0.7434210526315782	12.22	1.0
+CEBPB	AluSx1	exploratory_association	1	69	22	1.251	0.8	0.7435941120348915	10.2	1.0
+POLR2A	AluSx	exploratory_association	1	93	15	1.217	0.82	0.7618855218855214	8.35	1.0
+JUND	AluY	exploratory_association	1	249	8	1.334	0.75	0.780075187969924	7.03	1.0
+POLR2A	AluJb	exploratory_association	1	175	15	1.332	0.75	0.7838961038961031	13.97	1.0
+CTCF	AluSx	exploratory_association	1	93	16	1.281	0.78	0.785882352941176	6.64	1.0
+CTCF	AluY	exploratory_association	1	249	16	1.379	0.73	0.798202614379084	6.32	1.0
+POLR2AphosphoS5	AluSx	exploratory_association	1	93	15	1.405	0.71	0.8190643274853795	7.93	1.0
+CEBPB	AluSz	exploratory_association	1	102	22	1.723	0.58	0.8547958078377074	4.97	1.0
+POLR2G	AluJb	exploratory_association	1	175	32	2.31	0.43	0.9372586236440079	9.35	1.0
+CEBPB	AluY	exploratory_association	1	249	22	4.918	0.2	0.9986692646796131	4.3	1.0
+SUPT5H	AluJo	exploratory_association	0	97	3	0.167	0.0	0.9999999999999981		1.0
+PAXIP1	AluJo	exploratory_association	0	97	3	0.241	0.0	0.9999999999999982		1.0
+POLR2A	AluJo	exploratory_association	0	97	15	1.11	0.0	0.9999999999999984		1.0
+GLIS1	AluJo	exploratory_association	0	97	3	0.422	0.0	0.9999999999999984		1.0
+RAD21	AluY	exploratory_association	0	249	4	0.833	0.0	0.9999999999999986		1.0
+GLIS1	AluSz6	exploratory_association	0	49	3	0.556	0.0	0.9999999999999986		1.0
+FOS	AluJo	exploratory_association	0	97	6	0.656	0.0	0.9999999999999987		1.0
+POLR2A	AluSz	exploratory_association	0	102	15	0.723	0.0	0.9999999999999988		1.0
+RBFOX2	AluSz6	exploratory_association	0	49	24	0.325	0.0	0.9999999999999988		1.0
+JUN	AluSz	exploratory_association	0	102	5	0.382	0.0	0.9999999999999988		1.0
+GLIS1	AluY	exploratory_association	0	249	3	0.133	0.0	0.9999999999999988		1.0
+POLR2G	AluSz6	exploratory_association	0	49	32	0.459	0.0	0.9999999999999989		1.0
+FOSL2	AluSz	exploratory_association	0	102	8	0.528	0.0	0.9999999999999989		1.0
+JUND	AluSz6	exploratory_association	0	49	8	0.087	0.0	0.9999999999999989		1.0
+HNF4A	AluY	exploratory_association	0	249	4	0.515	0.0	0.9999999999999989		1.0
+ZNF384	AluSz6	exploratory_association	0	49	7	0.368	0.0	0.9999999999999989		1.0
+ARID5B	AluY	exploratory_association	0	249	3	0.515	0.0	0.9999999999999989		1.0
+JUN	AluY	exploratory_association	0	249	5	0.798	0.0	0.9999999999999989		1.0
+FOS	AluY	exploratory_association	0	249	6	0.912	0.0	0.9999999999999989		1.0
+PAXIP1	AluY	exploratory_association	0	249	3	0.667	0.0	0.9999999999999989		1.0
+SUPT5H	AluJb	exploratory_association	0	175	3	0.341	0.0	0.9999999999999989		1.0
+CEBPA	AluY	exploratory_association	0	249	7	1.337	0.0	0.999999999999999		1.0
+CEBPA	AluSz6	exploratory_association	0	49	7	0.0		0.999999999999999		1.0
+ATF4	AluSz6	exploratory_association	0	49	4	0.091	0.0	0.999999999999999		1.0
+CEBPG	AluY	exploratory_association	0	249	3	0.598	0.0	0.999999999999999		1.0
+CEBPG	AluSz6	exploratory_association	0	49	3	0.0		0.999999999999999		1.0
+ATF3	AluSz6	exploratory_association	0	49	6	0.0		0.999999999999999		1.0
+CTCF	AluSz6	exploratory_association	0	49	16	0.929	0.0	0.999999999999999		1.0
+POLR2A	AluSz6	exploratory_association	0	49	15	0.0		0.999999999999999		1.0
+RARA	AluY	exploratory_association	0	249	4	0.848	0.0	0.999999999999999		1.0
+RARA	AluSz	exploratory_association	0	102	4	0.244	0.0	0.999999999999999		1.0
+RARA	AluSz6	exploratory_association	0	49	4	0.0		0.999999999999999		1.0
+NFIL3	AluY	exploratory_association	0	249	3	0.598	0.0	0.999999999999999		1.0
+NFIL3	AluSz6	exploratory_association	0	49	3	0.0		0.999999999999999		1.0
+FOSL2	AluSz6	exploratory_association	0	49	8	0.0		0.999999999999999		1.0
+HLF	AluY	exploratory_association	0	249	3	0.598	0.0	0.999999999999999		1.0
+HLF	AluSz6	exploratory_association	0	49	3	0.0		0.999999999999999		1.0
+GATAD2A	AluY	exploratory_association	0	249	4	0.848	0.0	0.999999999999999		1.0
+GATAD2A	AluSz	exploratory_association	0	102	4	0.244	0.0	0.999999999999999		1.0
+GATAD2A	AluSz6	exploratory_association	0	49	4	0.0		0.999999999999999		1.0
+JUND	AluJr	exploratory_association	0	104	8	0.284	0.0	0.999999999999999		1.0
+POLR2AphosphoS5	AluSz6	exploratory_association	0	49	15	0.0		0.999999999999999		1.0
+HNF4A	AluSz6	exploratory_association	0	49	4	0.0		0.999999999999999		1.0
+RAD21	AluSz6	exploratory_association	0	49	4	0.0		0.999999999999999		1.0
+ARID5B	AluSz	exploratory_association	0	102	3	0.244	0.0	0.999999999999999		1.0
+ARID5B	AluSz6	exploratory_association	0	49	3	0.0		0.999999999999999		1.0
+JUN	AluSz6	exploratory_association	0	49	5	0.0		0.999999999999999		1.0
+FOS	AluSz6	exploratory_association	0	49	6	0.0		0.999999999999999		1.0
+CEBPD	AluY	exploratory_association	0	249	3	0.598	0.0	0.999999999999999		1.0
+CEBPD	AluSz6	exploratory_association	0	49	3	0.0		0.999999999999999		1.0
+EP300	AluSz6	exploratory_association	0	49	4	0.0		0.999999999999999		1.0
+PAXIP1	AluSz6	exploratory_association	0	49	3	0.0		0.999999999999999		1.0
+SAP130	AluY	exploratory_association	0	249	4	0.848	0.0	0.999999999999999		1.0
+SAP130	AluSz	exploratory_association	0	102	4	0.244	0.0	0.999999999999999		1.0
+SAP130	AluSz6	exploratory_association	0	49	4	0.0		0.999999999999999		1.0
+SUPT5H	AluJr	exploratory_association	0	104	3	0.146	0.0	0.999999999999999		1.0
+SUPT5H	AluSz6	exploratory_association	0	49	3	0.0		0.999999999999999		1.0
+CEBPA	AluSz	exploratory_association	0	102	7	0.307	0.0	0.9999999999999991		1.0
+ATF4	AluSz	exploratory_association	0	102	4	0.182	0.0	0.9999999999999991		1.0
+CEBPG	AluSz	exploratory_association	0	102	3	0.182	0.0	0.9999999999999991		1.0
+ATF3	AluSz	exploratory_association	0	102	6	0.282	0.0	0.9999999999999991		1.0
+ATF3	AluSx	exploratory_association	0	93	6	0.478	0.0	0.9999999999999991		1.0
+CTCF	AluJr	exploratory_association	1	104	16	1.843	0.54	0.9999999999999991	7.31	1.0
+RBFOX2	AluJb	exploratory_association	0	175	24	1.967	0.0	0.9999999999999991		1.0
+RBFOX2	AluSg	exploratory_association	0	23	24	0.352	0.0	0.9999999999999991		1.0
+NFIL3	AluSz	exploratory_association	0	102	3	0.182	0.0	0.9999999999999991		1.0
+FOSL2	AluSg	exploratory_association	0	23	8	0.386	0.0	0.9999999999999991		1.0
+HLF	AluSz	exploratory_association	0	102	3	0.182	0.0	0.9999999999999991		1.0
+JUND	AluSz	exploratory_association	0	102	8	0.58	0.0	0.9999999999999991		1.0
+HNF4A	AluSz	exploratory_association	0	102	4	0.307	0.0	0.9999999999999991		1.0
+ZNF384	AluJb	exploratory_association	0	175	7	0.658	0.0	0.9999999999999991		1.0
+ZNF384	AluSz	exploratory_association	0	102	7	0.947	0.0	0.9999999999999991		1.0
+RAD21	AluSz	exploratory_association	0	102	4	0.35	0.0	0.9999999999999991		1.0
+FOS	AluJr	exploratory_association	0	104	6	0.203	0.0	0.9999999999999991		1.0
+FOS	AluSz	exploratory_association	0	102	6	0.329	0.0	0.9999999999999991		1.0
+CEBPD	AluSz	exploratory_association	0	102	3	0.182	0.0	0.9999999999999991		1.0
+EP300	AluY	exploratory_association	0	249	4	0.732	0.0	0.9999999999999991		1.0
+EP300	AluSz	exploratory_association	0	102	4	0.182	0.0	0.9999999999999991		1.0
+EP300	AluSx	exploratory_association	0	93	4	0.261	0.0	0.9999999999999991		1.0
+EP300	AluSg	exploratory_association	0	23	4	0.344	0.0	0.9999999999999991		1.0
+GLIS1	AluSz	exploratory_association	0	102	3	0.111	0.0	0.9999999999999991		1.0
+CEBPA	AluSx	exploratory_association	0	93	7	0.266	0.0	0.9999999999999992		1.0
+ATF4	AluY	exploratory_association	0	249	4	0.78	0.0	0.9999999999999992		1.0
+ATF4	AluSx	exploratory_association	0	93	4	0.285	0.0	0.9999999999999992		1.0
+ATF4	AluSg	exploratory_association	0	23	4	0.278	0.0	0.9999999999999992		1.0
+CEBPG	AluSx	exploratory_association	0	93	3	0.194	0.0	0.9999999999999992		1.0
+CEBPG	AluSg	exploratory_association	0	23	3	0.278	0.0	0.9999999999999992		1.0
+ATF3	AluY	exploratory_association	0	249	6	1.065	0.0	0.9999999999999992		1.0
+ATF3	AluSg	exploratory_association	0	23	6	0.411	0.0	0.9999999999999992		1.0
+POLR2G	AluSx	exploratory_association	0	93	32	2.688	0.0	0.9999999999999992		1.0
+POLR2A	AluJr	exploratory_association	0	104	15	0.368	0.0	0.9999999999999992		1.0
+RARA	AluSx	exploratory_association	0	93	4	0.222	0.0	0.9999999999999992		1.0
+RBFOX2	AluJr	exploratory_association	0	104	24	0.902	0.0	0.9999999999999992		1.0
+NFIL3	AluSx	exploratory_association	0	93	3	0.194	0.0	0.9999999999999992		1.0
+NFIL3	AluSg	exploratory_association	0	23	3	0.278	0.0	0.9999999999999992		1.0
+FOSL2	AluY	exploratory_association	0	249	8	1.382	0.0	0.9999999999999992		1.0
+HLF	AluSx	exploratory_association	0	93	3	0.194	0.0	0.9999999999999992		1.0
+HLF	AluSg	exploratory_association	0	23	3	0.278	0.0	0.9999999999999992		1.0
+GATAD2A	AluSx	exploratory_association	0	93	4	0.222	0.0	0.9999999999999992		1.0
+POLR2AphosphoS5	AluJr	exploratory_association	0	104	15	0.312	0.0	0.9999999999999992		1.0
+POLR2AphosphoS5	AluSz	exploratory_association	0	102	15	0.363	0.0	0.9999999999999992		1.0
+POLR2AphosphoS5	AluSp	exploratory_association	0	46	15	0.36	0.0	0.9999999999999992		1.0
+POLR2AphosphoS5	AluSg	exploratory_association	0	23	15	0.275	0.0	0.9999999999999992		1.0
+HNF4A	AluSx	exploratory_association	0	93	4	0.111	0.0	0.9999999999999992		1.0
+ZNF384	AluSc	exploratory_association	0	28	7	0.202	0.0	0.9999999999999992		1.0
+ZNF384	AluSg	exploratory_association	0	23	7	0.382	0.0	0.9999999999999992		1.0
+RAD21	AluJr	exploratory_association	0	104	4	0.067	0.0	0.9999999999999992		1.0
+ARID5B	AluSx	exploratory_association	0	93	3	0.111	0.0	0.9999999999999992		1.0
+ARID5B	AluSg	exploratory_association	0	23	3	0.153	0.0	0.9999999999999992		1.0
+JUN	AluJr	exploratory_association	0	104	5	0.067	0.0	0.9999999999999992		1.0
+JUN	AluSg	exploratory_association	0	23	5	0.233	0.0	0.9999999999999992		1.0
+FOS	AluSg	exploratory_association	0	23	6	0.233	0.0	0.9999999999999992		1.0
+CEBPD	AluSx	exploratory_association	0	93	3	0.194	0.0	0.9999999999999992		1.0
+CEBPD	AluSg	exploratory_association	0	23	3	0.278	0.0	0.9999999999999992		1.0
+PAXIP1	AluSz	exploratory_association	0	102	3	0.062	0.0	0.9999999999999992		1.0
+PAXIP1	AluSx	exploratory_association	0	93	3	0.222	0.0	0.9999999999999992		1.0
+GLIS1	AluJr	exploratory_association	0	104	3	0.067	0.0	0.9999999999999992		1.0
+SAP130	AluSx	exploratory_association	0	93	4	0.222	0.0	0.9999999999999992		1.0
+SUPT5H	AluSz	exploratory_association	0	102	3	0.062	0.0	0.9999999999999992		1.0
+SUPT5H	AluSx	exploratory_association	0	93	3	0.273	0.0	0.9999999999999992		1.0
+CEBPA	AluSg	exploratory_association	0	23	7	0.361	0.0	0.9999999999999993		1.0
+ATF4	AluJr	exploratory_association	0	104	4	0.128	0.0	0.9999999999999993		1.0
+CEBPG	AluJr	exploratory_association	0	104	3	0.037	0.0	0.9999999999999993		1.0
+CTCF	AluSq2	exploratory_association	0	51	16	0.111	0.0	0.9999999999999993		1.0
+CTCF	AluSg	exploratory_association	0	23	16	0.133	0.0	0.9999999999999993		1.0
+POLR2G	AluJr	exploratory_association	0	104	32	1.216	0.0	0.9999999999999993		1.0
+POLR2G	AluSz	exploratory_association	0	102	32	1.26	0.0	0.9999999999999993		1.0
+POLR2G	AluSp	exploratory_association	0	46	32	0.856	0.0	0.9999999999999993		1.0
+POLR2G	AluSc	exploratory_association	0	28	32	0.164	0.0	0.9999999999999993		1.0
+POLR2G	AluSg	exploratory_association	0	23	32	0.73	0.0	0.9999999999999993		1.0
+POLR2A	AluSg	exploratory_association	0	23	15	0.18	0.0	0.9999999999999993		1.0
+RARA	AluSg	exploratory_association	0	23	4	0.264	0.0	0.9999999999999993		1.0
+RBFOX2	AluSx	exploratory_association	0	93	24	2.041	0.0	0.9999999999999993		1.0
+RBFOX2	AluSc	exploratory_association	0	28	24	0.164	0.0	0.9999999999999993		1.0
+NFIL3	AluJr	exploratory_association	0	104	3	0.037	0.0	0.9999999999999993		1.0
+HLF	AluJr	exploratory_association	0	104	3	0.037	0.0	0.9999999999999993		1.0
+GATAD2A	AluSg	exploratory_association	0	23	4	0.264	0.0	0.9999999999999993		1.0
+JUND	AluSg	exploratory_association	0	23	8	0.305	0.0	0.9999999999999993		1.0
+HNF4A	AluSg	exploratory_association	0	23	4	0.194	0.0	0.9999999999999993		1.0
+RAD21	AluSg	exploratory_association	0	23	4	0.067	0.0	0.9999999999999993		1.0
+CEBPD	AluJr	exploratory_association	0	104	3	0.037	0.0	0.9999999999999993		1.0
+EP300	AluJr	exploratory_association	0	104	4	0.104	0.0	0.9999999999999993		1.0
+PAXIP1	AluSg	exploratory_association	0	23	3	0.264	0.0	0.9999999999999993		1.0
+GLIS1	AluSp	exploratory_association	0	46	3	0.111	0.0	0.9999999999999993		1.0
+GLIS1	AluSg	exploratory_association	0	23	3	0.067	0.0	0.9999999999999993		1.0
+SAP130	AluSg	exploratory_association	0	23	4	0.264	0.0	0.9999999999999993		1.0
+SUPT5H	AluSq2	exploratory_association	0	51	3	0.133	0.0	0.9999999999999993		1.0
+SUPT5H	AluSp	exploratory_association	0	46	3	0.133	0.0	0.9999999999999993		1.0
+SUPT5H	AluSg	exploratory_association	0	23	3	0.042	0.0	0.9999999999999993		1.0
+CEBPB	AluSc	exploratory_association	0	28	22	0.392	0.0	0.9999999999999994		1.0
+CEBPB	AluSg	exploratory_association	0	23	22	0.588	0.0	0.9999999999999994		1.0
+ATF4	AluSp	exploratory_association	0	46	4	0.091	0.0	0.9999999999999994		1.0
+ATF4	AluSc	exploratory_association	0	28	4	0.091	0.0	0.9999999999999994		1.0
+CEBPG	AluSp	exploratory_association	0	46	3	0.0		0.9999999999999994		1.0
+CEBPG	AluSc	exploratory_association	0	28	3	0.091	0.0	0.9999999999999994		1.0
+ATF3	AluJr	exploratory_association	0	104	6	0.17	0.0	0.9999999999999994		1.0
+ATF3	AluSp	exploratory_association	0	46	6	0.0		0.9999999999999994		1.0
+ATF3	AluSc	exploratory_association	0	28	6	0.091	0.0	0.9999999999999994		1.0
+CTCF	AluSp	exploratory_association	0	46	16	0.062	0.0	0.9999999999999994		1.0
+CTCF	AluSc	exploratory_association	0	28	16	0.1	0.0	0.9999999999999994		1.0
+RARA	AluSp	exploratory_association	0	46	4	0.042	0.0	0.9999999999999994		1.0
+RBFOX2	AluSq2	exploratory_association	0	51	24	0.697	0.0	0.9999999999999994		1.0
+NFIL3	AluSp	exploratory_association	0	46	3	0.0		0.9999999999999994		1.0
+NFIL3	AluSc	exploratory_association	0	28	3	0.091	0.0	0.9999999999999994		1.0
+FOSL2	AluSp	exploratory_association	0	46	8	0.125	0.0	0.9999999999999994		1.0
+HLF	AluSp	exploratory_association	0	46	3	0.0		0.9999999999999994		1.0
+HLF	AluSc	exploratory_association	0	28	3	0.091	0.0	0.9999999999999994		1.0
+GATAD2A	AluSp	exploratory_association	0	46	4	0.042	0.0	0.9999999999999994		1.0
+JUND	AluSp	exploratory_association	0	46	8	0.155	0.0	0.9999999999999994		1.0
+JUND	AluSc	exploratory_association	0	28	8	0.091	0.0	0.9999999999999994		1.0
+POLR2AphosphoS5	AluSx1	exploratory_association	0	69	15	0.967	0.0	0.9999999999999994		1.0
+ZNF384	AluSq2	exploratory_association	0	51	7	0.0		0.9999999999999994		1.0
+ZNF384	AluSp	exploratory_association	0	46	7	0.124	0.0	0.9999999999999994		1.0
+RAD21	AluSq2	exploratory_association	0	51	4	0.0		0.9999999999999994		1.0
+RAD21	AluSp	exploratory_association	0	46	4	0.0		0.9999999999999994		1.0
+RAD21	AluSc	exploratory_association	0	28	4	0.0		0.9999999999999994		1.0
+ARID5B	AluSp	exploratory_association	0	46	3	0.042	0.0	0.9999999999999994		1.0
+JUN	AluSq2	exploratory_association	0	51	5	0.0		0.9999999999999994		1.0
+JUN	AluSp	exploratory_association	0	46	5	0.0		0.9999999999999994		1.0
+JUN	AluSc	exploratory_association	0	28	5	0.091	0.0	0.9999999999999994		1.0
+FOS	AluSq2	exploratory_association	0	51	6	0.083	0.0	0.9999999999999994		1.0
+FOS	AluSp	exploratory_association	0	46	6	0.083	0.0	0.9999999999999994		1.0
+FOS	AluSc	exploratory_association	0	28	6	0.0		0.9999999999999994		1.0
+CEBPD	AluSp	exploratory_association	0	46	3	0.0		0.9999999999999994		1.0
+CEBPD	AluSc	exploratory_association	0	28	3	0.091	0.0	0.9999999999999994		1.0
+EP300	AluSp	exploratory_association	0	46	4	0.0		0.9999999999999994		1.0
+EP300	AluSc	exploratory_association	0	28	4	0.091	0.0	0.9999999999999994		1.0
+PAXIP1	AluSp	exploratory_association	0	46	3	0.042	0.0	0.9999999999999994		1.0
+GLIS1	AluSq2	exploratory_association	0	51	3	0.0		0.9999999999999994		1.0
+GLIS1	AluSc	exploratory_association	0	28	3	0.0		0.9999999999999994		1.0
+GLIS1	AluSx3	exploratory_association	0	23	3	0.111	0.0	0.9999999999999994		1.0
+SAP130	AluSp	exploratory_association	0	46	4	0.042	0.0	0.9999999999999994		1.0
+CEBPA	AluSp	exploratory_association	0	46	7	0.083	0.0	0.9999999999999996		1.0
+ATF4	AluSq2	exploratory_association	0	51	4	0.037	0.0	0.9999999999999996		1.0
+CEBPG	AluSq2	exploratory_association	0	51	3	0.037	0.0	0.9999999999999996		1.0
+ATF3	AluSq2	exploratory_association	0	51	6	0.037	0.0	0.9999999999999996		1.0
+ATF3	AluSc5	exploratory_association	0	8	6	0.05	0.0	0.9999999999999996		1.0
+CTCF	AluYf1	exploratory_association	0	10	16	0.0		0.9999999999999996		1.0
+POLR2A	AluSp	exploratory_association	0	46	15	0.386	0.0	0.9999999999999996		1.0
+POLR2A	AluSc	exploratory_association	0	28	15	0.021	0.0	0.9999999999999996		1.0
+POLR2A	AluSc8	exploratory_association	0	18	15	0.333	0.0	0.9999999999999996		1.0
+POLR2A	AluYf1	exploratory_association	0	10	15	0.1	0.0	0.9999999999999996		1.0
+RARA	AluSc	exploratory_association	0	28	4	0.112	0.0	0.9999999999999996		1.0
+RBFOX2	AluSp	exploratory_association	0	46	24	0.685	0.0	0.9999999999999996		1.0
+RBFOX2	AluYf1	exploratory_association	0	10	24	0.183	0.0	0.9999999999999996		1.0
+NFIL3	AluSq2	exploratory_association	0	51	3	0.037	0.0	0.9999999999999996		1.0
+FOSL2	AluSc	exploratory_association	0	28	8	0.112	0.0	0.9999999999999996		1.0
+HLF	AluSq2	exploratory_association	0	51	3	0.037	0.0	0.9999999999999996		1.0
+GATAD2A	AluSc	exploratory_association	0	28	4	0.112	0.0	0.9999999999999996		1.0
+JUND	AluSq2	exploratory_association	0	51	8	0.127	0.0	0.9999999999999996		1.0
+JUND	AluYf1	exploratory_association	0	10	8	0.283	0.0	0.9999999999999996		1.0
+POLR2AphosphoS5	AluSq2	exploratory_association	0	51	15	0.46	0.0	0.9999999999999996		1.0
+POLR2AphosphoS5	AluSc	exploratory_association	0	28	15	0.021	0.0	0.9999999999999996		1.0
+POLR2AphosphoS5	AluYf1	exploratory_association	0	10	15	0.283	0.0	0.9999999999999996		1.0
+HNF4A	AluSp	exploratory_association	0	46	4	0.083	0.0	0.9999999999999996		1.0
+ZNF384	AluYf1	exploratory_association	0	10	7	0.083	0.0	0.9999999999999996		1.0
+RAD21	AluSx3	exploratory_association	0	23	4	0.0		0.9999999999999996		1.0
+RAD21	AluYf1	exploratory_association	0	10	4	0.1	0.0	0.9999999999999996		1.0
+RAD21	AluSc5	exploratory_association	0	8	4	0.05	0.0	0.9999999999999996		1.0
+ARID5B	AluSc	exploratory_association	0	28	3	0.112	0.0	0.9999999999999996		1.0
+JUN	AluSx3	exploratory_association	0	23	5	0.0		0.9999999999999996		1.0
+JUN	AluYf1	exploratory_association	0	10	5	0.283	0.0	0.9999999999999996		1.0
+FOS	AluYf1	exploratory_association	0	10	6	0.283	0.0	0.9999999999999996		1.0
+CEBPD	AluSq2	exploratory_association	0	51	3	0.037	0.0	0.9999999999999996		1.0
+EP300	AluSq2	exploratory_association	0	51	4	0.037	0.0	0.9999999999999996		1.0
+PAXIP1	AluSc	exploratory_association	0	28	3	0.021	0.0	0.9999999999999996		1.0
+GLIS1	AluYf1	exploratory_association	0	10	3	0.0		0.9999999999999996		1.0
+SAP130	AluSc	exploratory_association	0	28	4	0.112	0.0	0.9999999999999996		1.0
+SUPT5H	AluSc	exploratory_association	0	28	3	0.021	0.0	0.9999999999999996		1.0
+SUPT5H	AluYf1	exploratory_association	0	10	3	0.0		0.9999999999999996		1.0
+CEBPB	AluYf1	exploratory_association	0	10	22	0.357	0.0	0.9999999999999997		1.0
+CEBPB	AluSc5	exploratory_association	0	8	22	0.1	0.0	0.9999999999999997		1.0
+CEBPA	AluSc	exploratory_association	0	28	7	0.133	0.0	0.9999999999999997		1.0
+CEBPA	AluSc5	exploratory_association	0	8	7	0.0		0.9999999999999997		1.0
+ATF4	AluSx3	exploratory_association	0	23	4	0.037	0.0	0.9999999999999997		1.0
+ATF4	AluSc5	exploratory_association	0	8	4	0.0		0.9999999999999997		1.0
+CEBPG	AluSx3	exploratory_association	0	23	3	0.037	0.0	0.9999999999999997		1.0
+CEBPG	AluSc5	exploratory_association	0	8	3	0.0		0.9999999999999997		1.0
+ATF3	AluSx3	exploratory_association	0	23	6	0.037	0.0	0.9999999999999997		1.0
+CTCF	AluSx1	exploratory_association	0	69	16	0.837	0.0	0.9999999999999997		1.0
+CTCF	AluSc8	exploratory_association	0	18	16	0.0		0.9999999999999997		1.0
+CTCF	AluSc5	exploratory_association	0	8	16	0.0		0.9999999999999997		1.0
+POLR2G	AluSc5	exploratory_association	0	8	32	0.15	0.0	0.9999999999999997		1.0
+POLR2A	AluSx3	exploratory_association	0	23	15	0.121	0.0	0.9999999999999997		1.0
+POLR2A	AluYc3	exploratory_association	0	9	15	0.111	0.0	0.9999999999999997		1.0
+POLR2A	AluSc5	exploratory_association	0	8	15	0.15	0.0	0.9999999999999997		1.0
+RARA	AluSq2	exploratory_association	0	51	4	0.116	0.0	0.9999999999999997		1.0
+RARA	AluSc5	exploratory_association	0	8	4	0.0		0.9999999999999997		1.0
+RBFOX2	AluSz	exploratory_association	0	102	24	0.801	0.0	0.9999999999999997		1.0
+RBFOX2	AluYc3	exploratory_association	0	9	24	0.111	0.0	0.9999999999999997		1.0
+RBFOX2	AluSc5	exploratory_association	0	8	24	0.15	0.0	0.9999999999999997		1.0
+NFIL3	AluSx3	exploratory_association	0	23	3	0.037	0.0	0.9999999999999997		1.0
+NFIL3	AluSc5	exploratory_association	0	8	3	0.0		0.9999999999999997		1.0
+FOSL2	AluSq2	exploratory_association	0	51	8	0.162	0.0	0.9999999999999997		1.0
+FOSL2	AluYf1	exploratory_association	0	10	8	0.32	0.0	0.9999999999999997		1.0
+FOSL2	AluSc5	exploratory_association	0	8	8	0.1	0.0	0.9999999999999997		1.0
+HLF	AluSx3	exploratory_association	0	23	3	0.037	0.0	0.9999999999999997		1.0
+HLF	AluSc5	exploratory_association	0	8	3	0.0		0.9999999999999997		1.0
+GATAD2A	AluSq2	exploratory_association	0	51	4	0.116	0.0	0.9999999999999997		1.0
+GATAD2A	AluSc5	exploratory_association	0	8	4	0.0		0.9999999999999997		1.0
+JUND	AluSx1	exploratory_association	0	69	8	0.695	0.0	0.9999999999999997		1.0
+JUND	AluSx3	exploratory_association	0	23	8	0.127	0.0	0.9999999999999997		1.0
+JUND	AluSc8	exploratory_association	0	18	8	0.0		0.9999999999999997		1.0
+JUND	AluSc5	exploratory_association	0	8	8	0.1	0.0	0.9999999999999997		1.0
+POLR2AphosphoS5	AluSx3	exploratory_association	0	23	15	0.121	0.0	0.9999999999999997		1.0
+POLR2AphosphoS5	AluSc8	exploratory_association	0	18	15	0.0		0.9999999999999997		1.0
+POLR2AphosphoS5	AluYc3	exploratory_association	0	9	15	0.111	0.0	0.9999999999999997		1.0
+HNF4A	AluSc	exploratory_association	0	28	4	0.133	0.0	0.9999999999999997		1.0
+HNF4A	AluYf1	exploratory_association	0	10	4	0.037	0.0	0.9999999999999997		1.0
+HNF4A	AluSc5	exploratory_association	0	8	4	0.0		0.9999999999999997		1.0
+ZNF384	AluSc5	exploratory_association	0	8	7	0.0		0.9999999999999997		1.0
+RAD21	AluSc8	exploratory_association	0	18	4	0.0		0.9999999999999997		1.0
+ARID5B	AluSq2	exploratory_association	0	51	3	0.079	0.0	0.9999999999999997		1.0
+ARID5B	AluSx3	exploratory_association	0	23	3	0.058	0.0	0.9999999999999997		1.0
+ARID5B	AluYf1	exploratory_association	0	10	3	0.037	0.0	0.9999999999999997		1.0
+ARID5B	AluSc5	exploratory_association	0	8	3	0.0		0.9999999999999997		1.0
+JUN	AluSc8	exploratory_association	0	18	5	0.0		0.9999999999999997		1.0
+JUN	AluSc5	exploratory_association	0	8	5	0.1	0.0	0.9999999999999997		1.0
+FOS	AluSx3	exploratory_association	0	23	6	0.129	0.0	0.9999999999999997		1.0
+FOS	AluSc8	exploratory_association	0	18	6	0.045	0.0	0.9999999999999997		1.0
+FOS	AluSc5	exploratory_association	0	8	6	0.1	0.0	0.9999999999999997		1.0
+CEBPD	AluSx3	exploratory_association	0	23	3	0.037	0.0	0.9999999999999997		1.0
+CEBPD	AluSc5	exploratory_association	0	8	3	0.0		0.9999999999999997		1.0
+EP300	AluSx3	exploratory_association	0	23	4	0.037	0.0	0.9999999999999997		1.0
+EP300	AluSc5	exploratory_association	0	8	4	0.0		0.9999999999999997		1.0
+PAXIP1	AluSq2	exploratory_association	0	51	3	0.116	0.0	0.9999999999999997		1.0
+PAXIP1	AluSc5	exploratory_association	0	8	3	0.0		0.9999999999999997		1.0
+GLIS1	AluSx1	exploratory_association	0	69	3	0.378	0.0	0.9999999999999997		1.0
+GLIS1	AluSc8	exploratory_association	0	18	3	0.0		0.9999999999999997		1.0
+GLIS1	AluSc5	exploratory_association	0	8	3	0.0		0.9999999999999997		1.0
+SAP130	AluSq2	exploratory_association	0	51	4	0.116	0.0	0.9999999999999997		1.0
+SAP130	AluSc5	exploratory_association	0	8	4	0.0		0.9999999999999997		1.0
+SUPT5H	AluSx1	exploratory_association	0	69	3	0.195	0.0	0.9999999999999997		1.0
+SUPT5H	AluSx3	exploratory_association	0	23	3	0.021	0.0	0.9999999999999997		1.0
+SUPT5H	AluSc8	exploratory_association	0	18	3	0.0		0.9999999999999997		1.0
+SUPT5H	AluSc5	exploratory_association	0	8	3	0.0		0.9999999999999997		1.0
+CEBPB	AluYc	exploratory_association	0	17	22	0.238	0.0	0.9999999999999998		1.0
+CEBPB	FAM	exploratory_association	0	8	22	0.13	0.0	0.9999999999999998		1.0
+CEBPA	AluSq2	exploratory_association	0	51	7	0.192	0.0	0.9999999999999998		1.0
+CEBPA	AluSc8	exploratory_association	0	18	7	0.037	0.0	0.9999999999999998		1.0
+CEBPA	AluYc	exploratory_association	0	17	7	0.238	0.0	0.9999999999999998		1.0
+CEBPA	AluSx4	exploratory_association	0	11	7	0.0		0.9999999999999998		1.0
+CEBPA	AluYf1	exploratory_association	0	10	7	0.12	0.0	0.9999999999999998		1.0
+ATF4	AluSc8	exploratory_association	0	18	4	0.037	0.0	0.9999999999999998		1.0
+ATF4	AluSx4	exploratory_association	0	11	4	0.0		0.9999999999999998		1.0
+ATF4	AluYf1	exploratory_association	0	10	4	0.12	0.0	0.9999999999999998		1.0
+CEBPG	AluSc8	exploratory_association	0	18	3	0.037	0.0	0.9999999999999998		1.0
+CEBPG	AluSx4	exploratory_association	0	11	3	0.0		0.9999999999999998		1.0
+CEBPG	AluYf1	exploratory_association	0	10	3	0.12	0.0	0.9999999999999998		1.0
+ATF3	AluSc8	exploratory_association	0	18	6	0.037	0.0	0.9999999999999998		1.0
+ATF3	AluSx4	exploratory_association	0	11	6	0.0		0.9999999999999998		1.0
+ATF3	AluYf1	exploratory_association	0	10	6	0.22	0.0	0.9999999999999998		1.0
+CTCF	AluJr4	exploratory_association	0	19	16	0.357	0.0	0.9999999999999998		1.0
+CTCF	AluYc	exploratory_association	0	17	16	0.383	0.0	0.9999999999999998		1.0
+CTCF	AluSx4	exploratory_association	0	11	16	0.05	0.0	0.9999999999999998		1.0
+CTCF	AluYc3	exploratory_association	0	9	16	0.062	0.0	0.9999999999999998		1.0
+CTCF	FAM	exploratory_association	0	8	16	0.15	0.0	0.9999999999999998		1.0
+POLR2G	AluSq2	exploratory_association	0	51	32	0.905	0.0	0.9999999999999998		1.0
+POLR2G	AluYf1	exploratory_association	0	10	32	0.304	0.0	0.9999999999999998		1.0
+POLR2A	AluSq2	exploratory_association	0	51	15	0.47	0.0	0.9999999999999998		1.0
+RARA	AluSx4	exploratory_association	0	11	4	0.0		0.9999999999999998		1.0
+RARA	AluYf1	exploratory_association	0	10	4	0.074	0.0	0.9999999999999998		1.0
+RBFOX2	AluSx1	exploratory_association	0	69	24	1.028	0.0	0.9999999999999998		1.0
+RBFOX2	AluSc8	exploratory_association	0	18	24	0.091	0.0	0.9999999999999998		1.0
+RBFOX2	AluYc	exploratory_association	0	17	24	0.278	0.0	0.9999999999999998		1.0
+NFIL3	AluSc8	exploratory_association	0	18	3	0.037	0.0	0.9999999999999998		1.0
+NFIL3	AluSx4	exploratory_association	0	11	3	0.0		0.9999999999999998		1.0
+NFIL3	AluYf1	exploratory_association	0	10	3	0.12	0.0	0.9999999999999998		1.0
+FOSL2	AluSx3	exploratory_association	0	23	8	0.141	0.0	0.9999999999999998		1.0
+FOSL2	AluSc8	exploratory_association	0	18	8	0.037	0.0	0.9999999999999998		1.0
+FOSL2	AluSx4	exploratory_association	0	11	8	0.0		0.9999999999999998		1.0
+HLF	AluSc8	exploratory_association	0	18	3	0.037	0.0	0.9999999999999998		1.0
+HLF	AluSx4	exploratory_association	0	11	3	0.0		0.9999999999999998		1.0
+HLF	AluYf1	exploratory_association	0	10	3	0.12	0.0	0.9999999999999998		1.0
+GATAD2A	AluSx4	exploratory_association	0	11	4	0.0		0.9999999999999998		1.0
+GATAD2A	AluYf1	exploratory_association	0	10	4	0.074	0.0	0.9999999999999998		1.0
+JUND	AluSx4	exploratory_association	0	11	8	0.0		0.9999999999999998		1.0
+JUND	AluYc3	exploratory_association	0	9	8	0.0		0.9999999999999998		1.0
+JUND	FAM	exploratory_association	0	8	8	0.13	0.0	0.9999999999999998		1.0
+POLR2AphosphoS5	AluSc5	exploratory_association	0	8	15	0.2	0.0	0.9999999999999998		1.0
+HNF4A	AluSq2	exploratory_association	0	51	4	0.12	0.0	0.9999999999999998		1.0
+HNF4A	AluSc8	exploratory_association	0	18	4	0.037	0.0	0.9999999999999998		1.0
+HNF4A	AluSx4	exploratory_association	0	11	4	0.0		0.9999999999999998		1.0
+ZNF384	AluSc8	exploratory_association	0	18	7	0.158	0.0	0.9999999999999998		1.0
+ZNF384	AluSx4	exploratory_association	0	11	7	0.0		0.9999999999999998		1.0
+ZNF384	AluYc3	exploratory_association	0	9	7	0.0		0.9999999999999998		1.0
+RAD21	AluSx1	exploratory_association	0	69	4	0.267	0.0	0.9999999999999998		1.0
+RAD21	AluSx4	exploratory_association	0	11	4	0.0		0.9999999999999998		1.0
+RAD21	AluYc3	exploratory_association	0	9	4	0.0		0.9999999999999998		1.0
+ARID5B	AluSc8	exploratory_association	0	18	3	0.037	0.0	0.9999999999999998		1.0
+ARID5B	AluSx4	exploratory_association	0	11	3	0.0		0.9999999999999998		1.0
+JUN	AluSx1	exploratory_association	0	69	5	0.524	0.0	0.9999999999999998		1.0
+JUN	AluSx4	exploratory_association	0	11	5	0.0		0.9999999999999998		1.0
+JUN	AluYc3	exploratory_association	0	9	5	0.0		0.9999999999999998		1.0
+FOS	AluSx1	exploratory_association	0	69	6	0.517	0.0	0.9999999999999998		1.0
+FOS	AluSx4	exploratory_association	0	11	6	0.0		0.9999999999999998		1.0
+FOS	AluYc3	exploratory_association	0	9	6	0.0		0.9999999999999998		1.0
+CEBPD	AluSc8	exploratory_association	0	18	3	0.037	0.0	0.9999999999999998		1.0
+CEBPD	AluSx4	exploratory_association	0	11	3	0.0		0.9999999999999998		1.0
+CEBPD	AluYf1	exploratory_association	0	10	3	0.12	0.0	0.9999999999999998		1.0
+EP300	AluSc8	exploratory_association	0	18	4	0.037	0.0	0.9999999999999998		1.0
+EP300	AluSx4	exploratory_association	0	11	4	0.0		0.9999999999999998		1.0
+EP300	AluYf1	exploratory_association	0	10	4	0.12	0.0	0.9999999999999998		1.0
+PAXIP1	AluSx1	exploratory_association	0	69	3	0.252	0.0	0.9999999999999998		1.0
+PAXIP1	AluSx4	exploratory_association	0	11	3	0.0		0.9999999999999998		1.0
+PAXIP1	AluYf1	exploratory_association	0	10	3	0.074	0.0	0.9999999999999998		1.0
+GLIS1	AluSx4	exploratory_association	0	11	3	0.0		0.9999999999999998		1.0
+GLIS1	AluYc3	exploratory_association	0	9	3	0.0		0.9999999999999998		1.0
+SAP130	AluSx4	exploratory_association	0	11	4	0.0		0.9999999999999998		1.0
+SAP130	AluYf1	exploratory_association	0	10	4	0.074	0.0	0.9999999999999998		1.0
+SUPT5H	AluSx4	exploratory_association	0	11	3	0.0		0.9999999999999998		1.0
+SUPT5H	AluYc3	exploratory_association	0	9	3	0.0		0.9999999999999998		1.0
+CEBPB	AluSq2	exploratory_association	0	51	22	0.696	0.0	0.9999999999999999		1.0
+CEBPB	AluYk4	exploratory_association	0	8	22	0.0		0.9999999999999999		1.0
+CEBPB	AluYb8	exploratory_association	0	4	22	0.0		0.9999999999999999		1.0
+CEBPA	AluYc3	exploratory_association	0	9	7	0.148	0.0	0.9999999999999999		1.0
+CEBPA	AluYk4	exploratory_association	0	8	7	0.0		0.9999999999999999		1.0
+CEBPA	FAM	exploratory_association	0	8	7	0.0		0.9999999999999999		1.0
+CEBPA	AluYb8	exploratory_association	0	4	7	0.0		0.9999999999999999		1.0
+ATF4	AluYc	exploratory_association	0	17	4	0.167	0.0	0.9999999999999999		1.0
+ATF4	AluSq	exploratory_association	0	15	4	0.0		0.9999999999999999		1.0
+ATF4	FAM	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+ATF4	AluYe5	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+ATF4	AluYb8	exploratory_association	0	4	4	0.0		0.9999999999999999		1.0
+CEBPG	AluYc	exploratory_association	0	17	3	0.167	0.0	0.9999999999999999		1.0
+CEBPG	AluSq	exploratory_association	0	15	3	0.0		0.9999999999999999		1.0
+CEBPG	AluYk4	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+CEBPG	FAM	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+CEBPG	AluYe5	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+CEBPG	AluYb8	exploratory_association	0	4	3	0.0		0.9999999999999999		1.0
+ATF3	AluJr4	exploratory_association	0	19	6	0.224	0.0	0.9999999999999999		1.0
+ATF3	AluYc	exploratory_association	0	17	6	0.167	0.0	0.9999999999999999		1.0
+ATF3	AluSq	exploratory_association	0	15	6	0.0		0.9999999999999999		1.0
+ATF3	AluYk4	exploratory_association	0	8	6	0.0		0.9999999999999999		1.0
+ATF3	FAM	exploratory_association	0	8	6	0.0		0.9999999999999999		1.0
+ATF3	AluYe5	exploratory_association	0	8	6	0.0		0.9999999999999999		1.0
+ATF3	AluYb8	exploratory_association	0	4	6	0.0		0.9999999999999999		1.0
+CTCF	AluSq	exploratory_association	0	15	16	0.0		0.9999999999999999		1.0
+CTCF	AluYk4	exploratory_association	0	8	16	0.0		0.9999999999999999		1.0
+CTCF	AluYe5	exploratory_association	0	8	16	0.0		0.9999999999999999		1.0
+CTCF	AluSg7	exploratory_association	0	5	16	0.0		0.9999999999999999		1.0
+CTCF	AluYb8	exploratory_association	0	4	16	0.062	0.0	0.9999999999999999		1.0
+POLR2G	AluSx4	exploratory_association	0	11	32	0.1	0.0	0.9999999999999999		1.0
+POLR2G	AluYc3	exploratory_association	0	9	32	0.148	0.0	0.9999999999999999		1.0
+POLR2G	FAM	exploratory_association	0	8	32	0.0		0.9999999999999999		1.0
+POLR2G	AluYb8	exploratory_association	0	4	32	0.0		0.9999999999999999		1.0
+POLR2A	AluJr4	exploratory_association	0	19	15	0.364	0.0	0.9999999999999999		1.0
+POLR2A	AluYc	exploratory_association	0	17	15	0.0		0.9999999999999999		1.0
+POLR2A	AluSx4	exploratory_association	0	11	15	0.1	0.0	0.9999999999999999		1.0
+POLR2A	AluYk4	exploratory_association	0	8	15	0.0		0.9999999999999999		1.0
+POLR2A	FAM	exploratory_association	0	8	15	0.0		0.9999999999999999		1.0
+POLR2A	AluSg7	exploratory_association	0	5	15	0.0		0.9999999999999999		1.0
+POLR2A	AluYb8	exploratory_association	0	4	15	0.0		0.9999999999999999		1.0
+RARA	AluSx1	exploratory_association	0	69	4	0.343	0.0	0.9999999999999999		1.0
+RARA	AluSx3	exploratory_association	0	23	4	0.095	0.0	0.9999999999999999		1.0
+RARA	AluSc8	exploratory_association	0	18	4	0.074	0.0	0.9999999999999999		1.0
+RARA	AluYc	exploratory_association	0	17	4	0.0		0.9999999999999999		1.0
+RARA	AluYk4	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+RARA	FAM	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+RARA	AluSg7	exploratory_association	0	5	4	0.0		0.9999999999999999		1.0
+RARA	AluYb8	exploratory_association	0	4	4	0.0		0.9999999999999999		1.0
+RBFOX2	AluSx3	exploratory_association	0	23	24	0.212	0.0	0.9999999999999999		1.0
+RBFOX2	AluSx4	exploratory_association	0	11	24	0.1	0.0	0.9999999999999999		1.0
+RBFOX2	FAM	exploratory_association	0	8	24	0.0		0.9999999999999999		1.0
+RBFOX2	AluYb8	exploratory_association	0	4	24	0.0		0.9999999999999999		1.0
+NFIL3	AluYc	exploratory_association	0	17	3	0.167	0.0	0.9999999999999999		1.0
+NFIL3	AluSq	exploratory_association	0	15	3	0.0		0.9999999999999999		1.0
+NFIL3	AluYk4	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+NFIL3	FAM	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+NFIL3	AluYe5	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+NFIL3	AluYb8	exploratory_association	0	4	3	0.0		0.9999999999999999		1.0
+FOSL2	AluYc	exploratory_association	0	17	8	0.167	0.0	0.9999999999999999		1.0
+FOSL2	AluYk4	exploratory_association	0	8	8	0.0		0.9999999999999999		1.0
+FOSL2	FAM	exploratory_association	0	8	8	0.0		0.9999999999999999		1.0
+FOSL2	AluYb8	exploratory_association	0	4	8	0.0		0.9999999999999999		1.0
+HLF	AluYc	exploratory_association	0	17	3	0.167	0.0	0.9999999999999999		1.0
+HLF	AluSq	exploratory_association	0	15	3	0.0		0.9999999999999999		1.0
+HLF	AluYk4	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+HLF	FAM	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+HLF	AluYe5	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+HLF	AluYb8	exploratory_association	0	4	3	0.0		0.9999999999999999		1.0
+GATAD2A	AluSx1	exploratory_association	0	69	4	0.343	0.0	0.9999999999999999		1.0
+GATAD2A	AluSx3	exploratory_association	0	23	4	0.095	0.0	0.9999999999999999		1.0
+GATAD2A	AluSc8	exploratory_association	0	18	4	0.074	0.0	0.9999999999999999		1.0
+GATAD2A	AluYc	exploratory_association	0	17	4	0.0		0.9999999999999999		1.0
+GATAD2A	AluYk4	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+GATAD2A	FAM	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+GATAD2A	AluSg7	exploratory_association	0	5	4	0.0		0.9999999999999999		1.0
+GATAD2A	AluYb8	exploratory_association	0	4	4	0.0		0.9999999999999999		1.0
+JUND	AluYc	exploratory_association	0	17	8	0.167	0.0	0.9999999999999999		1.0
+JUND	AluYk4	exploratory_association	0	8	8	0.0		0.9999999999999999		1.0
+JUND	AluYe5	exploratory_association	0	8	8	0.071	0.0	0.9999999999999999		1.0
+JUND	AluYb8	exploratory_association	0	4	8	0.0		0.9999999999999999		1.0
+POLR2AphosphoS5	AluYc	exploratory_association	0	17	15	0.167	0.0	0.9999999999999999		1.0
+POLR2AphosphoS5	AluSx4	exploratory_association	0	11	15	0.1	0.0	0.9999999999999999		1.0
+POLR2AphosphoS5	AluYk4	exploratory_association	0	8	15	0.0		0.9999999999999999		1.0
+POLR2AphosphoS5	FAM	exploratory_association	0	8	15	0.0		0.9999999999999999		1.0
+POLR2AphosphoS5	AluYb8	exploratory_association	0	4	15	0.0		0.9999999999999999		1.0
+HNF4A	AluYc	exploratory_association	0	17	4	0.0		0.9999999999999999		1.0
+HNF4A	AluYk4	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+HNF4A	FAM	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+HNF4A	AluSg7	exploratory_association	0	5	4	0.0		0.9999999999999999		1.0
+HNF4A	AluYb8	exploratory_association	0	4	4	0.0		0.9999999999999999		1.0
+ZNF384	AluSx1	exploratory_association	0	69	7	0.383	0.0	0.9999999999999999		1.0
+ZNF384	AluYc	exploratory_association	0	17	7	0.167	0.0	0.9999999999999999		1.0
+ZNF384	AluSq	exploratory_association	0	15	7	0.071	0.0	0.9999999999999999		1.0
+ZNF384	AluYk4	exploratory_association	0	8	7	0.0		0.9999999999999999		1.0
+ZNF384	FAM	exploratory_association	0	8	7	0.0		0.9999999999999999		1.0
+ZNF384	AluYe5	exploratory_association	0	8	7	0.13	0.0	0.9999999999999999		1.0
+ZNF384	AluYb8	exploratory_association	0	4	7	0.0		0.9999999999999999		1.0
+RAD21	AluJr4	exploratory_association	0	19	4	0.067	0.0	0.9999999999999999		1.0
+RAD21	AluYc	exploratory_association	0	17	4	0.0		0.9999999999999999		1.0
+RAD21	AluSq	exploratory_association	0	15	4	0.0		0.9999999999999999		1.0
+RAD21	AluYk4	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+RAD21	FAM	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+RAD21	AluYe5	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+RAD21	AluSg7	exploratory_association	0	5	4	0.0		0.9999999999999999		1.0
+RAD21	AluYb8	exploratory_association	0	4	4	0.0		0.9999999999999999		1.0
+ARID5B	AluYc	exploratory_association	0	17	3	0.0		0.9999999999999999		1.0
+ARID5B	AluYk4	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+ARID5B	FAM	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+ARID5B	AluSg7	exploratory_association	0	5	3	0.0		0.9999999999999999		1.0
+ARID5B	AluYb8	exploratory_association	0	4	3	0.0		0.9999999999999999		1.0
+JUN	AluYc	exploratory_association	0	17	5	0.167	0.0	0.9999999999999999		1.0
+JUN	AluSq	exploratory_association	0	15	5	0.0		0.9999999999999999		1.0
+JUN	AluYk4	exploratory_association	0	8	5	0.0		0.9999999999999999		1.0
+JUN	FAM	exploratory_association	0	8	5	0.0		0.9999999999999999		1.0
+JUN	AluYe5	exploratory_association	0	8	5	0.0		0.9999999999999999		1.0
+JUN	AluYb8	exploratory_association	0	4	5	0.0		0.9999999999999999		1.0
+FOS	AluJr4	exploratory_association	0	19	6	0.067	0.0	0.9999999999999999		1.0
+FOS	AluYc	exploratory_association	0	17	6	0.167	0.0	0.9999999999999999		1.0
+FOS	AluYk4	exploratory_association	0	8	6	0.0		0.9999999999999999		1.0
+FOS	FAM	exploratory_association	0	8	6	0.0		0.9999999999999999		1.0
+FOS	AluYe5	exploratory_association	0	8	6	0.0		0.9999999999999999		1.0
+FOS	AluYb8	exploratory_association	0	4	6	0.0		0.9999999999999999		1.0
+CEBPD	AluYc	exploratory_association	0	17	3	0.167	0.0	0.9999999999999999		1.0
+CEBPD	AluSq	exploratory_association	0	15	3	0.0		0.9999999999999999		1.0
+CEBPD	AluYk4	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+CEBPD	FAM	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+CEBPD	AluYe5	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+CEBPD	AluYb8	exploratory_association	0	4	3	0.0		0.9999999999999999		1.0
+EP300	AluYc	exploratory_association	0	17	4	0.167	0.0	0.9999999999999999		1.0
+EP300	AluSq	exploratory_association	0	15	4	0.0		0.9999999999999999		1.0
+EP300	AluYk4	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+EP300	FAM	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+EP300	AluYe5	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+EP300	AluYb8	exploratory_association	0	4	4	0.0		0.9999999999999999		1.0
+PAXIP1	AluSx3	exploratory_association	0	23	3	0.095	0.0	0.9999999999999999		1.0
+PAXIP1	AluJr4	exploratory_association	0	19	3	0.042	0.0	0.9999999999999999		1.0
+PAXIP1	AluSc8	exploratory_association	0	18	3	0.074	0.0	0.9999999999999999		1.0
+PAXIP1	AluYc	exploratory_association	0	17	3	0.0		0.9999999999999999		1.0
+PAXIP1	AluYk4	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+PAXIP1	FAM	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+PAXIP1	AluSg7	exploratory_association	0	5	3	0.0		0.9999999999999999		1.0
+PAXIP1	AluYb8	exploratory_association	0	4	3	0.0		0.9999999999999999		1.0
+GLIS1	AluJr4	exploratory_association	0	19	3	0.067	0.0	0.9999999999999999		1.0
+GLIS1	AluYc	exploratory_association	0	17	3	0.0		0.9999999999999999		1.0
+GLIS1	AluSq	exploratory_association	0	15	3	0.0		0.9999999999999999		1.0
+GLIS1	AluYk4	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+GLIS1	FAM	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+GLIS1	AluYe5	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+GLIS1	AluSg7	exploratory_association	0	5	3	0.0		0.9999999999999999		1.0
+GLIS1	AluYb8	exploratory_association	0	4	3	0.0		0.9999999999999999		1.0
+SAP130	AluSx1	exploratory_association	0	69	4	0.343	0.0	0.9999999999999999		1.0
+SAP130	AluSx3	exploratory_association	0	23	4	0.095	0.0	0.9999999999999999		1.0
+SAP130	AluSc8	exploratory_association	0	18	4	0.074	0.0	0.9999999999999999		1.0
+SAP130	AluYc	exploratory_association	0	17	4	0.0		0.9999999999999999		1.0
+SAP130	AluYk4	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+SAP130	FAM	exploratory_association	0	8	4	0.0		0.9999999999999999		1.0
+SAP130	AluSg7	exploratory_association	0	5	4	0.0		0.9999999999999999		1.0
+SAP130	AluYb8	exploratory_association	0	4	4	0.0		0.9999999999999999		1.0
+SUPT5H	AluJr4	exploratory_association	0	19	3	0.042	0.0	0.9999999999999999		1.0
+SUPT5H	AluYc	exploratory_association	0	17	3	0.0		0.9999999999999999		1.0
+SUPT5H	AluYk4	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+SUPT5H	FAM	exploratory_association	0	8	3	0.0		0.9999999999999999		1.0
+SUPT5H	AluSg7	exploratory_association	0	5	3	0.0		0.9999999999999999		1.0
+SUPT5H	AluYb8	exploratory_association	0	4	3	0.0		0.9999999999999999		1.0
+CEBPB	AluSx3	exploratory_association	0	23	22	0.381	0.0	1.0		1.0
+CEBPB	AluJr4	exploratory_association	0	19	22	0.325	0.0	1.0		1.0
+CEBPB	AluSc8	exploratory_association	0	18	22	0.285	0.0	1.0		1.0
+CEBPB	AluSq	exploratory_association	0	15	22	0.068	0.0	1.0		1.0
+CEBPB	FLAM_C	exploratory_association	0	14	22	0.045	0.0	1.0		1.0
+CEBPB	FLAM_A	exploratory_association	0	14	22	0.0		1.0		1.0
+CEBPB	AluYm1	exploratory_association	0	12	22	0.231	0.0	1.0		1.0
+CEBPB	AluSx4	exploratory_association	0	11	22	0.214	0.0	1.0		1.0
+CEBPB	AluYk2	exploratory_association	0	9	22	0.145	0.0	1.0		1.0
+CEBPB	AluYc3	exploratory_association	0	9	22	0.225	0.0	1.0		1.0
+CEBPB	AluYe5	exploratory_association	0	8	22	0.021	0.0	1.0		1.0
+CEBPB	AluSg7	exploratory_association	0	5	22	0.083	0.0	1.0		1.0
+CEBPB	AluSg4	exploratory_association	0	5	22	0.04	0.0	1.0		1.0
+CEBPB	AluYk3	exploratory_association	0	4	22	0.148	0.0	1.0		1.0
+CEBPB	Alu	exploratory_association	0	3	22	0.0		1.0		1.0
+CEBPB	AluYh3	exploratory_association	0	3	22	0.0		1.0		1.0
+CEBPA	AluSx1	exploratory_association	0	69	7	0.723	0.0	1.0		1.0
+CEBPA	AluSx3	exploratory_association	0	23	7	0.15	0.0	1.0		1.0
+CEBPA	AluJr4	exploratory_association	0	19	7	0.174	0.0	1.0		1.0
+CEBPA	AluSq	exploratory_association	0	15	7	0.042	0.0	1.0		1.0
+CEBPA	FLAM_C	exploratory_association	0	14	7	0.0		1.0		1.0
+CEBPA	FLAM_A	exploratory_association	0	14	7	0.0		1.0		1.0
+CEBPA	AluYm1	exploratory_association	0	12	7	0.0		1.0		1.0
+CEBPA	AluYk2	exploratory_association	0	9	7	0.0		1.0		1.0
+CEBPA	AluYe5	exploratory_association	0	8	7	0.042	0.0	1.0		1.0
+CEBPA	AluSg7	exploratory_association	0	5	7	0.083	0.0	1.0		1.0
+CEBPA	AluSg4	exploratory_association	0	5	7	0.0		1.0		1.0
+CEBPA	AluYk3	exploratory_association	0	4	7	0.0		1.0		1.0
+CEBPA	Alu	exploratory_association	0	3	7	0.0		1.0		1.0
+CEBPA	AluYh3	exploratory_association	0	3	7	0.0		1.0		1.0
+ATF4	AluSx1	exploratory_association	0	69	4	0.332	0.0	1.0		1.0
+ATF4	AluJr4	exploratory_association	0	19	4	0.091	0.0	1.0		1.0
+ATF4	FRAM	exploratory_association	0	14	4	0.0		1.0		1.0
+ATF4	FLAM_C	exploratory_association	0	14	4	0.0		1.0		1.0
+ATF4	FLAM_A	exploratory_association	0	14	4	0.0		1.0		1.0
+ATF4	AluYm1	exploratory_association	0	12	4	0.0		1.0		1.0
+ATF4	AluYk2	exploratory_association	0	9	4	0.0		1.0		1.0
+ATF4	AluYc3	exploratory_association	0	9	4	0.037	0.0	1.0		1.0
+ATF4	AluSg7	exploratory_association	0	5	4	0.083	0.0	1.0		1.0
+ATF4	AluSg4	exploratory_association	0	5	4	0.0		1.0		1.0
+ATF4	AluYk3	exploratory_association	0	4	4	0.0		1.0		1.0
+ATF4	Alu	exploratory_association	0	3	4	0.0		1.0		1.0
+ATF4	AluYh3	exploratory_association	0	3	4	0.0		1.0		1.0
+CEBPG	AluSx1	exploratory_association	0	69	3	0.332	0.0	1.0		1.0
+CEBPG	AluJr4	exploratory_association	0	19	3	0.091	0.0	1.0		1.0
+CEBPG	FRAM	exploratory_association	0	14	3	0.0		1.0		1.0
+CEBPG	FLAM_C	exploratory_association	0	14	3	0.0		1.0		1.0
+CEBPG	FLAM_A	exploratory_association	0	14	3	0.0		1.0		1.0
+CEBPG	AluYm1	exploratory_association	0	12	3	0.0		1.0		1.0
+CEBPG	AluYk2	exploratory_association	0	9	3	0.0		1.0		1.0
+CEBPG	AluYc3	exploratory_association	0	9	3	0.037	0.0	1.0		1.0
+CEBPG	AluSg7	exploratory_association	0	5	3	0.083	0.0	1.0		1.0
+CEBPG	AluSg4	exploratory_association	0	5	3	0.0		1.0		1.0
+CEBPG	AluYk3	exploratory_association	0	4	3	0.0		1.0		1.0
+CEBPG	Alu	exploratory_association	0	3	3	0.0		1.0		1.0
+CEBPG	AluYh3	exploratory_association	0	3	3	0.0		1.0		1.0
+ATF3	AluSx1	exploratory_association	0	69	6	0.865	0.0	1.0		1.0
+ATF3	FRAM	exploratory_association	0	14	6	0.0		1.0		1.0
+ATF3	FLAM_C	exploratory_association	0	14	6	0.0		1.0		1.0
+ATF3	FLAM_A	exploratory_association	0	14	6	0.0		1.0		1.0
+ATF3	AluYm1	exploratory_association	0	12	6	0.05	0.0	1.0		1.0
+ATF3	AluYk2	exploratory_association	0	9	6	0.05	0.0	1.0		1.0
+ATF3	AluYc3	exploratory_association	0	9	6	0.037	0.0	1.0		1.0
+ATF3	AluSg7	exploratory_association	0	5	6	0.083	0.0	1.0		1.0
+ATF3	AluSg4	exploratory_association	0	5	6	0.0		1.0		1.0
+ATF3	AluYk3	exploratory_association	0	4	6	0.05	0.0	1.0		1.0
+ATF3	Alu	exploratory_association	0	3	6	0.0		1.0		1.0
+ATF3	AluYh3	exploratory_association	0	3	6	0.0		1.0		1.0
+CTCF	FLAM_C	exploratory_association	0	14	16	0.1	0.0	1.0		1.0
+CTCF	AluYm1	exploratory_association	0	12	16	0.0		1.0		1.0
+CTCF	AluYk2	exploratory_association	0	9	16	0.0		1.0		1.0
+CTCF	AluSg4	exploratory_association	0	5	16	0.476	0.0	1.0		1.0
+CTCF	AluYk3	exploratory_association	0	4	16	0.0		1.0		1.0
+CTCF	Alu	exploratory_association	0	3	16	0.0		1.0		1.0
+CTCF	AluYh3	exploratory_association	0	3	16	0.333	0.0	1.0		1.0
+POLR2G	AluSx1	exploratory_association	0	69	32	1.381	0.0	1.0		1.0
+POLR2G	AluSx3	exploratory_association	0	23	32	0.374	0.0	1.0		1.0
+POLR2G	AluJr4	exploratory_association	0	19	32	0.588	0.0	1.0		1.0
+POLR2G	AluSc8	exploratory_association	0	18	32	0.195	0.0	1.0		1.0
+POLR2G	AluSq	exploratory_association	0	15	32	0.021	0.0	1.0		1.0
+POLR2G	FRAM	exploratory_association	0	14	32	0.021	0.0	1.0		1.0
+POLR2G	FLAM_C	exploratory_association	0	14	32	0.0		1.0		1.0
+POLR2G	FLAM_A	exploratory_association	0	14	32	0.0		1.0		1.0
+POLR2G	AluYk2	exploratory_association	0	9	32	0.05	0.0	1.0		1.0
+POLR2G	AluSg7	exploratory_association	0	5	32	0.167	0.0	1.0		1.0
+POLR2G	AluSg4	exploratory_association	0	5	32	0.0		1.0		1.0
+POLR2G	Alu	exploratory_association	0	3	32	0.0		1.0		1.0
+POLR2G	AluYh3	exploratory_association	0	3	32	0.0		1.0		1.0
+POLR2A	AluSq	exploratory_association	0	15	15	0.092	0.0	1.0		1.0
+POLR2A	FRAM	exploratory_association	0	14	15	0.021	0.0	1.0		1.0
+POLR2A	FLAM_C	exploratory_association	0	14	15	0.0		1.0		1.0
+POLR2A	FLAM_A	exploratory_association	0	14	15	0.0		1.0		1.0
+POLR2A	AluYm1	exploratory_association	0	12	15	0.323	0.0	1.0		1.0
+POLR2A	AluYk2	exploratory_association	0	9	15	0.121	0.0	1.0		1.0
+POLR2A	AluSg4	exploratory_association	0	5	15	0.0		1.0		1.0
+POLR2A	Alu	exploratory_association	0	3	15	0.0		1.0		1.0
+POLR2A	AluYh3	exploratory_association	0	3	15	0.0		1.0		1.0
+RARA	AluJr4	exploratory_association	0	19	4	0.133	0.0	1.0		1.0
+RARA	AluSq	exploratory_association	0	15	4	0.021	0.0	1.0		1.0
+RARA	FRAM	exploratory_association	0	14	4	0.021	0.0	1.0		1.0
+RARA	FLAM_C	exploratory_association	0	14	4	0.0		1.0		1.0
+RARA	FLAM_A	exploratory_association	0	14	4	0.0		1.0		1.0
+RARA	AluYm1	exploratory_association	0	12	4	0.0		1.0		1.0
+RARA	AluYk2	exploratory_association	0	9	4	0.0		1.0		1.0
+RARA	AluYc3	exploratory_association	0	9	4	0.074	0.0	1.0		1.0
+RARA	AluYe5	exploratory_association	0	8	4	0.021	0.0	1.0		1.0
+RARA	AluSg4	exploratory_association	0	5	4	0.0		1.0		1.0
+RARA	AluYk3	exploratory_association	0	4	4	0.0		1.0		1.0
+RARA	Alu	exploratory_association	0	3	4	0.0		1.0		1.0
+RARA	AluYh3	exploratory_association	0	3	4	0.0		1.0		1.0
+RBFOX2	AluJr4	exploratory_association	0	19	24	0.699	0.0	1.0		1.0
+RBFOX2	AluSq	exploratory_association	0	15	24	0.021	0.0	1.0		1.0
+RBFOX2	FRAM	exploratory_association	0	14	24	0.021	0.0	1.0		1.0
+RBFOX2	FLAM_C	exploratory_association	0	14	24	0.0		1.0		1.0
+RBFOX2	FLAM_A	exploratory_association	0	14	24	0.0		1.0		1.0
+RBFOX2	AluYk2	exploratory_association	0	9	24	0.05	0.0	1.0		1.0
+RBFOX2	AluSg7	exploratory_association	0	5	24	0.083	0.0	1.0		1.0
+RBFOX2	AluSg4	exploratory_association	0	5	24	0.0		1.0		1.0
+RBFOX2	Alu	exploratory_association	0	3	24	0.0		1.0		1.0
+RBFOX2	AluYh3	exploratory_association	0	3	24	0.0		1.0		1.0
+NFIL3	AluSx1	exploratory_association	0	69	3	0.332	0.0	1.0		1.0
+NFIL3	AluJr4	exploratory_association	0	19	3	0.091	0.0	1.0		1.0
+NFIL3	FRAM	exploratory_association	0	14	3	0.0		1.0		1.0
+NFIL3	FLAM_C	exploratory_association	0	14	3	0.0		1.0		1.0
+NFIL3	FLAM_A	exploratory_association	0	14	3	0.0		1.0		1.0
+NFIL3	AluYm1	exploratory_association	0	12	3	0.0		1.0		1.0
+NFIL3	AluYk2	exploratory_association	0	9	3	0.0		1.0		1.0
+NFIL3	AluYc3	exploratory_association	0	9	3	0.037	0.0	1.0		1.0
+NFIL3	AluSg7	exploratory_association	0	5	3	0.083	0.0	1.0		1.0
+NFIL3	AluSg4	exploratory_association	0	5	3	0.0		1.0		1.0
+NFIL3	AluYk3	exploratory_association	0	4	3	0.0		1.0		1.0
+NFIL3	Alu	exploratory_association	0	3	3	0.0		1.0		1.0
+NFIL3	AluYh3	exploratory_association	0	3	3	0.0		1.0		1.0
+FOSL2	AluSx1	exploratory_association	0	69	8	0.786	0.0	1.0		1.0
+FOSL2	AluJr4	exploratory_association	0	19	8	0.199	0.0	1.0		1.0
+FOSL2	AluSq	exploratory_association	0	15	8	0.104	0.0	1.0		1.0
+FOSL2	FRAM	exploratory_association	0	14	8	0.021	0.0	1.0		1.0
+FOSL2	FLAM_C	exploratory_association	0	14	8	0.0		1.0		1.0
+FOSL2	FLAM_A	exploratory_association	0	14	8	0.0		1.0		1.0
+FOSL2	AluYm1	exploratory_association	0	12	8	0.1	0.0	1.0		1.0
+FOSL2	AluYk2	exploratory_association	0	9	8	0.1	0.0	1.0		1.0
+FOSL2	AluYc3	exploratory_association	0	9	8	0.037	0.0	1.0		1.0
+FOSL2	AluYe5	exploratory_association	0	8	8	0.021	0.0	1.0		1.0
+FOSL2	AluSg7	exploratory_association	0	5	8	0.083	0.0	1.0		1.0
+FOSL2	AluSg4	exploratory_association	0	5	8	0.0		1.0		1.0
+FOSL2	AluYk3	exploratory_association	0	4	8	0.1	0.0	1.0		1.0
+FOSL2	Alu	exploratory_association	0	3	8	0.0		1.0		1.0
+FOSL2	AluYh3	exploratory_association	0	3	8	0.0		1.0		1.0
+HLF	AluSx1	exploratory_association	0	69	3	0.332	0.0	1.0		1.0
+HLF	AluJr4	exploratory_association	0	19	3	0.091	0.0	1.0		1.0
+HLF	FRAM	exploratory_association	0	14	3	0.0		1.0		1.0
+HLF	FLAM_C	exploratory_association	0	14	3	0.0		1.0		1.0
+HLF	FLAM_A	exploratory_association	0	14	3	0.0		1.0		1.0
+HLF	AluYm1	exploratory_association	0	12	3	0.0		1.0		1.0
+HLF	AluYk2	exploratory_association	0	9	3	0.0		1.0		1.0
+HLF	AluYc3	exploratory_association	0	9	3	0.037	0.0	1.0		1.0
+HLF	AluSg7	exploratory_association	0	5	3	0.083	0.0	1.0		1.0
+HLF	AluSg4	exploratory_association	0	5	3	0.0		1.0		1.0
+HLF	AluYk3	exploratory_association	0	4	3	0.0		1.0		1.0
+HLF	Alu	exploratory_association	0	3	3	0.0		1.0		1.0
+HLF	AluYh3	exploratory_association	0	3	3	0.0		1.0		1.0
+GATAD2A	AluJr4	exploratory_association	0	19	4	0.133	0.0	1.0		1.0
+GATAD2A	AluSq	exploratory_association	0	15	4	0.021	0.0	1.0		1.0
+GATAD2A	FRAM	exploratory_association	0	14	4	0.021	0.0	1.0		1.0
+GATAD2A	FLAM_C	exploratory_association	0	14	4	0.0		1.0		1.0
+GATAD2A	FLAM_A	exploratory_association	0	14	4	0.0		1.0		1.0
+GATAD2A	AluYm1	exploratory_association	0	12	4	0.0		1.0		1.0
+GATAD2A	AluYk2	exploratory_association	0	9	4	0.0		1.0		1.0
+GATAD2A	AluYc3	exploratory_association	0	9	4	0.074	0.0	1.0		1.0
+GATAD2A	AluYe5	exploratory_association	0	8	4	0.021	0.0	1.0		1.0
+GATAD2A	AluSg4	exploratory_association	0	5	4	0.0		1.0		1.0
+GATAD2A	AluYk3	exploratory_association	0	4	4	0.0		1.0		1.0
+GATAD2A	Alu	exploratory_association	0	3	4	0.0		1.0		1.0
+GATAD2A	AluYh3	exploratory_association	0	3	4	0.0		1.0		1.0
+JUND	AluJr4	exploratory_association	0	19	8	0.158	0.0	1.0		1.0
+JUND	AluSq	exploratory_association	0	15	8	0.155	0.0	1.0		1.0
+JUND	FRAM	exploratory_association	0	14	8	0.0		1.0		1.0
+JUND	FLAM_C	exploratory_association	0	14	8	0.0		1.0		1.0
+JUND	FLAM_A	exploratory_association	0	14	8	0.0		1.0		1.0
+JUND	AluYm1	exploratory_association	0	12	8	0.1	0.0	1.0		1.0
+JUND	AluYk2	exploratory_association	0	9	8	0.171	0.0	1.0		1.0
+JUND	AluSg7	exploratory_association	0	5	8	0.083	0.0	1.0		1.0
+JUND	AluSg4	exploratory_association	0	5	8	0.0		1.0		1.0
+JUND	AluYk3	exploratory_association	0	4	8	0.1	0.0	1.0		1.0
+JUND	Alu	exploratory_association	0	3	8	0.0		1.0		1.0
+JUND	AluYh3	exploratory_association	0	3	8	0.0		1.0		1.0
+POLR2AphosphoS5	AluJr4	exploratory_association	0	19	15	0.308	0.0	1.0		1.0
+POLR2AphosphoS5	AluSq	exploratory_association	0	15	15	0.021	0.0	1.0		1.0
+POLR2AphosphoS5	FRAM	exploratory_association	0	14	15	0.021	0.0	1.0		1.0
+POLR2AphosphoS5	FLAM_C	exploratory_association	0	14	15	0.0		1.0		1.0
+POLR2AphosphoS5	FLAM_A	exploratory_association	0	14	15	0.0		1.0		1.0
+POLR2AphosphoS5	AluYm1	exploratory_association	0	12	15	0.418	0.0	1.0		1.0
+POLR2AphosphoS5	AluYk2	exploratory_association	0	9	15	0.1	0.0	1.0		1.0
+POLR2AphosphoS5	AluSg7	exploratory_association	0	5	15	0.083	0.0	1.0		1.0
+POLR2AphosphoS5	AluSg4	exploratory_association	0	5	15	0.0		1.0		1.0
+POLR2AphosphoS5	Alu	exploratory_association	0	3	15	0.0		1.0		1.0
+POLR2AphosphoS5	AluYh3	exploratory_association	0	3	15	0.0		1.0		1.0
+HNF4A	AluSx1	exploratory_association	0	69	4	0.373	0.0	1.0		1.0
+HNF4A	AluSx3	exploratory_association	0	23	4	0.079	0.0	1.0		1.0
+HNF4A	AluJr4	exploratory_association	0	19	4	0.174	0.0	1.0		1.0
+HNF4A	AluSq	exploratory_association	0	15	4	0.042	0.0	1.0		1.0
+HNF4A	FLAM_C	exploratory_association	0	14	4	0.0		1.0		1.0
+HNF4A	FLAM_A	exploratory_association	0	14	4	0.0		1.0		1.0
+HNF4A	AluYm1	exploratory_association	0	12	4	0.0		1.0		1.0
+HNF4A	AluYk2	exploratory_association	0	9	4	0.0		1.0		1.0
+HNF4A	AluYc3	exploratory_association	0	9	4	0.037	0.0	1.0		1.0
+HNF4A	AluYe5	exploratory_association	0	8	4	0.042	0.0	1.0		1.0
+HNF4A	AluSg4	exploratory_association	0	5	4	0.0		1.0		1.0
+HNF4A	AluYk3	exploratory_association	0	4	4	0.0		1.0		1.0
+HNF4A	Alu	exploratory_association	0	3	4	0.0		1.0		1.0
+HNF4A	AluYh3	exploratory_association	0	3	4	0.0		1.0		1.0
+ZNF384	AluJr4	exploratory_association	0	19	7	0.15	0.0	1.0		1.0
+ZNF384	FRAM	exploratory_association	0	14	7	0.0		1.0		1.0
+ZNF384	FLAM_C	exploratory_association	0	14	7	0.0		1.0		1.0
+ZNF384	FLAM_A	exploratory_association	0	14	7	0.0		1.0		1.0
+ZNF384	AluYm1	exploratory_association	0	12	7	0.053	0.0	1.0		1.0
+ZNF384	AluYk2	exploratory_association	0	9	7	0.071	0.0	1.0		1.0
+ZNF384	AluSg7	exploratory_association	0	5	7	0.083	0.0	1.0		1.0
+ZNF384	AluSg4	exploratory_association	0	5	7	0.0		1.0		1.0
+ZNF384	AluYk3	exploratory_association	0	4	7	0.0		1.0		1.0
+ZNF384	Alu	exploratory_association	0	3	7	0.0		1.0		1.0
+ZNF384	AluYh3	exploratory_association	0	3	7	0.0		1.0		1.0
+RAD21	FRAM	exploratory_association	0	14	4	0.0		1.0		1.0
+RAD21	FLAM_C	exploratory_association	0	14	4	0.0		1.0		1.0
+RAD21	FLAM_A	exploratory_association	0	14	4	0.0		1.0		1.0
+RAD21	AluYm1	exploratory_association	0	12	4	0.05	0.0	1.0		1.0
+RAD21	AluYk2	exploratory_association	0	9	4	0.05	0.0	1.0		1.0
+RAD21	AluSg4	exploratory_association	0	5	4	0.0		1.0		1.0
+RAD21	AluYk3	exploratory_association	0	4	4	0.05	0.0	1.0		1.0
+RAD21	Alu	exploratory_association	0	3	4	0.0		1.0		1.0
+RAD21	AluYh3	exploratory_association	0	3	4	0.0		1.0		1.0
+ARID5B	AluSx1	exploratory_association	0	69	3	0.269	0.0	1.0		1.0
+ARID5B	AluJr4	exploratory_association	0	19	3	0.133	0.0	1.0		1.0
+ARID5B	AluSq	exploratory_association	0	15	3	0.021	0.0	1.0		1.0
+ARID5B	FRAM	exploratory_association	0	14	3	0.021	0.0	1.0		1.0
+ARID5B	FLAM_C	exploratory_association	0	14	3	0.0		1.0		1.0
+ARID5B	FLAM_A	exploratory_association	0	14	3	0.0		1.0		1.0
+ARID5B	AluYm1	exploratory_association	0	12	3	0.0		1.0		1.0
+ARID5B	AluYk2	exploratory_association	0	9	3	0.0		1.0		1.0
+ARID5B	AluYc3	exploratory_association	0	9	3	0.037	0.0	1.0		1.0
+ARID5B	AluYe5	exploratory_association	0	8	3	0.021	0.0	1.0		1.0
+ARID5B	AluSg4	exploratory_association	0	5	3	0.0		1.0		1.0
+ARID5B	AluYk3	exploratory_association	0	4	3	0.0		1.0		1.0
+ARID5B	Alu	exploratory_association	0	3	3	0.0		1.0		1.0
+ARID5B	AluYh3	exploratory_association	0	3	3	0.0		1.0		1.0
+JUN	AluJr4	exploratory_association	0	19	5	0.158	0.0	1.0		1.0
+JUN	FRAM	exploratory_association	0	14	5	0.0		1.0		1.0
+JUN	FLAM_C	exploratory_association	0	14	5	0.0		1.0		1.0
+JUN	FLAM_A	exploratory_association	0	14	5	0.0		1.0		1.0
+JUN	AluYm1	exploratory_association	0	12	5	0.1	0.0	1.0		1.0
+JUN	AluYk2	exploratory_association	0	9	5	0.1	0.0	1.0		1.0
+JUN	AluSg7	exploratory_association	0	5	5	0.083	0.0	1.0		1.0
+JUN	AluSg4	exploratory_association	0	5	5	0.0		1.0		1.0
+JUN	AluYk3	exploratory_association	0	4	5	0.1	0.0	1.0		1.0
+JUN	Alu	exploratory_association	0	3	5	0.0		1.0		1.0
+JUN	AluYh3	exploratory_association	0	3	5	0.0		1.0		1.0
+FOS	AluSq	exploratory_association	0	15	6	0.083	0.0	1.0		1.0
+FOS	FRAM	exploratory_association	0	14	6	0.0		1.0		1.0
+FOS	FLAM_C	exploratory_association	0	14	6	0.045	0.0	1.0		1.0
+FOS	FLAM_A	exploratory_association	0	14	6	0.0		1.0		1.0
+FOS	AluYm1	exploratory_association	0	12	6	0.145	0.0	1.0		1.0
+FOS	AluYk2	exploratory_association	0	9	6	0.145	0.0	1.0		1.0
+FOS	AluSg7	exploratory_association	0	5	6	0.083	0.0	1.0		1.0
+FOS	AluSg4	exploratory_association	0	5	6	0.0		1.0		1.0
+FOS	AluYk3	exploratory_association	0	4	6	0.1	0.0	1.0		1.0
+FOS	Alu	exploratory_association	0	3	6	0.0		1.0		1.0
+FOS	AluYh3	exploratory_association	0	3	6	0.0		1.0		1.0
+CEBPD	AluSx1	exploratory_association	0	69	3	0.332	0.0	1.0		1.0
+CEBPD	AluJr4	exploratory_association	0	19	3	0.091	0.0	1.0		1.0
+CEBPD	FRAM	exploratory_association	0	14	3	0.0		1.0		1.0
+CEBPD	FLAM_C	exploratory_association	0	14	3	0.0		1.0		1.0
+CEBPD	FLAM_A	exploratory_association	0	14	3	0.0		1.0		1.0
+CEBPD	AluYm1	exploratory_association	0	12	3	0.0		1.0		1.0
+CEBPD	AluYk2	exploratory_association	0	9	3	0.0		1.0		1.0
+CEBPD	AluYc3	exploratory_association	0	9	3	0.037	0.0	1.0		1.0
+CEBPD	AluSg7	exploratory_association	0	5	3	0.083	0.0	1.0		1.0
+CEBPD	AluSg4	exploratory_association	0	5	3	0.0		1.0		1.0
+CEBPD	AluYk3	exploratory_association	0	4	3	0.0		1.0		1.0
+CEBPD	Alu	exploratory_association	0	3	3	0.0		1.0		1.0
+CEBPD	AluYh3	exploratory_association	0	3	3	0.0		1.0		1.0
+EP300	AluSx1	exploratory_association	0	69	4	0.598	0.0	1.0		1.0
+EP300	AluJr4	exploratory_association	0	19	4	0.158	0.0	1.0		1.0
+EP300	FRAM	exploratory_association	0	14	4	0.0		1.0		1.0
+EP300	FLAM_C	exploratory_association	0	14	4	0.0		1.0		1.0
+EP300	FLAM_A	exploratory_association	0	14	4	0.0		1.0		1.0
+EP300	AluYm1	exploratory_association	0	12	4	0.0		1.0		1.0
+EP300	AluYk2	exploratory_association	0	9	4	0.0		1.0		1.0
+EP300	AluYc3	exploratory_association	0	9	4	0.037	0.0	1.0		1.0
+EP300	AluSg7	exploratory_association	0	5	4	0.083	0.0	1.0		1.0
+EP300	AluSg4	exploratory_association	0	5	4	0.0		1.0		1.0
+EP300	AluYk3	exploratory_association	0	4	4	0.0		1.0		1.0
+EP300	Alu	exploratory_association	0	3	4	0.0		1.0		1.0
+EP300	AluYh3	exploratory_association	0	3	4	0.0		1.0		1.0
+PAXIP1	AluSq	exploratory_association	0	15	3	0.021	0.0	1.0		1.0
+PAXIP1	FRAM	exploratory_association	0	14	3	0.021	0.0	1.0		1.0
+PAXIP1	FLAM_C	exploratory_association	0	14	3	0.0		1.0		1.0
+PAXIP1	FLAM_A	exploratory_association	0	14	3	0.0		1.0		1.0
+PAXIP1	AluYm1	exploratory_association	0	12	3	0.0		1.0		1.0
+PAXIP1	AluYk2	exploratory_association	0	9	3	0.0		1.0		1.0
+PAXIP1	AluYc3	exploratory_association	0	9	3	0.074	0.0	1.0		1.0
+PAXIP1	AluYe5	exploratory_association	0	8	3	0.021	0.0	1.0		1.0
+PAXIP1	AluSg4	exploratory_association	0	5	3	0.0		1.0		1.0
+PAXIP1	AluYk3	exploratory_association	0	4	3	0.0		1.0		1.0
+PAXIP1	Alu	exploratory_association	0	3	3	0.0		1.0		1.0
+PAXIP1	AluYh3	exploratory_association	0	3	3	0.0		1.0		1.0
+GLIS1	FRAM	exploratory_association	0	14	3	0.111	0.0	1.0		1.0
+GLIS1	FLAM_C	exploratory_association	0	14	3	0.0		1.0		1.0
+GLIS1	FLAM_A	exploratory_association	0	14	3	0.0		1.0		1.0
+GLIS1	AluYm1	exploratory_association	0	12	3	0.0		1.0		1.0
+GLIS1	AluYk2	exploratory_association	0	9	3	0.0		1.0		1.0
+GLIS1	AluSg4	exploratory_association	0	5	3	0.0		1.0		1.0
+GLIS1	AluYk3	exploratory_association	0	4	3	0.0		1.0		1.0
+GLIS1	Alu	exploratory_association	0	3	3	0.0		1.0		1.0
+GLIS1	AluYh3	exploratory_association	0	3	3	0.0		1.0		1.0
+SAP130	AluJr4	exploratory_association	0	19	4	0.133	0.0	1.0		1.0
+SAP130	AluSq	exploratory_association	0	15	4	0.021	0.0	1.0		1.0
+SAP130	FRAM	exploratory_association	0	14	4	0.021	0.0	1.0		1.0
+SAP130	FLAM_C	exploratory_association	0	14	4	0.0		1.0		1.0
+SAP130	FLAM_A	exploratory_association	0	14	4	0.0		1.0		1.0
+SAP130	AluYm1	exploratory_association	0	12	4	0.0		1.0		1.0
+SAP130	AluYk2	exploratory_association	0	9	4	0.0		1.0		1.0
+SAP130	AluYc3	exploratory_association	0	9	4	0.074	0.0	1.0		1.0
+SAP130	AluYe5	exploratory_association	0	8	4	0.021	0.0	1.0		1.0
+SAP130	AluSg4	exploratory_association	0	5	4	0.0		1.0		1.0
+SAP130	AluYk3	exploratory_association	0	4	4	0.0		1.0		1.0
+SAP130	Alu	exploratory_association	0	3	4	0.0		1.0		1.0
+SAP130	AluYh3	exploratory_association	0	3	4	0.0		1.0		1.0
+SUPT5H	AluSq	exploratory_association	0	15	3	0.021	0.0	1.0		1.0
+SUPT5H	FRAM	exploratory_association	0	14	3	0.021	0.0	1.0		1.0
+SUPT5H	FLAM_C	exploratory_association	0	14	3	0.0		1.0		1.0
+SUPT5H	FLAM_A	exploratory_association	0	14	3	0.0		1.0		1.0
+SUPT5H	AluYm1	exploratory_association	0	12	3	0.091	0.0	1.0		1.0
+SUPT5H	AluYk2	exploratory_association	0	9	3	0.0		1.0		1.0
+SUPT5H	AluSg4	exploratory_association	0	5	3	0.0		1.0		1.0
+SUPT5H	AluYk3	exploratory_association	0	4	3	0.0		1.0		1.0
+SUPT5H	Alu	exploratory_association	0	3	3	0.0		1.0		1.0
+SUPT5H	AluYh3	exploratory_association	0	3	3	0.0		1.0		1.0

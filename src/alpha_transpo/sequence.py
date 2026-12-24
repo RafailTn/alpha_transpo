@@ -99,8 +99,10 @@ def dinuc_shuffle(seq: str, *, seed: int = 42, max_attempts: int = 20) -> str:
     for i in range(n - 1):
         edge_lists[seq[i]].append(seq[i + 1])
 
-    nodes = sorted(edge_lists.keys())
     end_char = seq[-1]
+    # Include the terminal base even if it has no outgoing edge (it occurs only at the end),
+    # so the Eulerian walk can finish on it.
+    nodes = sorted(set(edge_lists.keys()) | {end_char})
 
     # If the sequence is homopolymeric or trivially degenerate, return as-is.
     if len(nodes) <= 1:
@@ -155,7 +157,7 @@ def dinuc_shuffle(seq: str, *, seed: int = 42, max_attempts: int = 20) -> str:
         # placing the chosen last_edge at the very end.
         remaining: dict[str, list[str]] = {}
         for u in nodes:
-            outs = list(edge_lists[u])
+            outs = list(edge_lists.get(u, []))
             if u != end_char and u in last_edge:
                 outs.remove(last_edge[u])
                 perm = [outs[i] for i in rng.permutation(len(outs))]

@@ -1,0 +1,9 @@
+te_id	repName	gene_name	gene_id	best_signed_raw	best_abs_raw	max_empirical_z	top_biosample	top_lineage	n_tissues_hit	evidence
+chr16:21165178-21165434:+:AluSz	AluSz	LDAF1	ENSG00000011638	7.5703125	7.5703125	115.87442007812373	esophagus muscularis mucosa	GI_Hepatic_Digestive	1	tail_model_exploratory
+chr10:119062743-119063053:-:AluSz	AluSz	EIF3A	ENSG00000107581	6.92578125	6.92578125	111.82303318858057	fibroblast derived cell line	Stromal_Epithelial_Endocrine	1	tail_model_exploratory
+chr10:70210767-70211062:-:AluY	AluY	PPA1	ENSG00000180817	10.119791666666666	10.119791666666666	71.72870356388786	transverse colon	GI_Hepatic_Digestive	153	tail_model_exploratory
+chr10:35027143-35027442:-:AluSc8	AluSc8	CUL2	ENSG00000108094	9.567708333333332	9.567708333333332	67.77876089879439	subcutaneous adipose tissue	Stromal_Epithelial_Endocrine	90	tail_model_exploratory
+chr11:9685113-9685199:-:AluSx3	AluSx3	SWAP70	ENSG00000133789	2.96484375	2.96484375	58.319911789149046	lung microvascular endothelial cell	Cardiovascular_Muscle	9	tail_model_exploratory
+chr21:33510333-33510628:-:AluY	AluY	GART	ENSG00000159131	7.618489583333333	7.618489583333333	53.83285483831103	IMR-90	Respiratory_Lung	1	tail_model_exploratory
+chr16:19633513-19633619:-:AluJb	AluJb	VPS35L	ENSG00000103544	2.6569010416666665	2.6569010416666665	52.161057622482375	dorsolateral prefrontal cortex	Brain_Neural	1	tail_model_exploratory
+chr16:69285356-69285453:-:AluJr	AluJr	SNTB2	ENSG00000168807	2.6080729166666665	2.6080729166666665	51.184495122482375	HFFc6	Stromal_Epithelial_Endocrine	1	tail_model_exploratory

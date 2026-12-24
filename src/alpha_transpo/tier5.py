@@ -247,10 +247,28 @@ def select_stage2_candidates_from_stage1(
     - Top novel non-cCRE hits (discovering regulatory TEs missed by ENCODE cCREs)
     - 100 matched negative controls for empirical null z-score calibration
     """
+    from alpha_transpo.aggregate import length_stratified_phred_percentile
+
     cohort = pl.read_parquet(cohort_path)
     s1_sum = pl.read_parquet(stage1_summary_path)
+    # max_avi_phred is a maximum over ~3 x length SNVs, so rank on its percentile among copies
+    # of similar length; otherwise long copies are preferentially selected regardless of
+    # regulatory content.
+    s1_sum = s1_sum.with_columns(
+        pl.Series(
+            "max_avi_phred_len_pct",
+            length_stratified_phred_percentile(
+                s1_sum["max_avi_phred"].to_numpy(), s1_sum["n_snvs_scored"].to_numpy()
+            ),
+        )
+    )
     s1_func = pl.read_parquet(stage1_by_func_path)
 
+    if (s1_sum["te_id"].n_unique() != s1_sum.height
+            or set(s1_sum["te_id"]) != set(cohort["te_id"])):
+        raise ValueError("Stage 1 summaries must match the cohort with unique TE IDs")
+    if s1_func.select("te_id", "functionality").n_unique() != s1_func.height:
+        raise ValueError("Duplicate Stage 1 functionality records")
     selected_ids: set[str] = set()
     reasons: dict[str, list[str]] = {}
 
@@ -262,7 +280,7 @@ def select_stage2_candidates_from_stage1(
     # 1. Top overall AVI Phred (excluding negative_control group)
     non_neg = s1_sum.filter(pl.col("pilot_group") != "negative_control")
     _add(
-        non_neg.sort("max_avi_phred", descending=True).head(top_overall)["te_id"].to_list(),
+        non_neg.sort(["max_avi_phred_len_pct", "max_avi_phred"], descending=True).head(top_overall)["te_id"].to_list(),
         "top_overall_avi",
     )
 
@@ -278,13 +296,14 @@ def select_stage2_candidates_from_stage1(
 
     # 3. Top novel non-cCRE hits (explicitly prioritizing elements outside ENCODE cCREs)
     novel_non_ccre = (
-        s1_sum.filter(pl.col("ccre_class") == "none")
-        .sort("max_avi_phred", descending=True)
+        non_neg.filter(pl.col("ccre_class") == "none")
+        .sort(["max_avi_phred_len_pct", "max_avi_phred"], descending=True)
         .head(top_non_ccre_novel)
     )
     _add(novel_non_ccre["te_id"].to_list(), "top_novel_non_ccre")
 
-    # 4. Random negative controls (for empirical null distribution in Stage 2)
+    # 4. Random non-cCRE copies. These are unmatched placeholders: `build-matched-cohort` drops
+    #    them and draws family/length/gene-context-matched controls for the Stage 2 null.
     rng = np.random.default_rng(seed)
     neg_pool = s1_sum.filter(
         (pl.col("pilot_group") == "negative_control")

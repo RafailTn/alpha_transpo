@@ -1,0 +1,2 @@
+te_id	repName	gene_name	gene_id	best_signed_raw	best_abs_raw	max_empirical_z	top_biosample	top_lineage	n_tissues_hit	evidence	n_lineages_hit	ccre_class	genomic_compartment	nearest_tss_dist	native_te_effect	is_named_gene	is_protein_coding_symbol	in_alphagenome_chip_tf_panel
+chr20:660479-660649:+:AluSz6	AluSz6	SCRT2	ENSG00000215397	-0.717979907989502	0.717979907989502	14.11916732788086	venous blood	Immune_Hematopoietic	2	tail_model_exploratory	1	dELS	intronic	7365	activating	true	true	true
